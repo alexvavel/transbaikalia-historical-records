@@ -1,13 +1,15 @@
 <!doctype html>
 <html lang="ru"><head>
-<meta charset="utf-8">
+<meta charset="utf-8"><meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Опись источников · Горбица и Куларки</title>
 <meta name="description" content="Горбица и Куларки. Метрические книги, ведомости, переписи и другие источники за 1766–1922 годы.">
 <style>
-/* A white page and sage greys for the records. Green marks actions and selections. */
+/* Light is the fallback and the print palette. */
 :root{
+ color-scheme:light;
  --paper:#ffffff;
+ --field:var(--paper);
  --ink:#1c2421;
  --muted:#49534f;
  --link:#105842;
@@ -39,6 +41,34 @@ input::placeholder{color:var(--muted);opacity:1}
  }
  a{text-decoration-thickness:2px}
 }
+@media screen and (prefers-color-scheme:dark){
+ :root{
+  color-scheme:dark;
+  --paper:#151918;
+  --field:#1e2422;
+  --ink:#e9eeeb;
+  --muted:#b8c5bf;
+  --link:#8fdbb9;
+  --accent:#abdfc8;
+  --focus:#c2f6de;
+  --control:#899d93;
+  --line:#47524d;
+  --divider:#363f3b;
+  --header:#252d2a;
+  --band:#303a36;
+  --note:#1b211f;
+  --hover:#222b27;
+  --selection:#203e32;
+  --match:#28533f;
+ }
+ @media (prefers-contrast:more){
+  :root{
+   --paper:#000;--ink:#fff;--muted:#e9eeeb;
+   --link:#acffdb;--accent:#c2f6de;--focus:#fff;--control:#e9eeeb;
+   --line:#a6b6ae;--divider:#899d93
+  }
+ }
+}
 @media(forced-colors:active){
  :root{--focus:Highlight;--control:ButtonText;--accent:CanvasText}
  svg[aria-hidden=true]{stroke:CanvasText}
@@ -55,7 +85,7 @@ p{margin:0 0 24px;color:var(--muted)}
 .filters{display:grid;grid-template-columns:1.4fr 6rem 6rem 1.1fr .8fr 15rem;gap:12px}
 label,.bar{font-size:14px;color:var(--ink)}
 label{font-weight:550;min-width:0}
-.filters input,select{display:block;margin-top:6px;width:100%;font:16px system-ui,sans-serif;border:1px solid var(--control);border-radius:5px;padding:0 10px;height:44px;color:var(--ink);background:white}
+.filters input,select{display:block;margin-top:6px;width:100%;font:16px system-ui,sans-serif;border:1px solid var(--control);border-radius:5px;padding:0 10px;height:44px;color:var(--ink);background:var(--field)}
 button{background:none;border:0;font:inherit;cursor:pointer;padding:5px 0;text-decoration:underline}
 button:hover,a:hover{color:var(--focus)}
 .bar{margin:16px 0 8px}

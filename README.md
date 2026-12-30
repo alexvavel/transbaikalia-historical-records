@@ -2,6 +2,8 @@
 
 [Опись источников](https://alexvavel.github.io/transbaikalia-historical-records/) · [Проиндексированные документы](https://alexvavel.github.io/transbaikalia-historical-records/books.html) · [Проверка имён по снимкам](https://alexvavel.github.io/transbaikalia-historical-records/quality.html) · [Условия использования](https://alexvavel.github.io/transbaikalia-historical-records/license.html)
 
+Сайт и скачанная версия автоматически переключаются между светлой и тёмной темами по настройкам устройства.
+
 В описи можно найти дело по году, месту и архивному шифру. В расшифровках можно искать по имени, фамилии и номеру двора. Например, введите `двор 11` в [поиске по книгам](https://alexvavel.github.io/transbaikalia-historical-records/books.html#search).
 
 **Опись** · 251 источник · 1766–1922 · 3 без даты. У части источников есть только описание или ссылка на другую публикацию.

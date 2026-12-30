@@ -167,7 +167,7 @@ def build(books, snapshots, records):
     pages["index.html"] = inventory.render(books, RIGHTS, records)
     pages["license.html"] = template("license.html")
     pages["sources.html"] = """<!doctype html>
-<html lang="ru"><head><meta charset="utf-8">
+<html lang="ru"><head><meta charset="utf-8"><meta name="color-scheme" content="light dark">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Опись источников · Горбица и Куларки</title>
 <script>location.replace('index.html'+location.search+location.hash)</script>
