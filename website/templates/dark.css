@@ -1,0 +1,26 @@
+:root{
+ color-scheme:dark;
+ --paper:#151918;
+ --field:#1e2422;
+ --ink:#e9eeeb;
+ --muted:#b8c5bf;
+ --link:#8fdbb9;
+ --accent:#abdfc8;
+ --focus:#c2f6de;
+ --control:#899d93;
+ --line:#47524d;
+ --divider:#363f3b;
+ --header:#252d2a;
+ --band:#303a36;
+ --note:#1b211f;
+ --hover:#222b27;
+ --selection:#203e32;
+ --match:#28533f;
+}
+@media (prefers-contrast:more){
+ :root{
+  --paper:#000;--ink:#fff;--muted:#e9eeeb;
+  --link:#acffdb;--accent:#c2f6de;--focus:#fff;--control:#e9eeeb;
+  --line:#a6b6ae;--divider:#899d93
+ }
+}

@@ -22,7 +22,7 @@ website/publish.py website/reader.py website/report.py website/templates.py
 website/templates/catalogue.html website/templates/reader.html website/templates/inventory.html
 website/templates/quality.html website/templates/license.html website/templates/readme.md
 website/templates/license.md website/templates/colours.css website/templates/quality.css
-website/templates/site.css website/templates/search.js
+website/templates/site.css website/templates/search.js website/templates/dark.css website/templates/theme.js
 """.split()
 ) | set(LICENCES)
 

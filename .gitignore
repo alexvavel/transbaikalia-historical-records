@@ -95,6 +95,7 @@
 !/website/templates.py
 !/website/templates/catalogue.html
 !/website/templates/colours.css
+!/website/templates/dark.css
 !/website/templates/inventory.html
 !/website/templates/license.html
 !/website/templates/license.md
@@ -104,3 +105,4 @@
 !/website/templates/readme.md
 !/website/templates/search.js
 !/website/templates/site.css
+!/website/templates/theme.js

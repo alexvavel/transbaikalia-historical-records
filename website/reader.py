@@ -127,6 +127,7 @@ def confession_reader(shell):
  nav button[data-filter=sources]:before{display:none}
 }
 </style>""",
+        1,
     )
 
 

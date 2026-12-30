@@ -30,8 +30,17 @@ def site_layout(page, current=None):
         for href, label in SECTIONS
     )
     header = f"""<header class="site-header"><span>{TITLE}</span>
-<div role="navigation" aria-label="Разделы сайта">{links}</div></header>"""
-    return page.replace("</style>", read("site.css") + "</style>", 1).replace("@SITE_HEADER@", header)
+<div role="navigation" aria-label="Разделы сайта">{links}</div>
+<div class="theme-picker" hidden>
+<select id="theme" autocomplete="off" aria-label="Тема оформления">
+<option value="auto">Как на устройстве</option>
+<option value="light">Светлая</option>
+<option value="dark">Тёмная</option>
+</select></div></header>"""
+    styles = read("site.css") + """</style>
+<style id="dark-palette" media="screen and (prefers-color-scheme: dark)">
+""" + read("dark.css") + "</style>\n<script>\n" + read("theme.js") + "</script>"
+    return page.replace("</style>", styles, 1).replace("@SITE_HEADER@", header)
 
 
 def template(name):
