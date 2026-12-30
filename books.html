@@ -2,45 +2,92 @@
 <title>Церковные записи · Горбица и Куларки · 1860, 1886–1891</title>
 <meta name="description" content="Куларская и Горбиченская церкви. Поиск по метрическим книгам и исповедным ведомостям за 1860, 1886–1891 годы.">
 <style>
-[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:#fbfaf6;color:#162f2b;font:16px/1.5 system-ui,sans-serif;--green:#0c5144;--line:#d4dcd4;--red:#954623}
-main{width:min(1050px,92%);margin:auto;padding:30px 0 45px}a{color:var(--green);text-underline-offset:4px;text-decoration-thickness:1px}
-header{border-bottom:1px solid #93ab9e;display:flex;align-items:center;gap:14px;padding-bottom:18px;color:var(--green);font-size:14px;font-weight:650;letter-spacing:.04em}
+/* Shared by the self-contained readers, catalogue and source inventory. */
+:root{
+ --paper:#fbfaf6;
+ --sheet:#fffefb;
+ --ink:#162537;
+ --muted:#43566a;
+ --link:#074d80;
+ --accent:#813d09;
+ --focus:#002e60;
+ --control:#586c7f;
+ --line:#bac8d3;
+ --divider:#d9e1e8;
+ --header:#eaf1f7;
+ --band:#dae8f3;
+ --note:#f3f7fa;
+ --hover:#eaf4ff;
+ --selection:#ffefc9;
+ --match:#ffe194;
+}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover,a:focus-visible,button:hover,button:focus-visible{text-decoration-thickness:2px}
+input::placeholder{color:var(--muted);opacity:1}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media(prefers-contrast:more){
+ :root{
+  --paper:white;--sheet:white;--ink:black;--muted:#162537;
+  --link:#003762;--accent:#632900;--focus:black;--control:#172737;
+  --line:#536577;--divider:#697989
+ }
+ a{text-decoration-thickness:2px}
+}
+@media(forced-colors:active){
+ :root{--focus:Highlight;--control:ButtonText;--accent:CanvasText}
+ svg[aria-hidden=true]{stroke:CanvasText}
+ :focus-visible{outline-color:Highlight}
+ button[aria-pressed=true]{outline:2px solid ButtonText;outline-offset:-2px}
+ button[aria-pressed=true]:focus-visible{outline:3px solid Highlight;outline-offset:2px}
+}
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{width:min(1050px,92%);margin:auto;padding:30px 0 45px}a{text-underline-offset:4px}
+header{border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding-bottom:18px;color:var(--link);font-size:14px;font-weight:650;letter-spacing:.04em}
 header a{margin-left:auto;letter-spacing:0}
 h1,h2,h3{font:normal 53px/1.15 Georgia,serif;letter-spacing:-.025em;margin:30px 0 12px}
-h1 em{font-style:normal;color:var(--red);white-space:nowrap}h2{font-size:27px;margin-top:26px}
-p{margin:7px 0}p,footer{color:#485f59}form{display:flex;align-items:center;gap:12px;border:1px solid #819e91;background:white;padding:10px 15px;border-radius:6px;margin:25px 0 15px;box-shadow:0 2px 4px #15372c08}
-input{flex:1;min-width:0;outline:0;border:0;font:17px/2 system-ui;background:transparent;color:#123e35}
-select{color:var(--green);background:white;font:15px system-ui;border:0;border-left:1px solid var(--line);padding:6px 10px;max-width:100%}
-form:focus-within{outline:2px solid var(--green)}svg{flex:none}table{border-collapse:collapse;width:100%;margin:12px 0 24px;font-variant-numeric:tabular-nums}
+h1 em{font-style:normal;color:var(--accent);white-space:nowrap}h2{font-size:27px;margin-top:26px}
+p{margin:7px 0}p,footer{color:var(--muted)}form{display:flex;align-items:center;gap:12px;border:1px solid var(--control);background:white;padding:10px 15px;border-radius:6px;margin:25px 0 15px}
+input{flex:1;min-width:0;border:0;font:17px/2 system-ui;background:transparent;color:var(--ink)}
+select{color:var(--link);background:white;font:15px system-ui;border:0;border-left:1px solid var(--control);padding:6px 10px;max-width:100%}
+form input,form select{border-radius:2px}
+form input:focus,form select:focus{outline:3px solid var(--focus);outline-offset:2px}
+svg{flex:none;color:var(--link)}table{border-collapse:collapse;width:100%;margin:12px 0 24px;font-variant-numeric:tabular-nums}
 td,th{text-align:right;padding:11px 14px;border-bottom:1px solid var(--line)}
-th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}thead th{font-size:14px;font-weight:550;color:#425a52;background:#e7eee9}
-tbody tr:hover{background:#eff3ee}tbody th{font:normal 26px Georgia,serif}tbody td:nth-child(2){font:19px/1.25 Georgia,serif}
-td a,th a{text-decoration:none;display:block}td a:hover,th a:hover{text-decoration:underline}td:nth-child(2) a{color:#182e27}small{display:block;margin-top:4px;color:#566861;font:13px system-ui}
-td:last-child{font-weight:bold}td:last-child span{padding-left:8px;color:var(--red)}td>span{color:#647773}
+th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}thead th{font-size:14px;font-weight:550;color:var(--ink);background:var(--header)}
+tbody tr:hover,tbody tr:focus-within{background:var(--hover)}tbody th{font:normal 26px Georgia,serif}tbody td:nth-child(2){font:19px/1.25 Georgia,serif}
+td a,th a{display:block}small{display:block;margin-top:4px;color:var(--muted);font:13px system-ui}
+td:last-child{font-weight:bold}td:last-child span{padding-left:8px;color:var(--accent)}td>span{color:var(--muted)}
 @media(min-width:761px){th:first-child{width:10%}th:nth-child(2){width:38%}th:last-child{width:16%}}
-details{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}summary{cursor:pointer;font-weight:600;color:var(--green)}details p{margin:10px 0}
-details b{color:var(--red);margin-right:7px}footer{margin-top:24px;font-size:14px}
+details{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}summary{cursor:pointer;font-weight:600;color:var(--link)}details p{margin:10px 0}
+details b{color:var(--accent);margin-right:7px}footer{margin-top:24px;font-size:14px}
 #matches a{display:block;text-decoration:none;padding:16px 0;border-top:1px solid var(--line)}
-#matches span{display:block;color:#25302c;font:18px/1.45 Georgia,serif;margin-top:5px;overflow-wrap:anywhere}
-#matches small{color:#805126;font-size:15px;overflow-wrap:anywhere}
-#matches a:hover span{text-decoration:underline}mark{background:#fce3b3}button{padding:9px 16px;background:var(--green);color:white;border:0;border-radius:5px;cursor:pointer;font:inherit}
-button:hover{background:#163d35}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #cc7431}#results{padding-bottom:20px}
+#matches .match-title{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#matches a:hover .match-title,#matches a:focus-visible .match-title{text-decoration-thickness:2px}
+#matches span{display:block;color:var(--ink);font:18px/1.45 Georgia,serif;margin-top:5px;overflow-wrap:anywhere}
+#matches small{color:var(--accent);font-size:15px;overflow-wrap:anywhere;padding-left:10px;border-left:3px solid currentColor}
+mark{background:var(--match);color:var(--ink);font-weight:700;border-bottom:2px solid var(--accent)}
+@media(forced-colors:active){
+ mark{color:MarkText;background:Mark;border-color:currentColor}
+ #results button{border:2px solid ButtonText}
+}
+button{padding:9px 16px;background:var(--link);color:white;border:0;border-radius:5px;cursor:pointer;font:inherit}
+button:hover{background:var(--focus)}#results{padding-bottom:20px}
 @media(max-width:850px){h1{font-size:41px}td,th{padding:10px 7px}thead th{font-size:13px}}
 @media(max-width:760px){
 main{padding:16px 0}header{font-size:13px;padding-bottom:12px;letter-spacing:0;flex-wrap:wrap;gap:8px}h1{font-size:36px;margin-top:20px}h1 em{display:block;font-size:.83em;margin-top:5px}form{padding:6px 10px;gap:6px;margin-top:18px}input,select{font-size:16px}
 table,tbody{display:block}thead{display:none}tbody tr{position:relative;padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:auto auto auto;gap:5px}
 td,th{display:block;border:none;text-align:left;padding:2px 0}tbody td:nth-child(2){grid-column:1/-1;font-size:18px}
-td[data-label]{font-size:14px;display:flex;flex-wrap:wrap;gap:0 5px}td[data-label]:before{content:attr(data-label);color:#485f59;font-weight:400}td:last-child{position:absolute;top:15px;right:0}
+td[data-label]{font-size:14px;display:flex;flex-wrap:wrap;gap:0 5px}td[data-label]:before{content:attr(data-label);color:var(--muted);font-weight:400}td:last-child{position:absolute;top:15px;right:0}
 #IV tr{grid-template-columns:auto auto}}
-@media(max-width:560px){header a{margin-left:0}form{flex-wrap:wrap}select{flex:0 0 100%;padding:9px 0 5px;border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:560px){header a{margin-left:0}form{flex-wrap:wrap}select{flex:0 0 100%;padding:9px 0 5px;border-left:0;border-top:1px solid var(--control)}}
 @media(max-width:400px){#catalogue td[data-label]:not(:last-child){flex-direction:column;font-size:13px}#catalogue td[data-label] a{font-size:16px}h2{font-size:24px}h1{font-size:32px}}
 </style>
 <main><header>
-<svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M19 8Q12 3 4 4V24Q12 23 19 28Q26 23 34 24V4Q26 3 19 8V28M1 8V27Q12 26 19 30Q26 26 37 27V8"/><path stroke="#984523" d="M8 10L15 12M8 14L15 16M8 18L15 20M23 12L30 10M23 16L30 14M23 20L30 18"/></svg>
+<svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M19 8Q12 3 4 4V24Q12 23 19 28Q26 23 34 24V4Q26 3 19 8V28M1 8V27Q12 26 19 30Q26 26 37 27V8"/><path stroke="var(--accent)" d="M8 10L15 12M8 14L15 16M8 18L15 20M23 12L30 10M23 16L30 14M23 20L30 18"/></svg>
 Исторические документы Забайкалья<a href="index.html">← Опись источников</a></header>
 <h1>Церковные записи <em>1860, 1886–1891</em></h1>
 <p>Горбиченская и Куларская церкви. Выберите год или найдите запись по имени, месту или номеру двора.</p>
-<form role="search" hidden id="search"><svg width="23" height="23" aria-hidden="true" stroke="#195043" fill="none" stroke-width="1.8"><circle cx="9.5" cy="9.5" r="7.5"/><path d="M15 15L22 22"/></svg>
+<form role="search" hidden id="search"><svg width="23" height="23" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.8"><circle cx="9.5" cy="9.5" r="7.5"/><path d="M15 15L22 22"/></svg>
 <input type="search" aria-label="Поиск по записям и документам" placeholder="Фамилия, год или «двор 11»" autocomplete="off">
 <select aria-label="Вид источника" id="kind"><option value="">Все источники</option><option value="ИВ">Исповедные ведомости</option><option value="МК">Метрические книги</option></select></form>
 <noscript>Для поиска включите JavaScript. Все книги доступны по ссылкам.</noscript>
@@ -110,7 +157,9 @@ function excerpt(el,text,terms){
 function more(){
  for(const r of found.slice(count,count+20)){
   const a=document.createElement('a'),s=document.createElement('span')
-  a.href=r.link;a.append(r.title)
+  const title=document.createElement('strong')
+  title.className='match-title';title.textContent=r.title
+  a.href=r.link;a.append(title)
   excerpt(s,r.body,words);a.append(s)
   const fromNote=words.filter(t=>!r.search.includes(t))
   if(fromNote.length){

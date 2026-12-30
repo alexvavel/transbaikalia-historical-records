@@ -5,49 +5,86 @@
 <title>Опись источников · Горбица и Куларки</title>
 <meta name="description" content="Горбица и Куларки. Метрические книги, ведомости, переписи и другие источники за 1766–1922 годы.">
 <style>
+/* Shared by the self-contained readers, catalogue and source inventory. */
+:root{
+ --paper:#fbfaf6;
+ --sheet:#fffefb;
+ --ink:#162537;
+ --muted:#43566a;
+ --link:#074d80;
+ --accent:#813d09;
+ --focus:#002e60;
+ --control:#586c7f;
+ --line:#bac8d3;
+ --divider:#d9e1e8;
+ --header:#eaf1f7;
+ --band:#dae8f3;
+ --note:#f3f7fa;
+ --hover:#eaf4ff;
+ --selection:#ffefc9;
+ --match:#ffe194;
+}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover,a:focus-visible,button:hover,button:focus-visible{text-decoration-thickness:2px}
+input::placeholder{color:var(--muted);opacity:1}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media(prefers-contrast:more){
+ :root{
+  --paper:white;--sheet:white;--ink:black;--muted:#162537;
+  --link:#003762;--accent:#632900;--focus:black;--control:#172737;
+  --line:#536577;--divider:#697989
+ }
+ a{text-decoration-thickness:2px}
+}
+@media(forced-colors:active){
+ :root{--focus:Highlight;--control:ButtonText;--accent:CanvasText}
+ svg[aria-hidden=true]{stroke:CanvasText}
+ :focus-visible{outline-color:Highlight}
+ button[aria-pressed=true]{outline:2px solid ButtonText;outline-offset:-2px}
+ button[aria-pressed=true]:focus-visible{outline:3px solid Highlight;outline-offset:2px}
+}
 [hidden]{display:none!important}*{box-sizing:border-box}
-body{margin:0;background:#fbfaf6;color:#162f2b;font:16px/1.5 system-ui,sans-serif;--green:#0c5144;--line:#d4dcd4;--red:#954623}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
 main{width:min(1240px,94%);margin:auto;padding:30px 0 45px}
-a,button{color:var(--green);text-underline-offset:4px;text-decoration-thickness:1px}
+a,button{color:var(--link);text-underline-offset:4px}
 header,.bar{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap}
-header{border-bottom:1px solid #93ab9e;padding-bottom:18px;color:var(--green);font-size:14px;font-weight:650;letter-spacing:.04em}
+header{border-bottom:1px solid var(--line);padding-bottom:18px;color:var(--link);font-size:14px;font-weight:650;letter-spacing:.04em}
 header a{margin-left:auto;letter-spacing:0}
 h1{font:normal clamp(36px,4vw,53px)/1.15 Georgia,serif;letter-spacing:-.025em;margin:30px 0 10px}
-h1 span{color:var(--red)}
+h1 span{color:var(--accent)}
 @media(min-width:741px){h1 span:before{content:"· "}}
-p{margin:0 0 24px;color:#485f59}
+p{margin:0 0 24px;color:var(--muted)}
 .filters{display:grid;grid-template-columns:1.4fr 6rem 6rem 1.1fr .8fr 15rem;gap:12px}
-label,.bar{font-size:14px;color:#374f48}
+label,.bar{font-size:14px;color:var(--ink)}
 label{font-weight:550;min-width:0}
-.filters input,select{display:block;margin-top:6px;width:100%;font:16px system-ui,sans-serif;border:1px solid #819e91;border-radius:5px;padding:0 10px;height:44px;color:#123e35;background:white}
-input::placeholder{color:#66766e}
+.filters input,select{display:block;margin-top:6px;width:100%;font:16px system-ui,sans-serif;border:1px solid var(--control);border-radius:5px;padding:0 10px;height:44px;color:var(--ink);background:white}
 button{background:none;border:0;font:inherit;cursor:pointer;padding:5px 0;text-decoration:underline}
-button:hover,a:hover{color:var(--red)}
-:focus-visible{outline:3px solid #cc7431;outline-offset:3px}
+button:hover,a:hover{color:var(--focus)}
 .bar{margin:16px 0 8px}
 .bar label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:32px}
-#hidePfs{margin:0;width:18px;height:18px;accent-color:var(--green);cursor:pointer}
+#hidePfs{margin:0;width:18px;height:18px;accent-color:var(--link);cursor:pointer}
 #count{font-weight:600;margin-right:auto}
-#message{color:var(--red);padding:14px 0;border-top:1px solid var(--line)}
+#message{color:var(--accent);padding:6px 12px;border-left:3px solid currentColor;font-weight:600}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;table-layout:fixed}
 td,th{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
-thead th{font-size:14px;font-weight:550;color:#425a52;background:#e7eee9;position:sticky;top:0;padding-block:10px}
+thead th{font-size:14px;font-weight:600;color:var(--ink);background:var(--header);position:sticky;top:0;padding-block:10px}
+tbody a{scroll-margin-top:5rem}
 thead th:first-child{width:11%}thead th:nth-child(2){width:24%}thead th:nth-child(3){width:20%}
-thead th:nth-child(4){width:24%;color:var(--green);background:#dbeae0}
-tbody tr:hover{background:#eff3ee}
-tbody th{font:normal 23px/1.2 Georgia,serif;color:var(--red)}
+thead th:nth-child(4){width:24%;color:var(--link);background:var(--band)}
+tbody tr:hover,tbody tr:focus-within{background:var(--hover)}
+tbody th{font:normal 23px/1.2 Georgia,serif;color:var(--accent)}
 td:nth-child(2){font:20px/1.3 Georgia,serif}
 .publications,.references{font-size:15px}
-.publications:not(:empty){background:#e8f1e96e}
+.publications:not(:empty){background:var(--note);border-left:3px solid var(--link)}
 .publications strong,.book{display:block;font-size:15px;font-weight:650}
 .publications strong:not(:first-child){margin-top:10px}
 .publications div{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:4px}
-.references a{display:block;width:fit-content;color:#4e635c;font-size:14px}
+.references a{display:block;width:fit-content;font-size:14px}
 .references a+a{margin-top:7px}
-td:empty:before{content:"—";color:#84958c}
-small{display:block;margin-top:4px;color:#485f59;font:14px/1.4 system-ui,sans-serif}
-abbr{display:inline-block;font-size:12px;color:var(--red);margin-left:8px}
-footer{color:#485f59;margin-top:26px;font-size:14px}
+td:empty:before{content:"—";color:var(--muted)}
+small{display:block;margin-top:4px;color:var(--muted);font:14px/1.4 system-ui,sans-serif}
+abbr{display:inline-block;font-size:12px;font-weight:650;color:var(--accent);margin-left:8px;border:1px solid currentColor;border-radius:3px;padding:0 4px;text-decoration:none}
+footer{color:var(--muted);margin-top:26px;font-size:14px}
 @media(max-width:1160px){
 .filters{grid-template-columns:repeat(6,1fr)}.filters label:first-child{grid-column:span 4}.filters label:nth-child(n+4){grid-column:span 2}
 td,th{padding:12px 8px}tbody th{font-size:20px}td:nth-child(2){font-size:18px}}
@@ -58,12 +95,12 @@ h1{margin:20px 0 8px}h1 span{display:block;font-size:29px;margin-top:4px}p{font-
 .filters label:first-child,.filters label:last-child{grid-column:span 2}
 .filters label:nth-child(4),.filters label:nth-child(5){grid-column:auto}
 .bar{gap:4px 10px;font-size:13px}
-table,tbody,td,th{display:block}thead{display:none}tbody tr{border-top:1px solid #b9cbbf;padding:14px 0}
+table,tbody,td,th{display:block}thead{display:none}tbody tr{border-top:1px solid var(--line);padding:14px 0}
 td,th{border:none;padding:0}td{margin-top:7px}small{margin-top:2px}
 td:empty{display:none}
 .publications,.references{margin-top:12px}
-.publications{padding:10px 12px;border-left:3px solid #4c8872}
-.references:before{content:"Описи и справки";display:block;font-size:13px;font-weight:600;color:#485f59;margin-bottom:4px}
+.publications{padding:10px 12px}
+.references:before{content:"Описи и справки";display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:4px}
 tr[data-access="reference"] .references:before{content:"Только описи и справки"}
 .publications div{gap:10px 16px}
 }

@@ -1,5 +1,45 @@
 <!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Условия использования</title>
-<style>body{max-width:70ch;margin:2em auto;padding:0 16px;background:#fbfaf6;color:#162f2b;font:18px/1.55 Georgia,serif}h1,h2{font-weight:normal;line-height:1.2}a{color:#0c5144;text-underline-offset:3px}</style>
+<style>
+/* Shared by the self-contained readers, catalogue and source inventory. */
+:root{
+ --paper:#fbfaf6;
+ --sheet:#fffefb;
+ --ink:#162537;
+ --muted:#43566a;
+ --link:#074d80;
+ --accent:#813d09;
+ --focus:#002e60;
+ --control:#586c7f;
+ --line:#bac8d3;
+ --divider:#d9e1e8;
+ --header:#eaf1f7;
+ --band:#dae8f3;
+ --note:#f3f7fa;
+ --hover:#eaf4ff;
+ --selection:#ffefc9;
+ --match:#ffe194;
+}
+a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover,a:focus-visible,button:hover,button:focus-visible{text-decoration-thickness:2px}
+input::placeholder{color:var(--muted);opacity:1}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media(prefers-contrast:more){
+ :root{
+  --paper:white;--sheet:white;--ink:black;--muted:#162537;
+  --link:#003762;--accent:#632900;--focus:black;--control:#172737;
+  --line:#536577;--divider:#697989
+ }
+ a{text-decoration-thickness:2px}
+}
+@media(forced-colors:active){
+ :root{--focus:Highlight;--control:ButtonText;--accent:CanvasText}
+ svg[aria-hidden=true]{stroke:CanvasText}
+ :focus-visible{outline-color:Highlight}
+ button[aria-pressed=true]{outline:2px solid ButtonText;outline-offset:-2px}
+ button[aria-pressed=true]:focus-visible{outline:3px solid Highlight;outline-offset:2px}
+}
+body{max-width:70ch;margin:2em auto;padding:0 16px;background:var(--paper);color:var(--ink);overflow-wrap:anywhere;font:18px/1.55 Georgia,serif}h1,h2{font-weight:normal;line-height:1.2}
+</style>
 <a href="index.html">← Исторические документы Забайкалья</a>
 <h1>Условия использования</h1>
 <h2>Материалы издания</h2>
