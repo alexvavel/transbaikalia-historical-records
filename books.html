@@ -44,11 +44,9 @@ input::placeholder{color:var(--muted);opacity:1}
  button[aria-pressed=true]:focus-visible{outline:3px solid Highlight;outline-offset:2px}
 }
 [hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
-main{width:min(1050px,92%);margin:auto;padding:30px 0 45px}a{text-underline-offset:4px}
-header{border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding-bottom:18px;font-size:14px;font-weight:650;letter-spacing:.04em}
-header a{margin-left:auto;letter-spacing:0}
-h1,h2,h3{font:normal 53px/1.15 Georgia,serif;letter-spacing:-.025em;margin:30px 0 12px}
-h1 em{font-style:normal;white-space:nowrap}h2{font-size:27px;margin-top:26px}
+a{text-underline-offset:4px}
+h2,h3{font:normal 27px/1.15 Georgia,serif;letter-spacing:-.025em;margin:26px 0 12px}
+h1 em{font-style:normal;white-space:nowrap}
 p{margin:7px 0}p,footer{color:var(--muted)}form{display:flex;align-items:center;gap:12px;border:1px solid var(--control);background:white;padding:10px 15px;border-radius:6px;margin:25px 0 15px}
 input{flex:1;min-width:0;border:0;font:17px/2 system-ui;background:transparent;color:var(--ink)}
 select{color:var(--ink);background:white;font:15px system-ui;border:0;border-left:1px solid var(--control);padding:6px 10px;max-width:100%}
@@ -75,23 +73,105 @@ mark{background:var(--match);color:var(--ink);font-weight:700;border-bottom:2px 
 }
 button{padding:9px 16px;background:var(--link);color:white;border:0;border-radius:5px;cursor:pointer;font:inherit}
 button:hover{background:var(--focus)}#results{padding-bottom:20px}
-@media(max-width:850px){h1{font-size:41px}td,th{padding:10px 7px}thead th{font-size:13px}}
+@media(max-width:850px){td,th{padding:10px 7px}thead th{font-size:13px}}
 @media(max-width:760px){
-main{padding:16px 0}header{font-size:13px;padding-bottom:12px;letter-spacing:0;flex-wrap:wrap;gap:8px}h1{font-size:36px;margin-top:20px}h1 em{display:block;font-size:.83em;margin-top:5px}form{padding:6px 10px;gap:6px;margin-top:18px}input,select{font-size:16px}
+h1 em{display:block;font-size:.83em;margin-top:5px}form{padding:6px 10px;gap:6px;margin-top:18px}input,select{font-size:16px}
 table,tbody{display:block}thead{display:none}tbody tr{position:relative;padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:auto auto auto;gap:5px}
 td,th{display:block;border:none;text-align:left;padding:2px 0}tbody td:nth-child(2){grid-column:1/-1;font-size:18px}
 td[data-label]{font-size:14px;display:flex;flex-wrap:wrap;gap:0 5px}td[data-label]:before{content:attr(data-label);color:var(--muted);font-weight:400}td:last-child{position:absolute;top:15px;right:0}
 #IV tr{grid-template-columns:auto auto}}
-@media(max-width:560px){header a{margin-left:0}form{flex-wrap:wrap}select{flex:0 0 100%;padding:9px 0 5px;border-left:0;border-top:1px solid var(--control)}}
-@media(max-width:400px){#catalogue td[data-label]:not(:last-child){flex-direction:column;font-size:13px}#catalogue td[data-label] a{font-size:16px}h2{font-size:24px}h1{font-size:32px}}
+@media(max-width:560px){form{flex-wrap:wrap}select{flex:0 0 100%;padding:9px 0 5px;border-left:0;border-top:1px solid var(--control)}}
+@media(max-width:400px){#catalogue td[data-label]:not(:last-child){flex-direction:column;font-size:13px}#catalogue td[data-label] a{font-size:16px}h2{font-size:24px}}
+@media(max-width:375px){
+h1+p{font-size:14px;line-height:1.4}}
+.quality{margin:21px 0 17px;padding:14px 19px 12px;background:var(--note);border:1px solid var(--line);border-radius:6px;font:14px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.quality+form{margin-top:0}
+.quality p{margin:0;color:var(--muted)}
+.quality .scope,.quality .foot{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:3px 14px}
+.quality .scope strong{font-weight:640;color:var(--ink)}
+.measures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:13px 0}
+.measure+.measure{border-left:1px solid var(--line);padding-left:22px}
+.measure .value{display:flex;align-items:baseline;gap:0 10px;flex-wrap:wrap;color:var(--ink);font-size:17px;font-weight:550;margin-bottom:4px}
+.measure .value strong{font:normal 31px/1.1 Georgia,serif;color:var(--accent)}
+.measure .question{color:var(--ink);font-size:15px;text-wrap:pretty}
+.measure .example{display:block;margin-top:3px;color:var(--muted);font-size:14px}
+.quality .foot{padding-top:9px;border-top:1px solid var(--line);font-size:13px}
+.quality a{font-size:14px;font-weight:600}
+.quality time{white-space:nowrap}
+@media(max-width:760px){
+ .quality{margin:15px 0 13px;padding:11px 12px;font-size:13px}
+ .measures{gap:12px;margin:10px 0}
+ .measure+.measure{padding-left:12px}
+ .measure .value{font-size:15px;gap:3px 8px}
+ .measure .value strong{font-size:26px}
+ .measure .question{font-size:14px}
+ .measure .example{font-size:13px}
+ .quality .foot{padding-top:7px;gap:5px 12px}
+}
+@media(max-width:570px){
+ .quality{line-height:1.35}
+ .quality .scope{display:block}
+ .quality .scope strong{display:block;margin-bottom:3px}
+ .measures{grid-template-columns:1fr;gap:8px;margin:9px 0}
+ .measure{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:9px}
+ .measure+.measure{border-left:none;padding:8px 0 0;border-top:1px solid var(--line)}
+ .measure .value{display:block;font-size:14px;margin:0}
+ .measure .value strong{display:block;margin-top:3px;font-size:25px}
+ .quality .foot{gap:4px 10px}
+}
+@media(max-width:375px){
+ .quality{padding:8px;margin:10px 0}
+ .quality .scope strong{font-size:12.5px}
+ .measures{gap:6px;margin:7px 0}
+ .measure{grid-template-columns:5.6em minmax(0,1fr);gap:7px}
+ .measure+.measure{padding-top:6px}
+ .measure .value,.measure .question{font-size:13px}
+ .measure .value strong{font-size:22px}
+ .quality .foot>a{font-size:13px}
+}
+/* Shared by the inventory, catalogue, annual readers, quality report and licence. */
+html{overflow-y:scroll}
+body.site{box-sizing:border-box;width:min(1240px,100% - clamp(24px,8%,76px));max-width:none;margin:0 auto;padding:30px 0 45px}
+.site-header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;
+ padding:0 0 18px;border-bottom:1px solid var(--line);font:600 14px/1.5 system-ui,sans-serif;color:var(--ink)}
+.site-header>span{font-weight:650;letter-spacing:.025em}
+.site-header [role=navigation]{display:flex;align-items:baseline;gap:6px 24px;flex-wrap:wrap}
+.site-header a{text-underline-offset:4px}
+.site h1{font:normal clamp(36px,4vw,53px)/1.15 Georgia,serif;letter-spacing:-.025em;margin:30px 0 12px}
+@media(max-width:900px){
+ body.site{padding:16px 0 32px}
+ .site-header{padding-bottom:12px;font-size:13px}
+ .site-header>span{letter-spacing:0}
+ .site-header [role=navigation]{gap:6px 16px}
+ .site h1{margin-top:20px}
+}
+@media(max-width:400px){
+ body.site{padding-top:11px}
+ .site-header{row-gap:5px;padding-bottom:9px;line-height:1.4}
+ .site h1{font-size:32px;margin:16px 0 8px}
+}
+@media(max-width:375px){
+ .site-header>span{font-size:12.5px}
+ .site h1{font-size:30px;margin:14px 0 7px}
+}
+@media print{.site-header{display:none}body.site{width:100%;padding:0}}
 </style>
-<main><header>
-<svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M19 8Q12 3 4 4V24Q12 23 19 28Q26 23 34 24V4Q26 3 19 8V28M1 8V27Q12 26 19 30Q26 26 37 27V8"/><path stroke="var(--accent)" d="M8 10L15 12M8 14L15 16M8 18L15 20M23 12L30 10M23 16L30 14M23 20L30 18"/></svg>
-Исторические документы Забайкалья<a href="index.html">← Опись источников</a></header>
+<body class="site">
+<header class="site-header"><span>Исторические документы Забайкалья</span>
+<div role="navigation" aria-label="Разделы сайта"><a href="index.html">Опись источников</a><span aria-current="page">Проиндексированные документы</span></div></header>
+<main>
 <h1>Церковные записи <em>1860, 1886–1891</em></h1>
-<p>Горбиченская и Куларская церкви. Выберите год или найдите запись по имени, месту или номеру двора.</p>
+<p>Горбиченская и Куларская церкви. Поиск по имени, месту или двору.</p>
+<section class="quality" aria-label="Сверка имён по снимкам">
+<p class="scope"><strong>Имена, отчества и фамилии</strong><span>Сравнили две машинные расшифровки. Ошибка могла повториться.</span></p>
+<div class="measures"><div class="measure">
+<p class="value">Точность <strong>89,9%</strong></p>
+<p class="question">Как часто имя без «?» совпадает при сверке?<span class="example">Иванъ = Иван. «Иван?» не учитываем.</span></p></div><div class="measure">
+<p class="value">Полнота <strong>87,9%</strong></p>
+<p class="question">Какая доля разборчивых имён совпадает без знака вопроса?<span class="example">«Иван?» снижает полноту, как и пропуск.</span></p></div></div>
+<p class="foot"><span>250 записей · 7 книг · <time datetime="2026-12-30">30.12.2026</time></span><a href="quality.html">Пример расчёта и данные →</a></p></section>
 <form role="search" hidden id="search"><svg width="23" height="23" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.8"><circle cx="9.5" cy="9.5" r="7.5"/><path d="M15 15L22 22"/></svg>
-<input type="search" aria-label="Поиск по записям и документам" placeholder="Фамилия, год или «двор 11»" autocomplete="off">
+<input type="search" aria-label="Поиск по записям и документам" placeholder="Фамилия, год, «двор 11»" autocomplete="off">
 <select aria-label="Вид источника" id="kind"><option value="">Все источники</option><option value="ИВ">Исповедные ведомости</option><option value="МК">Метрические книги</option></select></form>
 <noscript>Для поиска включите JavaScript. Все книги доступны по ссылкам.</noscript>
 <section id="results" hidden><h2 aria-live="polite"></h2><div id="matches"></div><button hidden type="button">Ещё 20</button></section>
@@ -205,4 +285,4 @@ window.addEventListener('pageshow',event=>{
  find()
  if(last?.count&&q.value)while(count<Math.min(found.length,last.count))more()
 })
-</script></html>
+</script></body></html>

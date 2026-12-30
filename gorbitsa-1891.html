@@ -110,16 +110,47 @@ nav input{width:clamp(216px,20vw,345px)}
 .leaf{display:block;font:12px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:var(--muted);margin-top:3px}
 @media print{#other details,details .letter,details[open]{display:block}tr.record{break-inside:avoid}}
 .ditto{font-size:0}.ditto::after{content:'″';font:18px Georgia,serif}
-.edition{display:flex;align-items:baseline;gap:10px 18px;flex-wrap:wrap;font:15px system-ui,sans-serif;color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:13px;margin-bottom:16px}
-.edition div{margin-left:auto;display:flex;gap:14px;flex-wrap:wrap}
-.edition strong{color:var(--accent);border:2px solid currentColor;border-radius:4px;padding:0 5px}
 .limits{margin:7px 0 0;color:var(--ink);padding-left:10px;border-left:3px solid var(--control)}
-h1{font-size:clamp(28px,3.2vw,45px)}footer p{margin-bottom:10px}
-@media(max-width:720px){.edition div{margin:0}.edition span{display:none}.edition{font-size:14px}.edition div{gap:11px}}
-@media print{.edition{display:none}}
+.book h1 span{white-space:nowrap}
+.book aside{margin-bottom:8px}
+.book nav{margin-top:6px}
+.book #sources table{max-width:none}
+.book footer p{margin-bottom:10px}
+@media(min-width:1220px){
+ .book table{font-size:14px}
+ .book th,.book td{padding-inline:7px}
+ .book thead th{font-size:12px}
+ .book nav input{width:250px}
+}
+/* Shared by the inventory, catalogue, annual readers, quality report and licence. */
+html{overflow-y:scroll}
+body.site{box-sizing:border-box;width:min(1240px,100% - clamp(24px,8%,76px));max-width:none;margin:0 auto;padding:30px 0 45px}
+.site-header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;
+ padding:0 0 18px;border-bottom:1px solid var(--line);font:600 14px/1.5 system-ui,sans-serif;color:var(--ink)}
+.site-header>span{font-weight:650;letter-spacing:.025em}
+.site-header [role=navigation]{display:flex;align-items:baseline;gap:6px 24px;flex-wrap:wrap}
+.site-header a{text-underline-offset:4px}
+.site h1{font:normal clamp(36px,4vw,53px)/1.15 Georgia,serif;letter-spacing:-.025em;margin:30px 0 12px}
+@media(max-width:900px){
+ body.site{padding:16px 0 32px}
+ .site-header{padding-bottom:12px;font-size:13px}
+ .site-header>span{letter-spacing:0}
+ .site-header [role=navigation]{gap:6px 16px}
+ .site h1{margin-top:20px}
+}
+@media(max-width:400px){
+ body.site{padding-top:11px}
+ .site-header{row-gap:5px;padding-bottom:9px;line-height:1.4}
+ .site h1{font-size:32px;margin:16px 0 8px}
+}
+@media(max-width:375px){
+ .site-header>span{font-size:12.5px}
+ .site h1{font-size:30px;margin:14px 0 7px}
+}
+@media print{.site-header{display:none}body.site{width:100%;padding:0}}
 </style>
-<header><div class="edition"><a href="books.html">← Все книги</a>
-    <a href="index.html">Опись источников</a><div><a href="gorbitsa-1860.html" title="Исповедная ведомость, 1860">ИВ 1860</a><a href="kularki-1886.html" title="Метрическая книга, 1886">1886</a><a href="kularki-1887.html" title="Метрическая книга, 1887">1887</a><a href="kularki-1888.html" title="Метрическая книга, 1888">1888</a><a href="kularki-1889.html" title="Метрическая книга, 1889">1889</a><a href="gorbitsa-1890.html" title="Метрическая книга, 1890">1890</a><strong aria-current="page" title="Метрическая книга, 1891">1891</strong></div></div><aside>Метрическая книга &nbsp;·&nbsp; Машинная расшифровка &nbsp;·&nbsp; ГАЗК, ф. 282, оп. 3, д. 1151 </aside><h1>Куларская Горбиченская Богоявленская церковь <span>· 1891</span></h1></header>
+<body class="site"><header class="site-header"><span>Исторические документы Забайкалья</span>
+<div role="navigation" aria-label="Разделы сайта"><a href="index.html">Опись источников</a><a href="books.html">Проиндексированные документы</a></div></header><main class="book"><h1>Куларская Горбиченская Богоявленская церковь <span>· 1891</span></h1><aside>Метрическая книга &nbsp;·&nbsp; Машинная расшифровка &nbsp;·&nbsp; ГАЗК, ф. 282, оп. 3, д. 1151 </aside>
 
 <nav aria-label="Разделы"><button data-filter="all" aria-pressed="true">Все <span>225</span></button><button data-filter="B">Рождения <span>128</span></button><button data-filter="M">Браки <span>19</span></button><button data-filter="D">Умершие <span>78</span></button><button data-filter="texts">Справки и тексты <span>47</span></button><button data-filter="sources">Источники <span>74</span></button><label><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg><input type="search" aria-label="Поиск по записям" placeholder="Фамилия, место, снимок…"></label></nav>
 <output id="result" aria-live="polite"></output>
@@ -541,7 +572,7 @@ h1{font-size:clamp(28px,3.2vw,45px)}footer p{margin-bottom:10px}
 <tr id="source-147" tabindex="-1" data-hashes="817f303710994b7c2bcaa42c27ccba91c86dbe99b78ffffabe01a2f54525ccee 42c2a8f0f815c23e5ea3ce19b2bab5ac24e3daf4473c44eb740d964a1c1a1c8c"><td><span>147</span></td><td class="filename">282-3-1151_147.jxl<small class="leaf">147</small></td><td class="filename">147.jpg</td></tr>
 <tr id="source-148" tabindex="-1" data-hashes="a7bc3325c80e472375a03448b309d66257f8183147e358439fa62eb76383c2ce 5d897fcfdb1fa666cf72d85f630d6897efe1c24092090177b7f5631dac9f5538"><td><span>148</span></td><td class="filename">282-3-1151_148.jxl<small class="leaf">147 об. / 148</small></td><td class="filename">148.jpg</td></tr>
 <tr id="source-148об" tabindex="-1" data-hashes="ed9f1e2534b75bde98417c930ea117004328207de3d382cba3ed5679707199bc a8983c2df5a660be7170243645e588512bb9d2c2553981f07258049b60ccb643"><td><span>148об</span></td><td class="filename">282-3-1151_148об.jxl<small class="leaf">148 об.</small></td><td class="filename">148об.jpg</td></tr></tbody></table></section>
-<footer><p>Исторические документы Забайкалья · <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ru" rel="license">CC BY-NC 4.0</a> · <a href="license.html">Условия использования</a></p>Даты по книге. Цифры в конце строки ведут к источнику. Знак <span class="ditto" title="Повтор">〃</span> передаёт повтор, ∅ обозначает пустую графу, а тире (—) сохраняет знак на листе. Варианты даны через косую черту, вопросительный знак отмечает сомнение. Введите ? отдельно, чтобы найти сомнения. [неразб.] — не удалось прочесть, [вне] — текст за границей снимка или закрыт, [утр] и […] — утрата. Снимки в издание не входят.</footer>
+<footer><p>Исторические документы Забайкалья · <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.ru" rel="license">CC BY-NC 4.0</a> · <a href="license.html">Условия использования</a></p>Даты по книге. Цифры в конце строки ведут к источнику. Знак <span class="ditto" title="Повтор">〃</span> передаёт повтор, ∅ обозначает пустую графу, а тире (—) сохраняет знак на листе. Варианты даны через косую черту, вопросительный знак отмечает сомнение. Введите ? отдельно, чтобы найти сомнения. [неразб.] — не удалось прочесть, [вне] — текст за границей снимка или закрыт, [утр] и […] — утрата. Снимки в издание не входят.</footer></main>
 <script>
 const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)], norm=s=>s.toLowerCase().replace(/ё/g,'е').replace(/[\u0300-\u036fъ]/g,'').replace(/[іѵ]/g,'и').replace(/ѣ/g,'е').replace(/ѳ/g,'ф').replace(/[^а-яa-z0-9]+/g,' ').trim()
 
@@ -730,4 +761,4 @@ window.addEventListener('popstate',restore)
 new ResizeObserver(()=>document.documentElement.style.setProperty('--nav',$('nav').offsetHeight+'px')).observe($('nav'))
 restore()
 
-</script></html>
+</script></body></html>
