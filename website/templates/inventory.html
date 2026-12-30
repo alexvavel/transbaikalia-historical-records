@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Опись источников · Горбица и Куларки</title>
+<meta name="description" content="Горбица и Куларки. Метрические книги, ведомости, переписи и другие источники за @MIN@–@MAX@ годы.">
+<style>
+@COLOURS@
+[hidden]{display:none!important}*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+a,button{color:var(--link);text-underline-offset:4px}
+.bar{display:flex;align-items:center;gap:10px 20px;flex-wrap:wrap}
+@media(min-width:821px){h1 span:before{content:"· "}}
+p{margin:0 0 24px;color:var(--muted)}
+.filters{display:grid;grid-template-columns:1.4fr 6rem 6rem 1.1fr .8fr 15rem;gap:12px}
+label,.bar{font-size:14px;color:var(--ink)}
+label{font-weight:550;min-width:0}
+.filters input,select{display:block;margin-top:6px;width:100%;font:16px system-ui,sans-serif;border:1px solid var(--control);border-radius:5px;padding:0 10px;height:44px;color:var(--ink);background:white}
+button{background:none;border:0;font:inherit;cursor:pointer;padding:5px 0;text-decoration:underline}
+button:hover,a:hover{color:var(--focus)}
+.bar{margin:16px 0 8px}
+.bar label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:32px}
+#hidePfs{margin:0;width:18px;height:18px;cursor:pointer}
+#count{font-weight:600;margin-right:auto}
+#message{color:var(--ink);padding:6px 12px;border-left:3px solid var(--control);font-weight:600}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;table-layout:fixed}
+td,th{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+thead th{font-size:14px;font-weight:600;color:var(--ink);background:var(--header);position:sticky;top:0;padding-block:10px}
+tbody a{scroll-margin-top:5rem}
+thead th:first-child{width:11%}thead th:nth-child(2),thead th:nth-child(4){width:24%}thead th:nth-child(3){width:20%}
+tbody th{font:normal 23px/1.2 Georgia,serif}
+td:nth-child(2){font:20px/1.3 Georgia,serif}
+.publications,.references{font-size:15px}
+.publications strong,.book{display:block;font-size:15px;font-weight:650}
+.publications strong:not(:first-child){margin-top:10px}
+.publications div{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:4px}
+.references a{display:block;width:fit-content;font-size:14px}
+.references a+a{margin-top:7px}
+td:empty:before{content:"—";color:var(--muted)}
+small{display:block;margin-top:4px;color:var(--muted);font:14px/1.4 system-ui,sans-serif}
+abbr{display:inline-block;font-size:12px;font-weight:650;color:var(--muted);margin-left:8px;border:1px solid currentColor;border-radius:3px;padding:0 4px;text-decoration:none}
+footer{color:var(--muted);margin-top:26px;font-size:14px}
+@media(max-width:1160px){
+.filters{grid-template-columns:repeat(6,1fr)}.filters label:first-child{grid-column:span 4}.filters label:nth-child(n+4){grid-column:span 2}
+td,th{padding:12px 8px}tbody th{font-size:20px}td:nth-child(2){font-size:18px}}
+@media(max-width:820px){
+h1 span{display:block;font-size:29px;margin-top:4px}p{font-size:15px;margin-bottom:14px}
+.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px 12px}
+.filters label:first-child,.filters label:last-child{grid-column:span 2}
+.filters label:nth-child(4),.filters label:nth-child(5){grid-column:auto}
+.bar{gap:4px 10px;font-size:13px}
+table,tbody,tbody tr,td,th{display:block}thead{display:none}tbody tr{border-top:1px solid var(--line);padding:16px 0}
+td,th{border:none;padding:0}td{margin-top:7px}small{margin-top:2px}
+td:empty{display:none}
+.publications,.references{margin-top:12px}
+.references:before{content:"Описи и справки";display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:4px}
+tr[data-access="reference"] .references:before{content:"Только описи и справки"}
+.publications div{gap:10px 16px}
+}
+@media(max-width:540px){.bar{display:grid;grid-template-columns:1fr auto;justify-items:start}.bar label,#clear{justify-self:end}}
+@media(max-width:480px){.filters label:nth-child(n+4){grid-column:span 2}}
+@media print{form,.bar{display:none}tr{break-inside:avoid}thead th{position:static}}
+</style></head>
+<body class="site">
+@SITE_HEADER@
+<main>
+<h1>Опись источников <span>Горбица и Куларки</span></h1>
+<p>Материалы за @MIN@–@MAX@ годы и без даты. Для одного года укажите его в обоих полях.</p>
+<form hidden role="search" autocomplete="off">
+<div class="filters">
+<label>Поиск<input type="search" id="q" placeholder="Название, место или шифр"></label>
+<label>С года<input type="number" inputmode="numeric" id="from" placeholder="@MIN@" min="1" max="9999"></label>
+<label>По год<input type="number" inputmode="numeric" id="to" placeholder="@MAX@" min="1" max="9999"></label>
+<label>Вид источника<select id="kind"><option value="">Все виды</option>@KINDS@</select></label>
+<label>Место<select id="place"><option value="">Все места</option><option value="g">Горбица</option><option value="k">Куларки</option></select></label>
+<label>Доступ онлайн<select id="access">
+<option value="">Все источники</option>
+<option value="records">Текст или указатель</option>
+<option value="text">Тексты и выписки</option>
+<option value="index">Именные указатели</option>
+<option value="reference">Только описи и справки</option>
+<option value="map">Карта церквей</option>
+</select></label>
+</div>
+<div class="bar">
+<output id="count"></output>
+<label title="Скрыть источники в плохом физическом состоянии"><input type="checkbox" id="hidePfs">Скрыть ПФС</label>
+<button type="button" id="order">Сначала новые ↓</button>
+<button type="button" id="clear">Сбросить</button>
+</div>
+</form>
+<p hidden id="message" role="status"></p>
+<table aria-label="Опись источников">
+<thead><tr><th>Год</th><th>Источник и место</th><th>Шифр и листы</th><th>Тексты и указатели</th><th>Описи и справки</th></tr></thead>
+<tbody>@ROWS@</tbody>
+</table>
+<footer>@PROJECT_TITLE@ · @RIGHTS@</footer>
+</main>
+<script>
+const byId=id=>document.getElementById(id)
+const form=document.querySelector('form'), body=document.querySelector('tbody')
+const normalize=s=>s.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9]+/g,' ').trim()
+const tags={'Метрические книги':'мк','Исповедные ведомости':'ив','Клировые ведомости':'кв','Ревизские сказки':'рс'}
+const rows=Array.from(body.rows,tr=>{
+ const d=tr.dataset,years=d.years?d.years.split(' ').map(Number):[]
+ const words=[tr.innerText,d.kind,tags[d.kind],d.years,d.place.includes('g')?'Горбица':'',d.place.includes('k')?'Куларки':'']
+ return {tr,years,pfs:!!tr.querySelector('.pfs'),access:d.access.split(' '),search:normalize(words.join(' '))}
+})
+const fields=form.querySelectorAll('.filters input,.filters select'),hidePfs=byId('hidePfs')
+const start=byId('from'),end=byId('to'),order=byId('order')
+let newest=false
+function sort(){
+ const sign=newest?-1:1
+ const year=r=>r.years.length?r.years[0]*sign:Infinity
+ body.replaceChildren(...rows.slice().sort((a,b)=>year(a)-year(b)).map(r=>r.tr))
+ order.textContent=newest?'Сначала старые ↑':'Сначала новые ↓'
+}
+function filter(){
+ const a=Number(start.value||0),b=Number(end.value||Infinity)
+ const error=!start.validity.valid||!end.validity.valid?'Введите год от 1 до 9999.':a>b?'Начальный год должен быть не позже конечного.':''
+ const terms=normalize(byId('q').value).split(' '),kind=byId('kind').value,place=byId('place').value
+ const access=byId('access').value
+ byId('clear').hidden=!(newest||error||start.value||end.value||kind||place||access||hidePfs.checked||byId('q').value)
+ let count=0
+ for(const r of rows){
+  const d=r.tr.dataset
+  const date=(!start.value&&!end.value)||r.years.some(y=>a<=y&&y<=b)
+  const show=!error&&date&&(!hidePfs.checked||!r.pfs)&&(!kind||kind===d.kind)&&d.place.includes(place)
+    &&(!access||r.access.includes(access))&&terms.every(term=>r.search.includes(term))
+  r.tr.hidden=!show
+  if(show)count++
+ }
+ byId('count').textContent='Найдено '+count+' из '+rows.length
+ byId('message').hidden=!!count
+ byId('message').textContent=error||'Ничего не найдено. Измените годы или сбросьте фильтры.'
+ body.closest('table').hidden=!count
+}
+// Keep selections in the fragment so a link reopens the same list.
+function save(){
+ const params=new URLSearchParams()
+ for(const field of fields)if(field.value)params.set(field.id,field.value)
+ if(hidePfs.checked)params.set('hidePfs','1')
+ if(newest)params.set('newest','1')
+ history.replaceState(null,'',location.href.split('#')[0]+(params.size?'#'+params:''))
+}
+function restore(){
+ const params=new URLSearchParams(location.hash.slice(1))
+ for(const field of fields)field.value=params.get(field.id)||''
+ hidePfs.checked=params.get('hidePfs')==='1'
+ newest=params.get('newest')==='1'
+ sort();filter()
+}
+form.onsubmit=e=>e.preventDefault()
+form.oninput=()=>{filter();save()}
+order.onclick=()=>{newest=!newest;sort();filter();save()}
+byId('clear').onclick=()=>{
+ form.reset()
+ newest=false;sort();filter();save()
+}
+form.hidden=false
+window.onhashchange=restore
+restore()
+</script>
+</body></html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Проверка имён · Церковные записи · Горбица и Куларки</title>
+<meta name="description" content="Что означают точность и полнота имён в церковных книгах. Пример на трёх записях, роль ручной проверки и результаты по годам.">
+<style>
+@COLOURS@
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+footer{font-size:14px;display:flex;align-items:baseline;justify-content:space-between;gap:10px 22px;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);margin-top:34px;padding-top:15px}
+h2{font:normal 30px/1.15 Georgia,serif;letter-spacing:-.025em;margin:32px 0 12px}
+p{margin:8px 0;color:var(--muted);max-width:86ch}
+b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;margin:16px 0;font-size:15px;font-variant-numeric:tabular-nums}
+caption{font-weight:650;text-align:left;margin:12px 0 8px}
+th,td{text-align:right;border-bottom:1px solid var(--line);padding:10px 13px}
+th{font-weight:550}
+th:first-child{text-align:left}
+thead{background:var(--header);font-size:14px}
+tbody tr:focus-within,tbody tr:hover{background:var(--hover)}
+tbody th span{margin-left:6px;font-weight:400}
+td{white-space:nowrap}
+small{color:var(--muted);display:block;font:13px/1.5 system-ui,sans-serif;margin-top:3px}
+details{border-bottom:1px solid var(--line);padding:13px 0}
+summary{color:var(--link);cursor:pointer;font-weight:600}
+details[open]>summary{margin-bottom:13px}
+summary:hover{text-decoration:underline;text-underline-offset:4px}
+.quality p{max-width:none}
+.quality .foot{justify-content:flex-start}
+.example-table{text-align:left;margin:15px 0 21px}
+.example-table th,.example-table td{text-align:left;white-space:normal}
+.example-table th:first-child{width:9%}
+.example-table td:last-child{color:var(--muted)}
+.example-table b{font-weight:650}
+.math{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+.math>div{padding-left:15px;border-left:3px solid var(--line)}
+.math h3{font:600 16px/1.4 system-ui,sans-serif;margin:0}
+.math strong{font:normal 26px/1.35 Georgia,serif;color:var(--accent);margin-left:12px;white-space:nowrap}
+.math p{margin:4px 0 0}
+.record-note{margin-top:18px}
+#more{padding-top:2px;margin-bottom:7px}
+details details{margin-left:13px;border-bottom:none}
+details[open]>summary{color:var(--ink)}
+#books>table>caption{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+@media(max-width:880px){td,th{padding:9px 7px}td small{white-space:normal}}
+@media(max-width:720px){
+ h2{font-size:26px}
+ main>p,details p{font-size:15px}
+ table,tbody{display:block}caption{display:block}
+ thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+ tbody tr{display:block;padding:11px 0;border-bottom:1px solid var(--line)}
+ tbody th,td{display:block;border:0;padding:2px 0}
+ td{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);white-space:normal;gap:0 10px;font-size:14px}
+ td:before{content:attr(data-label);text-align:left;color:var(--muted)}
+ td small{grid-column:1/-1}
+ tbody th{margin-bottom:3px}
+ .example-table{margin:6px 0 18px}
+ .example-table th:first-child{width:auto}
+ .example-table tbody th::before{content:"Запись "}
+ .example-table td{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
+ .example-table td:last-child{display:block;padding-top:5px}
+ .example-table td:last-child::before{content:none}
+ .math{grid-template-columns:1fr;gap:14px}
+ .math strong{font-size:22px}
+ .math p{font-size:15px}
+}
+@media print{tr,.quality{break-inside:avoid}summary{color:var(--ink)}}
+@QUALITY_CSS@
+</style></head><body class="site">
+@SITE_HEADER@
+<main>
+<h1>Проверка имён по снимкам</h1>
+@QUALITY@
+<h2 id="example">Почему точность и полнота разные?</h2>
+<p>Имя, отчество и фамилию проверяем отдельно. Возьмём три вымышленные записи.
+В каждой есть имя и фамилия, всего шесть слов. Знак «?» ставим там, где сомневаемся.</p>
+<table class="example-table" aria-label="Пример сверки трёх вымышленных записей">
+<thead><tr><th scope="col">Запись</th><th scope="col">На сайте</th><th scope="col">При сверке</th><th scope="col">Что получилось</th></tr></thead>
+<tbody>
+<tr><th scope="row">1</th><td data-label="На сайте">Иванъ Петровъ</td><td data-label="При сверке">Иван Петров</td>
+<td><b>Два совпадения.</b> Конечный «ъ» не меняет имени.</td></tr>
+<tr><th scope="row">2</th><td data-label="На сайте">Анна Орлова</td><td data-label="При сверке">Мария Белова</td>
+<td><b>Два расхождения.</b> Различаются и имя, и фамилия.</td></tr>
+<tr><th scope="row">3</th><td data-label="На сайте">Пётр Смирнов?</td><td data-label="При сверке">Пётр Смирнов</td>
+<td><b>Одно совпадение.</b> Фамилия под вопросом.</td></tr>
+</tbody></table>
+<div class="math">
+<div><h3>Точность <strong>3 из 5 = 60%</strong></h3>
+<p>Берём только пять слов без «?». Из них совпали три. «Смирнов?» в расчёт не входит.</p></div>
+<div><h3>Полнота <strong>3 из 6 = 50%</strong></h3>
+<p>При сверке удалось разобрать все шесть слов. Совпали без сомнений те же три.
+Здесь «Смирнов?» снижает результат, как и пропуск.</p></div>
+</div>
+<p class="record-note">Если при сверке слово на снимке так и не удалось разобрать, его исключаем из обоих расчётов.</p>
+<p><b>А в скольких записях есть расхождения?</b> В одной из трёх (33,3%).
+Оба расхождения пришлись на вторую запись. Сам по себе знак «?» в третьей записи расхождением не считается.</p>
+<h2>Как учитываем ручные расшифровки?</h2>
+@ROLE@
+<h2 id="more">Данные и расчёты</h2>
+<details><summary>Результаты по книгам и годам</summary>
+<p>@EVIDENCE@</p>
+<p>Дроби показывают, сколько совпадений нашли в проверенных записях.
+Для процентов учитываем размер каждого раздела. В скобках указан приблизительный интервал 95%.
+Если данных для интервала мало, оставляем только дроби. Прочерк означает, что оценить долю нельзя.</p>
+<div id="books">@BOOKS@</div>
+</details>
+@HUMAN@
+@DETAILS@
+@GAPS@
+<details><summary>Как выбирали снимки и считали проценты · правила @RULES@</summary>
+<p><b>Что проверяем.</b> Имя, отчество и фамилию считаем по отдельности.
+Если на листе записано только имя, проверяем только его. Даты, возраст и родственные связи в оценку не входят.</p>
+<p><b>Отбор.</b> В каждом разделе каждой книги случайно отобрали до трёх групп за один проход.
+Группа — это разворот, страница ведомости или связанные снимки одной записи.
+Повторные фотографии одного листа считаются вместе. Общие графы близнецов учитываются один раз.
+В ведомости каждая именная строка считается записью.</p>
+<p><b>Сверка.</b> На выбранных снимках сначала читаем имена по порядку, затем сопоставляем их
+с текстом в той же строке и графе. Учитываем родственников, восприемников и поручителей.
+За основу отбора взяты листы с записями в издании. Так можно заметить пропуск внутри выбранного листа,
+но нельзя обнаружить все отсутствующие листы. В оценку не включаем подписи, служебные графы причта и вложенные документы.</p>
+<p><b>Написание.</b> «Марія» и «Мария», «Ѳеодоръ» и «Феодор» совпадают. Учитываем замену «ѣ» на «е»,
+точки над «і», регистр и конечный «ъ» после согласной. «Ивановскаго» и «Ивановского» совпадают
+только при подтверждении той же грамматической формы. «Иванов» и «Иванова» автоматически не объединяем.
+«Иванъ» и «Илья» — разные имена. В самих книгах написание сохранено.</p>
+<p><b>Расчёт.</b> У каждого раздела свой вес. Если из 30 разворотов выбрали три, каждый из них представляет десять.
+Складываем взвешенные числа совпадений и отдельно взвешенные числа сравниваемых частей имени.
+Делим первую сумму на вторую. Лишнее уверенное чтение уменьшает точность. Пропуск или чтение со знаком
+вопроса уменьшает полноту, если соответствующее место на снимке разобрано.</p>
+<p>Интервалы рассчитаны по разбросу между группами внутри разделов с поправкой на отбор без возвращения.
+Используем линеаризацию отношения сумм, логит-преобразование и распределение Стьюдента.
+При слишком малом числе наблюдений или отсутствии измеримого разброса интервал не показываем.
+Дата относится к сверке снимков. Повторный расчёт той же выборки не прибавляет новых наблюдений.</p>
+</details>
+<footer><a href="books.html#search">К поиску по книгам ↑</a><span>@PROJECT_TITLE@ · @RIGHTS@</span></footer>
+</main></body></html>

@@ -1,0 +1,579 @@
+{
+  "rules": 2,
+  "revision": "fb06acde044b78b3c255ec7611377093b555d8688117e22d8a5a5b7dbf952757",
+  "base": {
+    "status": "ready",
+    "selected": 6,
+    "checked": "2026-12-30",
+    "started": "2026-12-30",
+    "evidence": "repeat",
+    "remaining": false,
+    "pending_draw": false,
+    "separate": 0,
+    "units": [
+      {
+        "id": 1,
+        "section": "B",
+        "population": 28,
+        "total": {
+          "records": 5,
+          "literal": 41,
+          "correct": 42,
+          "asserted": 48,
+          "expected": 48,
+          "mentions": 20,
+          "complete": 15,
+          "omitted_people": 0,
+          "unresolved": 12,
+          "unverified": 11,
+          "mention_unknown": 12,
+          "conflicts": 4,
+          "open": 5,
+          "clear": 0,
+          "different": 6,
+          "wrong": 6,
+          "reform": 1
+        },
+        "by": {
+          "child": {
+            "literal": 3,
+            "correct": 3,
+            "asserted": 4,
+            "expected": 4,
+            "unresolved": 1,
+            "unverified": 1,
+            "different": 1,
+            "wrong": 1
+          },
+          "given": {
+            "literal": 24,
+            "correct": 25,
+            "asserted": 29,
+            "expected": 29,
+            "different": 4,
+            "wrong": 4,
+            "unresolved": 3,
+            "unverified": 3,
+            "reform": 1
+          },
+          "parents": {
+            "literal": 16,
+            "correct": 16,
+            "asserted": 20,
+            "expected": 20,
+            "unresolved": 4,
+            "unverified": 3,
+            "different": 4,
+            "wrong": 4
+          },
+          "patronymic": {
+            "literal": 11,
+            "correct": 11,
+            "asserted": 11,
+            "expected": 11,
+            "unresolved": 2,
+            "unverified": 2
+          },
+          "surname": {
+            "literal": 6,
+            "correct": 6,
+            "asserted": 8,
+            "expected": 8,
+            "unresolved": 7,
+            "unverified": 6,
+            "different": 2,
+            "wrong": 2
+          },
+          "sponsors": {
+            "literal": 22,
+            "correct": 23,
+            "asserted": 24,
+            "expected": 24,
+            "unresolved": 7,
+            "unverified": 7,
+            "different": 1,
+            "wrong": 1,
+            "reform": 1
+          },
+          "B": {
+            "records": 5,
+            "literal": 41,
+            "correct": 42,
+            "asserted": 48,
+            "expected": 48,
+            "mentions": 20,
+            "complete": 15,
+            "omitted_people": 0,
+            "unresolved": 12,
+            "unverified": 11,
+            "mention_unknown": 12,
+            "conflicts": 4,
+            "open": 5,
+            "clear": 0,
+            "different": 6,
+            "wrong": 6,
+            "reform": 1
+          }
+        }
+      },
+      {
+        "id": 2,
+        "section": "B",
+        "population": 28,
+        "total": {
+          "records": 6,
+          "literal": 48,
+          "correct": 49,
+          "asserted": 53,
+          "expected": 53,
+          "mentions": 15,
+          "complete": 14,
+          "omitted_people": 0,
+          "different": 4,
+          "wrong": 4,
+          "unresolved": 13,
+          "mention_unknown": 13,
+          "unverified": 10,
+          "conflicts": 4,
+          "open": 5,
+          "clear": 1,
+          "reform": 1,
+          "shared": 2
+        },
+        "by": {
+          "child": {
+            "literal": 6,
+            "correct": 6,
+            "asserted": 6,
+            "expected": 6
+          },
+          "given": {
+            "literal": 26,
+            "correct": 26,
+            "asserted": 28,
+            "expected": 28,
+            "different": 2,
+            "wrong": 2
+          },
+          "parents": {
+            "literal": 18,
+            "correct": 19,
+            "asserted": 21,
+            "expected": 21,
+            "different": 2,
+            "wrong": 2,
+            "unresolved": 4,
+            "unverified": 3,
+            "reform": 1
+          },
+          "patronymic": {
+            "different": 2,
+            "wrong": 2,
+            "asserted": 20,
+            "expected": 20,
+            "literal": 17,
+            "correct": 18,
+            "unresolved": 1,
+            "unverified": 1,
+            "reform": 1
+          },
+          "surname": {
+            "unresolved": 12,
+            "asserted": 5,
+            "expected": 5,
+            "literal": 5,
+            "correct": 5,
+            "unverified": 9
+          },
+          "sponsors": {
+            "literal": 24,
+            "correct": 24,
+            "asserted": 26,
+            "expected": 26,
+            "unresolved": 9,
+            "unverified": 7,
+            "different": 2,
+            "wrong": 2
+          },
+          "B": {
+            "records": 6,
+            "literal": 48,
+            "correct": 49,
+            "asserted": 53,
+            "expected": 53,
+            "mentions": 15,
+            "complete": 14,
+            "omitted_people": 0,
+            "different": 4,
+            "wrong": 4,
+            "unresolved": 13,
+            "mention_unknown": 13,
+            "unverified": 10,
+            "conflicts": 4,
+            "open": 5,
+            "clear": 1,
+            "reform": 1,
+            "shared": 2
+          }
+        }
+      },
+      {
+        "id": 3,
+        "section": "B",
+        "population": 28,
+        "total": {
+          "records": 5,
+          "literal": 40,
+          "correct": 42,
+          "asserted": 48,
+          "expected": 49,
+          "mentions": 16,
+          "complete": 12,
+          "omitted_people": 0,
+          "different": 6,
+          "wrong": 6,
+          "unresolved": 11,
+          "unverified": 11,
+          "mention_unknown": 9,
+          "conflicts": 4,
+          "open": 5,
+          "clear": 0,
+          "reform": 2,
+          "damaged_fields": 1,
+          "tentative": 1,
+          "first": 0,
+          "any": 0,
+          "choices": 0
+        },
+        "by": {
+          "child": {
+            "literal": 5,
+            "correct": 5,
+            "asserted": 5,
+            "expected": 5
+          },
+          "given": {
+            "literal": 21,
+            "correct": 22,
+            "asserted": 23,
+            "expected": 24,
+            "unresolved": 1,
+            "unverified": 1,
+            "reform": 1,
+            "different": 1,
+            "wrong": 1,
+            "tentative": 1,
+            "first": 0,
+            "any": 0,
+            "choices": 0
+          },
+          "parents": {
+            "literal": 16,
+            "correct": 18,
+            "asserted": 20,
+            "expected": 21,
+            "different": 2,
+            "wrong": 2,
+            "unresolved": 4,
+            "unverified": 4,
+            "reform": 2,
+            "tentative": 1,
+            "first": 0,
+            "any": 0,
+            "choices": 0
+          },
+          "patronymic": {
+            "different": 3,
+            "wrong": 3,
+            "asserted": 19,
+            "expected": 19,
+            "literal": 15,
+            "correct": 16,
+            "unresolved": 1,
+            "unverified": 1,
+            "reform": 1
+          },
+          "surname": {
+            "literal": 4,
+            "correct": 4,
+            "asserted": 6,
+            "expected": 6,
+            "unresolved": 9,
+            "unverified": 9,
+            "different": 2,
+            "wrong": 2
+          },
+          "sponsors": {
+            "literal": 19,
+            "correct": 19,
+            "asserted": 23,
+            "expected": 23,
+            "unresolved": 7,
+            "unverified": 7,
+            "different": 4,
+            "wrong": 4
+          },
+          "B": {
+            "records": 5,
+            "literal": 40,
+            "correct": 42,
+            "asserted": 48,
+            "expected": 49,
+            "mentions": 16,
+            "complete": 12,
+            "omitted_people": 0,
+            "different": 6,
+            "wrong": 6,
+            "unresolved": 11,
+            "unverified": 11,
+            "mention_unknown": 9,
+            "conflicts": 4,
+            "open": 5,
+            "clear": 0,
+            "reform": 2,
+            "damaged_fields": 1,
+            "tentative": 1,
+            "first": 0,
+            "any": 0,
+            "choices": 0
+          }
+        }
+      },
+      {
+        "id": 4,
+        "section": "D",
+        "population": 15,
+        "total": {
+          "records": 4,
+          "literal": 8,
+          "correct": 8,
+          "asserted": 10,
+          "expected": 10,
+          "unresolved": 2,
+          "unverified": 2,
+          "mention_unknown": 2,
+          "different": 2,
+          "wrong": 2,
+          "mentions": 4,
+          "complete": 2,
+          "omitted_people": 0,
+          "conflicts": 2,
+          "open": 2,
+          "clear": 1
+        },
+        "by": {
+          "deceased": {
+            "literal": 8,
+            "correct": 8,
+            "asserted": 10,
+            "expected": 10,
+            "unresolved": 2,
+            "unverified": 2,
+            "different": 2,
+            "wrong": 2
+          },
+          "given": {
+            "literal": 5,
+            "correct": 5,
+            "asserted": 6,
+            "expected": 6,
+            "different": 1,
+            "wrong": 1
+          },
+          "patronymic": {
+            "literal": 2,
+            "correct": 2,
+            "asserted": 2,
+            "expected": 2
+          },
+          "surname": {
+            "unresolved": 2,
+            "unverified": 2,
+            "asserted": 2,
+            "expected": 2,
+            "different": 1,
+            "wrong": 1,
+            "literal": 1,
+            "correct": 1
+          },
+          "D": {
+            "records": 4,
+            "literal": 8,
+            "correct": 8,
+            "asserted": 10,
+            "expected": 10,
+            "unresolved": 2,
+            "unverified": 2,
+            "mention_unknown": 2,
+            "different": 2,
+            "wrong": 2,
+            "mentions": 4,
+            "complete": 2,
+            "omitted_people": 0,
+            "conflicts": 2,
+            "open": 2,
+            "clear": 1
+          }
+        }
+      },
+      {
+        "id": 5,
+        "section": "D",
+        "population": 15,
+        "total": {
+          "records": 5,
+          "literal": 12,
+          "correct": 13,
+          "asserted": 13,
+          "expected": 13,
+          "unresolved": 3,
+          "unverified": 3,
+          "mention_unknown": 3,
+          "mentions": 7,
+          "complete": 7,
+          "omitted_people": 0,
+          "conflicts": 0,
+          "open": 3,
+          "clear": 2,
+          "reform": 1
+        },
+        "by": {
+          "deceased": {
+            "literal": 12,
+            "correct": 13,
+            "asserted": 13,
+            "expected": 13,
+            "unresolved": 3,
+            "unverified": 3,
+            "reform": 1
+          },
+          "given": {
+            "literal": 9,
+            "correct": 10,
+            "asserted": 10,
+            "expected": 10,
+            "reform": 1
+          },
+          "surname": {
+            "unresolved": 3,
+            "unverified": 3,
+            "asserted": 2,
+            "expected": 2,
+            "literal": 2,
+            "correct": 2
+          },
+          "D": {
+            "records": 5,
+            "literal": 12,
+            "correct": 13,
+            "asserted": 13,
+            "expected": 13,
+            "unresolved": 3,
+            "unverified": 3,
+            "mention_unknown": 3,
+            "mentions": 7,
+            "complete": 7,
+            "omitted_people": 0,
+            "conflicts": 0,
+            "open": 3,
+            "clear": 2,
+            "reform": 1
+          },
+          "patronymic": {
+            "literal": 1,
+            "correct": 1,
+            "asserted": 1,
+            "expected": 1
+          }
+        }
+      },
+      {
+        "id": 6,
+        "section": "D",
+        "population": 15,
+        "total": {
+          "records": 2,
+          "different": 2,
+          "wrong": 2,
+          "asserted": 6,
+          "expected": 6,
+          "literal": 4,
+          "correct": 4,
+          "mentions": 3,
+          "complete": 2,
+          "omitted_people": 0,
+          "conflicts": 1,
+          "open": 1,
+          "clear": 0,
+          "unresolved": 1,
+          "unverified": 1,
+          "mention_unknown": 1
+        },
+        "by": {
+          "deceased": {
+            "different": 2,
+            "wrong": 2,
+            "asserted": 6,
+            "expected": 6,
+            "literal": 4,
+            "correct": 4,
+            "unresolved": 1,
+            "unverified": 1
+          },
+          "given": {
+            "different": 1,
+            "wrong": 1,
+            "asserted": 4,
+            "expected": 4,
+            "literal": 3,
+            "correct": 3
+          },
+          "patronymic": {
+            "literal": 1,
+            "correct": 1,
+            "asserted": 1,
+            "expected": 1
+          },
+          "surname": {
+            "different": 1,
+            "wrong": 1,
+            "asserted": 1,
+            "expected": 1,
+            "unresolved": 1,
+            "unverified": 1
+          },
+          "D": {
+            "records": 2,
+            "different": 2,
+            "wrong": 2,
+            "asserted": 6,
+            "expected": 6,
+            "literal": 4,
+            "correct": 4,
+            "mentions": 3,
+            "complete": 2,
+            "omitted_people": 0,
+            "conflicts": 1,
+            "open": 1,
+            "clear": 0,
+            "unresolved": 1,
+            "unverified": 1,
+            "mention_unknown": 1
+          }
+        }
+      }
+    ]
+  },
+  "review": {
+    "status": "pending",
+    "selected": 4,
+    "checked": "",
+    "started": "",
+    "evidence": "",
+    "remaining": false,
+    "pending_draw": false,
+    "separate": 0,
+    "units": []
+  },
+  "forum": {}
+}

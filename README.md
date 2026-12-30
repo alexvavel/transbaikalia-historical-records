@@ -1,24 +1,50 @@
-# Исторические документы Забайкалья
+# Исторические источники по Горбице и Куларкам
 
-**[Опись источников по Горбице и Куларкам](https://alexvavel.github.io/transbaikalia-historical-records/)**
+[Опись источников](https://alexvavel.github.io/transbaikalia-historical-records/) · [Проиндексированные документы](https://alexvavel.github.io/transbaikalia-historical-records/books.html) · [Проверка имён по снимкам](https://alexvavel.github.io/transbaikalia-historical-records/quality.html) · [Условия использования](https://alexvavel.github.io/transbaikalia-historical-records/license.html)
 
-Поиск по годам, месту, виду источника и архивному шифру.
+В описи можно найти дело по году, месту и архивному шифру. В расшифровках можно искать по имени, фамилии и номеру двора. Например, введите `двор 11` в [поиске по книгам](https://alexvavel.github.io/transbaikalia-historical-records/books.html#search).
 
-## [Проиндексированные документы](https://alexvavel.github.io/transbaikalia-historical-records/books.html)
+**Опись** · 251 источник · 1766–1922 · 3 без даты. У части источников есть только описание или ссылка на другую публикацию.
 
-| Источник | Содержание | Шифр ГАЗК |
-|---|---|---|
-| [Исповедная ведомость Горбиченской церкви, 1860](https://alexvavel.github.io/transbaikalia-historical-records/gorbitsa-1860.html) | 568 именных строк по дворам, с указанием возраста и отметками об исповеди и причастии | ф. 282, оп. 1, д. 1783, л. 1–10 |
-| [Метрические книги Куларской и Горбиченской церквей, 1886–1891](https://alexvavel.github.io/transbaikalia-historical-records/books.html#MK) | Шесть книг, 1 227 записей о рождении, браке и смерти | ф. 282, оп. 3, д. 1135, 1139, 1151 |
+**Машинные расшифровки** · 1860, 1886–1891 · 568 именных строк · 1 227 записей. Сохранены дореформенные написания. Сомнительные чтения помечены знаком «?». В некоторых книгах отсутствуют листы или разделы. [Как понимать оценки качества](https://alexvavel.github.io/transbaikalia-historical-records/quality.html).
 
-В общем поиске можно выбрать вид источника. Запрос `двор 11` покажет все строки этого двора. Совпадения в примечаниях отмечены отдельно. В [итоге ведомости](https://alexvavel.github.io/transbaikalia-historical-records/gorbitsa-1860.html#text-totals) писец указал 118 дворов и 578 душ. На доступных листах 568 именных строк.
+| Год | Церковь и дело | Вид источника | В расшифровке |
+| --- | --- | --- | ---: |
+| [1860](https://alexvavel.github.io/transbaikalia-historical-records/gorbitsa-1860.html) | Горбиченская Богоявленская церковь · ГАЗК, ф. 282, оп. 1, д. 1783 | Исповедная ведомость | 568 именных строк |
+| [1886](https://alexvavel.github.io/transbaikalia-historical-records/kularki-1886.html) | Куларская церковь · ГАЗК, ф. 282, оп. 3, д. 1135 | Метрическая книга | 195 записей |
+| [1887](https://alexvavel.github.io/transbaikalia-historical-records/kularki-1887.html) | Куларская церковь · ГАЗК, ф. 282, оп. 3, д. 1135 | Метрическая книга | 215 записей |
+| [1888](https://alexvavel.github.io/transbaikalia-historical-records/kularki-1888.html) | Куларская Богоявленская церковь · ГАЗК, ф. 282, оп. 3, д. 1139 | Метрическая книга | 238 записей |
+| [1889](https://alexvavel.github.io/transbaikalia-historical-records/kularki-1889.html) | Куларская Богоявленская церковь · ГАЗК, ф. 282, оп. 3, д. 1135 | Метрическая книга | 132 записи |
+| [1890](https://alexvavel.github.io/transbaikalia-historical-records/gorbitsa-1890.html) | Горбиченская Богоявленская церковь · ГАЗК, ф. 282, оп. 3, д. 1151 | Метрическая книга | 222 записи |
+| [1891](https://alexvavel.github.io/transbaikalia-historical-records/gorbitsa-1891.html) | Куларская Горбиченская Богоявленская церковь · ГАЗК, ф. 282, оп. 3, д. 1151 | Метрическая книга | 225 записей |
 
-Это машинные расшифровки. Спорные чтения отмечены вопросительным знаком. В некоторых книгах отсутствуют листы или разделы. Снимки не включены.
+[Скачать проект для чтения без интернета](https://github.com/alexvavel/transbaikalia-historical-records/archive/refs/heads/main.zip). Распакуйте архив и откройте [website/pages/index.html](website/pages/index.html). Браузеру не нужны сервер и установка программ. Оригиналы снимков в проект не входят.
 
-[Проверка имён по снимкам](https://alexvavel.github.io/transbaikalia-historical-records/quality.html) объясняет на примере, что означают точность и полнота, как учитываются сомнения и ручные расшифровки. Результаты по книгам можно раскрыть под примером.
+## Как устроен проект
 
-Современную переписку с архивами и персональные данные современников не включаем в расшифровки, поиск и публикации.
+| Раздел | Что в нём |
+| --- | --- |
+| [website/pages](website/pages/) | Готовые страницы описи, поиска, проверки имён и условий использования |
+| [website/sources](website/sources/) | По одной странице на каждую книгу, со ссылками на листы |
+| [sources](sources/README.md) | Тексты для правки, опись, шифры и список включённых книг |
+| [website](website/README.md) | Шаблоны страниц, общий поиск и сборка сайта |
+| [validation](validation/README.md) | Проверки структуры записей, ссылок, состава публикации и согласованности с README |
+| [metrics](metrics/README.md) | Правила сравнения имён, выборка, расчёты и обезличенные счётчики |
+| [ai](ai/README.md) | Инструкции для чтения рукописи и [сравнение способов расшифровки](ai/experiments.md) |
+| [AGENTS.md](AGENTS.md) | Краткие правила работы с проектом |
 
-ГАЗК — Государственный архив Забайкальского края. Для чтения без интернета [скачайте архив](https://github.com/alexvavel/transbaikalia-historical-records/archive/refs/heads/main.zip), распакуйте его и откройте `index.html`.
+## Как внести изменения
 
-[Материалы — CC BY-NC 4.0](LICENSE-CC-BY-NC-4.0.txt) · [Код — PolyForm Noncommercial 1.0.0](LICENSE-PolyForm-Noncommercial-1.0.0.txt) · [Условия использования](LICENSE.md)
+Нужен Python 3.10 или новее. Все команды работают из корня проекта без интернета и внешних библиотек.
+
+```sh
+python3 -B project.py metrics
+python3 -B project.py build
+python3 -B project.py check
+```
+
+Правьте [данные издания](sources/edition.json), [тексты](sources/) или [шаблоны](website/templates/). Команда `build` обновит HTML и README вместе. Затем запустите `check` и проверьте изменения. [Как добавить книгу](sources/README.md#как-добавить-книгу).
+
+[Материалы — CC BY-NC 4.0](LICENSE-CC-BY-NC-4.0.txt) · [Код страниц — PolyForm Noncommercial 1.0.0](LICENSE-PolyForm-Noncommercial-1.0.0.txt) · [Подробнее](LICENSE.md)
+
+<!-- Создано командой python3 -B project.py build из website/templates/readme.md. -->

@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /quality.html
+---
+{% capture body %}{% include pages/quality.html %}{% endcapture %}{{ body | replace: '../pages/', '' | replace: '../sources/', '' | replace: '../../LICENSE-', 'LICENSE-' }}

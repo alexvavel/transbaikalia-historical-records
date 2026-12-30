@@ -1,0 +1,268 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>@CHURCH@ · Метрическая книга @YEAR@ года</title>
+<style>
+@COLOURS@
+*{box-sizing:border-box}body{margin:0 auto;padding:0 clamp(15px,2.6vw,56px) 64px;max-width:2100px;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+header{padding:27px 0 15px}aside{color:var(--muted);font-size:13px}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:normal;margin:0}h1{font-size:clamp(31px,3vw,54px);line-height:1.2;margin-top:4px;letter-spacing:-.03em}nav{display:flex;gap:6px;align-items:center;padding:10px 0 13px;border-bottom:1px solid var(--line);background:var(--paper);position:sticky;top:0;z-index:4;flex-wrap:wrap}
+button,input{font:inherit;font-size:14px;border-radius:6px;padding:9px 14px;color:inherit}button{border:0;background:transparent;cursor:pointer;white-space:nowrap}button:hover{background:var(--hover)}button[aria-pressed=true]{background:var(--link);color:white;font-weight:600;text-decoration:underline 2px;text-underline-offset:4px}button span{margin-left:5px;font-variant-numeric:tabular-nums}input{width:clamp(240px,25vw,425px);border:1px solid var(--control);background:white;padding-left:36px;height:39px}label{margin-left:auto;position:relative}svg{position:absolute;left:11px;top:10px;fill:none;stroke:var(--muted);stroke-width:1.8}input:focus{outline:3px solid var(--focus);outline-offset:2px}
+nav button:hover:not([aria-pressed=true]){text-decoration:underline;text-underline-offset:4px}
+section :is(a,button,summary){scroll-margin-top:calc(var(--nav,64px) + 92px)}
+h2{font-size:26px;margin:21px 0 11px}h2 small{font:15px Arial;color:var(--muted);margin-left:5px}table{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:clamp(14px,1.05vw,18px)}th,td{text-align:left;vertical-align:top;padding:12px clamp(6px,.7vw,16px);border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{font:600 clamp(12px,.91vw,15px)/1.35 Arial,sans-serif;color:var(--ink)}thead th{background:var(--header);position:sticky;top:var(--nav,63px);z-index:2;vertical-align:middle;hyphens:auto}td+td,thead th+th{border-left:1px solid var(--divider)}
+.month th{background:var(--band);padding:6px 10px;font-size:14px}td.no_m,td.no_f,thead th:nth-child(-n+2){text-align:center;padding-left:2px;padding-right:2px;font-variant-numeric:tabular-nums;white-space:nowrap}td.no_m,td.no_f{white-space:normal}
+.child{font-weight:600}.empty{color:var(--muted);font:normal .92em/1.3 Arial,sans-serif}.signatures,.remarks,.clergy,.burial_and_place,.confession_and_communion{font-size:.93em;color:var(--muted)}b{font-weight:750;color:var(--ink)}tr.record:hover{background:var(--hover)}.twin{display:block;font-size:12px;color:var(--muted);font-weight:400}p{margin:6px 0 18px;color:var(--muted)}section+section{margin-top:30px}#result:not(:empty){display:block;margin:15px 0;font-weight:600}footer{margin-top:24px;color:var(--muted);font-size:13px} [hidden]{display:none!important}
+@media(max-width:1100px){body{padding:0 12px 30px}th,td{padding:9px 5px}table{font-size:13px}input{width:225px}button{padding:9px}thead th{font-size:11px}}
+@media(max-width:900px){nav{gap:3px}label{order:-1;width:100%}input{width:100%}button{font-size:13px;padding:8px 7px}button span{margin-left:2px}header{padding:15px 0 4px}aside{font-size:12px}h2{font-size:23px}table,tbody,.month,.month th{display:block;width:100%}thead,colgroup{display:none}.record{display:block;border-bottom:1px solid var(--line);padding:9px 0}td,td+td,td.no_m,td.no_f{display:grid;grid-template-columns:32% 1fr;text-align:left;border:none;padding:4px 0;gap:8px;font-size:15px}td:before{content:attr(data-label);font:13px/1.4 Arial;color:var(--muted)}td:has(.empty){display:none}.month th{position:sticky;top:var(--nav);z-index:2}.record td>div{min-width:0}.record .child{font-size:17px}}
+@media(max-width:420px){button{font-size:12px;padding:7px 5px}button span{margin-left:0}button[data-filter=M] span{display:none}}
+@media print{nav,header aside span{display:none}body{padding:0}thead th{position:static}tr{break-inside:avoid}}
+nav{gap:4px}nav button{padding-inline:11px}#M th:nth-child(2){white-space:normal;text-align:left}#M td.marriage_no{text-align:center}.attachment td{padding:0;background:var(--note)}.attachment details+details{border-top:1px solid var(--line)}details{scroll-margin-top:calc(var(--nav,64px) + 14px)}tr.record{scroll-margin-top:calc(var(--nav,64px) + 92px)}summary{font-size:14px;color:var(--link);display:flex;align-items:baseline;gap:9px;padding:9px 13px;cursor:pointer;font-weight:550;list-style:none}summary::-webkit-details-marker{display:none}summary:before{content:'+';font-weight:500;font-size:18px;line-height:1;min-width:12px}details[open]>summary:before{content:'−'}summary small{margin-left:auto;color:var(--muted);font-size:12px;font-weight:400;text-align:right;max-width:40%}summary:hover{background:var(--hover)}.tag{display:inline-block;font-size:12px;color:var(--ink);background:var(--band);padding:2px 6px;border-radius:4px;margin-left:8px}.letter{max-width:78ch;margin:0 4px 16px 34px;font:17px/1.48 Georgia,"Times New Roman",serif;overflow-wrap:anywhere;padding-right:20px}.letter p{color:var(--ink);margin:.32em 0}.letter .caution,.jump,.letter h3{font:14px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif}.letter h3{color:var(--ink);font-weight:bold;margin:1.1em 0 .4em}.letter .caution{padding-left:10px;border-left:3px solid var(--control);color:var(--ink);margin:5px 0 12px}.jump{color:var(--link);text-underline-offset:3px;display:inline-block;margin:5px 0}.excerpt{border-left:2px solid var(--control);padding-left:14px;margin:14px 0}#other details{border-bottom:1px solid var(--line)}#other summary{padding:13px 10px}#other h2{border-bottom:1px solid var(--line);padding:12px 0;margin:8px 0 0}
+tr.record:is(:target,.active),#sources tr:is(.selected,:target),details:is(.active,:target)>summary{
+ background:var(--selection);outline:2px solid var(--accent);outline-offset:-2px
+}
+details:is(.active,:target)>summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+@media(max-width:900px){
+ tr.record:is(:target,.active){margin-inline:-8px;padding-inline:8px}
+}
+summary:hover>span{text-decoration:underline;text-underline-offset:3px}
+#other{margin-top:24px}footer{padding-bottom:16px}#other,summary{overflow-wrap:anywhere}
+@media(max-width:1100px){nav button{padding-inline:7px;font-size:13px}nav input{width:210px}}
+@media(max-width:900px){nav input{width:100%}nav button{padding:7px}nav{gap:3px}#M td.marriage_no{text-align:left}.attachment,.attachment td{display:block;width:100%}.attachment td:before{display:none}.letter{margin-left:14px;font-size:16px;padding-right:10px}summary{font-size:14px;flex-wrap:wrap;gap:3px 6px;align-items:baseline}summary span{flex:1 1 78%}summary small{margin-left:18px;max-width:100%;text-align:left}.tag{margin-left:4px}tr.record{scroll-margin-top:calc(var(--nav) + 38px)}}
+@media(max-width:595px){nav button{font-size:12px;padding:7px 6px}nav button span{display:none}nav{justify-content:space-between} }
+@media(max-width:370px){nav button{padding:6px 3px;font-size:11px}}
+thead th:last-child,td.source{text-align:center;padding-left:2px;padding-right:2px}thead th:last-child{font-size:12px}
+.scan{display:inline-block;color:var(--link);font:500 13px/1.6 -apple-system,BlinkMacSystemFont,Arial,sans-serif;font-variant-numeric:tabular-nums;padding:2px 3px;border-radius:3px;overflow-wrap:anywhere}.scan:hover,.scan:focus{background:var(--hover);color:var(--focus)}.originals{font:13px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:var(--muted);margin-top:10px}.originals .scan{margin-left:5px}
+@media(max-width:1150px){.scan{font-size:12px;padding-inline:1px}thead th:last-child{font-size:11px}th{padding-inline:4px}}
+@media(max-width:900px){td.source{text-align:left;padding:0}.scan{font-size:15px;padding:0 4px 4px 0}.originals{padding-top:7px}}
+nav{column-gap:3px;row-gap:6px}
+nav button{font-size:14px;padding:9px 11px;line-height:1.4}
+nav button span{display:inline;margin-left:3px;font-size:.94em}
+nav button[data-filter=texts]{position:relative;margin-left:17px}
+nav button[data-filter=texts]::before{position:absolute;content:"";left:-10px;top:18%;height:64%;border-left:1px solid var(--line)}
+nav input{width:clamp(216px,20vw,345px)}
+#sources table{max-width:1180px}
+#sources th,#sources td{text-align:left;vertical-align:middle;white-space:normal;padding:10px 14px}
+#sources tr:hover{background:var(--hover)}
+#sources tr[id]{scroll-margin-top:calc(var(--nav,64px) + 55px)}
+#sources td:first-child{font-variant-numeric:tabular-nums;font-weight:650}
+#sources th:last-child{font-size:inherit}
+#sources .filename{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.93em;overflow-wrap:anywhere}
+#sources td:nth-child(3){color:var(--muted)}
+#sources a,#texts .refs a{color:var(--link);text-underline-offset:3px}
+#sources a:hover,#texts .refs a:hover{color:var(--focus);text-decoration-color:currentColor}
+
+
+#sources .back{display:block;font:14px/1.6 system-ui,sans-serif}
+#texts details{border-bottom:1px solid var(--line)}
+#texts summary{padding:12px 11px}
+#texts .refs{display:flex;gap:6px 15px;flex-wrap:wrap;margin:0 0 12px;font:14px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+#texts .refs:empty{display:none}
+#texts h2,#sources h2{margin-bottom:16px}
+#texts .letter{max-width:80ch}
+@media(min-width:901px) and (max-width:1210px){nav button{font-size:13px;padding-inline:7px}nav input{width:214px}nav button span{margin-left:1px}}
+@media(max-width:1050px){nav label{order:-1;width:100%}nav input{width:100%}nav button{padding:8px 9px;font-size:13px}nav{justify-content:flex-start}}
+@media(max-width:900px){#sources table{display:table}#sources thead{display:table-header-group}#sources tbody{display:table-row-group}#sources tr{display:table-row}#sources td,#sources th{display:table-cell;border-bottom:1px solid var(--line);padding:9px 7px}#sources td:before{content:none}#sources td:nth-child(n+2){border-left:1px solid var(--divider)}#sources colgroup{display:table-column-group}#sources th:last-child{font-size:11px}}
+@media(max-width:760px){nav{display:grid;grid-template-columns:repeat(4,1fr);gap:3px}nav label{grid-column:1/-1;margin:0 0 4px}nav button{padding:7px 3px;font-size:13px}nav button[data-filter=texts]{margin:0;grid-column:span 2}nav button[data-filter=sources]{grid-column:span 2}nav button[data-filter=texts]::before{display:none}nav button[data-filter=sources]{position:relative}nav button[data-filter=sources]:before{position:absolute;content:'';left:-2px;top:16%;height:68%;border-left:1px solid var(--line)}
+#sources table,#sources tbody{display:block}#sources colgroup,#sources thead{display:none}#sources tr[id]{display:grid;grid-template-columns:65px minmax(0,1fr);padding:10px 6px;gap:2px 6px;border-bottom:1px solid var(--line)}#sources td,#sources td:nth-child(n+2){display:block;border:0;padding:2px 4px;font-size:14px}#sources td:nth-child(1){grid-row:span 2;font-size:15px}#sources .filename{font-size:13px}#sources td:nth-child(n+2){grid-column:2}#sources h2,#texts h2{font-size:22px}}
+@media(max-width:480px){nav{grid-template-columns:auto auto auto auto;justify-content:stretch}nav label,nav input{min-width:0;width:100%}nav button{font-size:12px;padding:7px 1px}nav button span{margin-left:1px}nav button[data-filter=M] span{display:inline}}
+@media(max-width:355px){nav button{font-size:11px}}
+@media print{nav{display:none}}
+.prose th:nth-child(2){text-align:left;white-space:normal}
+@media(min-width:901px){.prose td.number{text-align:center}.prose td.entry div{max-width:100ch}}
+.leaf{display:block;font:12px/1.45 -apple-system,BlinkMacSystemFont,Arial,sans-serif;color:var(--muted);margin-top:3px}
+@media print{#other details,details .letter,details[open]{display:block}tr.record{break-inside:avoid}}
+.ditto{font-size:0}.ditto::after{content:'″';font:18px Georgia,serif}
+.limits{margin:7px 0 0;color:var(--ink);padding-left:10px;border-left:3px solid var(--control)}
+.book h1 span{white-space:nowrap}
+.book aside{margin-bottom:8px}
+.book nav{margin-top:6px}
+.book #sources table{max-width:none}
+.book footer p{margin-bottom:10px}
+@media(min-width:1220px){
+ .book table{font-size:14px}
+ .book th,.book td{padding-inline:7px}
+ .book thead th{font-size:12px}
+ .book nav input{width:250px}
+}
+</style>
+<body class="site">@SITE_HEADER@<main class="book"><h1>@CHURCH@ <span>· @YEAR@</span></h1><aside>Метрическая книга &nbsp;·&nbsp; Машинная расшифровка &nbsp;·&nbsp; @REFERENCE@ </aside>%LIMITS%
+
+<nav aria-label="Разделы"><button data-filter="all" aria-pressed="true">Все <span>@N_all@</span></button><button data-filter="B">Рождения <span>@N_B@</span></button><button data-filter="M">Браки <span>@N_M@</span></button><button data-filter="D">Умершие <span>@N_D@</span></button><button data-filter="texts">Справки и тексты <span>@N_texts@</span></button><button data-filter="sources">Источники <span>@N_sources@</span></button><label><svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg><input type="search" aria-label="Поиск по записям" placeholder="Фамилия, место, снимок…"></label></nav>
+<output id="result" aria-live="polite"></output>
+@ENTRIES@
+<section id="other"><h2>Другие тексты книги</h2>@MORE@</section>
+<section hidden id="texts"><h2>Справки и тексты <small>@N_texts@</small></h2><div id="textList"></div></section><section hidden id="sources"><h2>Источники <small>@N_sources@</small></h2><table><colgroup><col style="width:11%"><col style="width:52%"><col style="width:37%"></colgroup><thead><tr><th>Снимок</th><th>Исходный файл</th><th>Другая копия</th></tr></thead><tbody>@FILES@</tbody></table></section>
+<footer><p>@PROJECT_TITLE@ · @RIGHTS@</p>Даты по книге. Цифры в конце строки ведут к источнику. Знак 〃 передаёт повтор, ∅ обозначает пустую графу, а тире (—) сохраняет знак на листе. Варианты даны через косую черту, вопросительный знак отмечает сомнение. Введите ? отдельно, чтобы найти сомнения. [неразб.] — не удалось прочесть, [вне] — текст за границей снимка или закрыт, [утр] и […] — утрата. Снимки в издание не входят.</footer></main>
+<script>
+const $=s=>document.querySelector(s), all=s=>[...document.querySelectorAll(s)], norm=s=>s.toLowerCase().replace(/ё/g,'е').replace(/[\u0300-\u036fъ]/g,'').replace(/[іѵ]/g,'и').replace(/ѣ/g,'е').replace(/ѳ/g,'ф').replace(/[^а-яa-z0-9]+/g,' ').trim()
+
+@SEARCH_HELPER@
+const records=all('tr.record'), buttons=all('nav button'),box=$('input[type=search]'),extras=all('#other details'),sourceRows=all('#sources tbody tr')
+const byId=id=>document.getElementById(id), list=$('#textList')
+let mode='all',origin=null
+for(const tr of records){
+ tr.words=searchable([...tr.cells].map(td=>td.textContent).join(' '))+' '+norm(tr.dataset.search+' '+[...tr.querySelectorAll('.scan')].map(a=>a.dataset.file).join(' '))
+ tr.note=tr.nextElementSibling?.classList.contains('attachment')?tr.nextElementSibling:null
+}
+const groups=new Map()
+for(const d of all('details')){
+ const key=d.dataset.group
+ if(!groups.has(key))groups.set(key,[])
+ groups.get(key).push(d)
+}
+function recordLabel(r){
+ const name={B:'Рождение',D:'Смерть',M:'Брак'}[r.dataset.kind]
+ return name+' № '+r.dataset.number.replace(/\^\{(.*?)\}/g,'$1')
+}
+function jump(target, label){
+ const a=document.createElement('a')
+ a.className='jump';a.href='#'+target;a.textContent=label;return a
+}
+for(const [key,items] of groups){
+ const base=items.find(x=>x.closest('#other')) || items[0]
+ const copy=base.cloneNode(true);copy.id='text-'+key
+ const refs=document.createElement('div');refs.className='refs'
+ const letter=copy.querySelector('.letter')
+ const refWords=[],seen=new Set()
+ for(const d of items){
+  const rec=d.closest('tr.attachment')?.previousElementSibling
+  if(!rec)continue
+  if(!seen.has(rec.id)){
+    seen.add(rec.id);refWords.push(rec.words);refs.append(jump(rec.id,recordLabel(rec)+' ↑'))
+  }
+  if(d!==base && base.closest('#other')){
+   d.querySelector('.letter').append(jump(copy.id,'Полный текст ↗'))
+  }else if(d!==base){
+   for(const msg of d.querySelectorAll('.caution')){
+    if(!letter.textContent.includes(msg.textContent))letter.append(msg.cloneNode(true))
+   }
+  }
+ }
+ letter.prepend(refs);copy.linked=refWords.join(' ');list.append(copy)
+}
+const texts=all('#textList details')
+for(const [n,d] of all('details').entries()){
+ if(!d.id)d.id='note-'+n
+ d.words=searchable([...d.querySelectorAll('summary span,.letter p,.letter h3,.caution,.originals')].map(x=>x.textContent).join(' ')+' '+(d.linked||''))
+}
+for(const row of sourceRows)row.words=norm([...row.cells].map(c=>c.textContent).join(' ')+' '+row.dataset.hashes)
+for(const [i,a] of all('a.scan').entries())a.id='pointer-'+i
+function show(){
+ const q=norm(box.value).split(' ').filter(Boolean);let n=0,more=0
+ if(mode!=='sources' && /(?:^|\s)\?(?:\s|$)/.test(box.value))q.push('?')
+ const docs=mode==='texts',src=mode==='sources',hasQuery=q.length>0
+ const test=s=>q.every(w=>s.includes(w))
+ for(const s of all('#B,#M,#D')){
+  const eligible=mode==='all'||mode===s.id
+  if(!s.querySelector('table')){s.hidden=!eligible||(mode==='all'&&hasQuery);continue}
+  let count=0
+  for(const g of s.querySelectorAll('tbody')){
+   let hits=0
+   for(const tr of g.querySelectorAll('.record')){
+    const ds=tr.note?[...tr.note.querySelectorAll('details')]:[]
+    const baseMatch=test(tr.words)
+    const any=baseMatch||ds.some(d=>test(tr.words+' '+d.words))
+    tr.hidden=!eligible||!any
+    if(tr.note){
+     tr.note.hidden=tr.hidden
+     for(const item of ds){
+      const match=hasQuery&&q.some(x=>item.words.includes(x))&&test(tr.words+' '+item.words)
+      item.hidden=!(baseMatch||match)
+      item.open=!tr.hidden&&!item.hidden&&match
+     }}
+    if(!tr.hidden)hits++
+   }
+   g.hidden=!hits;count+=hits
+  }
+  for(const table of s.querySelectorAll('table')) table.hidden=!table.querySelector('tbody:not([hidden])')
+  s.hidden=!count;s.querySelector('h2 small').textContent=count;n+=count
+ }
+ for(const item of extras){
+  item.hidden=mode!=='all'||!test(item.words)
+  item.open=hasQuery&&!item.hidden
+  if(!item.hidden)more++
+ }
+ $('#other').hidden=more===0
+ $('#texts').hidden=!docs;$('#sources').hidden=!src
+ if(docs){
+  for(const d of texts){d.hidden=!test(d.words);d.open=hasQuery&&!d.hidden;if(!d.hidden)n++}
+  $('#texts h2 small').textContent=n
+ }
+ if(src){
+  for(const r of sourceRows){r.hidden=!test(r.words);if(!r.hidden)n++}
+  $('#sources h2 small').textContent=n
+ }
+ box.placeholder=src?'Номер снимка или файл…':docs?'Поиск по текстам…':'Фамилия, место, снимок…'
+ box.setAttribute('aria-label',box.placeholder.replace('…',''))
+ $('#result').textContent=hasQuery&&!(mode==='M'&&!$('#M table'))?(!n&&!more?'Совпадений нет. Попробуйте другой запрос.':src||docs?'':'Записей — '+n+(more?' · Других текстов — '+more:'')):''
+ for(const b of buttons)b.setAttribute('aria-pressed',b.dataset.filter===mode)
+}
+function save(){
+ const snap={mode,q:box.value,y:scrollY,origin,active:$('.active')?.id,opened:all('details[open]').map(x=>x.id)}
+ history.replaceState(snap,'',location.href)
+}
+function selectSource(id){
+ for(const row of sourceRows){
+  const selected=id===row.id
+  row.classList.toggle('selected',selected)
+  row.querySelectorAll('.temporary').forEach(el=>el.remove())
+  if(!selected||!origin)continue
+  const anchor=byId(origin)
+  if(!anchor||anchor.getAttribute('href')!=='#'+id)continue
+  const more=row.querySelector('td.filename')
+  const back=document.createElement('a')
+  back.className='temporary back';back.href='#'+origin
+  back.textContent=anchor.closest('details')?'← К тексту':'← К записи'
+  back.addEventListener('click',e=>{e.preventDefault();history.back()})
+  more.append(back)
+ }
+}
+function topMode(next){
+ if(next!==mode&&(next==='sources'||mode==='sources'))box.value=''
+ for(const r of all('.active'))r.classList.remove('active')
+ mode=next;origin=null
+ history.replaceState(null,'',location.pathname+location.search)
+ selectSource('');show();window.scrollTo(0,0)
+}
+for(const b of buttons)b.onclick=()=>topMode(b.dataset.filter)
+box.oninput=()=>{if(mode==='sources'){origin=null;selectSource('');history.replaceState(null,'',location.pathname+location.search)}show();window.scrollTo(0,0)}
+function go(id,from=null){
+ const t=byId(id);if(!t)return
+ origin=from
+ if(t.matches('#sources tr')){mode='sources';box.value=''}
+ else if(t.closest('#texts')){mode='texts';box.value=''}
+ else if(!t.getClientRects().length){mode='all';box.value=''}
+ show();selectSource(id)
+ for(const r of all('.active'))r.classList.remove('active')
+ t.classList.add('active')
+ if(t.tagName==='DETAILS')t.open=true
+ if(t.note)t.note.querySelectorAll('details').forEach(el=>el.open=true)
+ document.documentElement.style.setProperty('--nav',$('nav').offsetHeight+'px')
+ t.scrollIntoView({block:t.matches('#sources tr')?'center':'start'})
+ if(t.matches('#sources tr'))t.focus({preventScroll:true})
+}
+document.addEventListener('click',ev=>{
+ const a=ev.target.closest('a.jump,a.scan')
+ if(!a||ev.metaKey||ev.ctrlKey||ev.altKey||ev.shiftKey||ev.button!==0)return
+ ev.preventDefault();save()
+ const id=decodeURIComponent(a.hash.slice(1))
+ const from=a.classList.contains('scan')?a.id:null
+ history.pushState({from},'',a.hash);go(id,from)
+})
+history.scrollRestoration='manual'
+function restore(){
+ for(const r of all('.active'))r.classList.remove('active')
+ const snap=history.state
+ let id=''
+ try{id=decodeURIComponent(location.hash.slice(1))}catch{}
+ if(snap?.mode){
+  mode=snap.mode;box.value=snap.q;origin=snap.origin;show();selectSource(id)
+  if(snap.active)byId(snap.active)?.classList.add('active')
+  const open=new Set(snap.opened);for(const item of all('details'))item.open=open.has(item.id)
+  window.scrollTo(0,snap.y)
+ }else if(id&&byId(id))go(id,snap?.from)
+ else {mode='all';box.value='';show();selectSource('');window.scrollTo(0,0)}
+}
+window.addEventListener('popstate',restore)
+new ResizeObserver(()=>document.documentElement.style.setProperty('--nav',$('nav').offsetHeight+'px')).observe($('nav'))
+restore()
+
+</script></body></html>

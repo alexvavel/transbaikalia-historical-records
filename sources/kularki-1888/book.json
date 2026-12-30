@@ -1,0 +1,1073 @@
+{
+  "year": "1888",
+  "church": "Куларская Богоявленская церковь",
+  "ref": "ГАЗК, ф. 282, оп. 3, д. 1139",
+  "frames": [
+    {
+      "id": "00",
+      "files": [
+        {
+          "name": "00.jpg",
+          "sha256": "6cd13e474c1489ee45b9c4725fe239ed8499690e11ecdc3d1e916753c05615a2"
+        },
+        {
+          "name": "282-3-1139_00.jxl",
+          "sha256": "2c72d16c8395f2f022a4f844ac063d5fb435e65292a66e06ecc6f3ffba5f11b9"
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "files": [
+        {
+          "name": "01.jpg",
+          "sha256": "4ad31563fc876f1dd3bbcac9196f376ef5532c9489f435d6afd116305d9a904b"
+        },
+        {
+          "name": "282-3-1139_01.jxl",
+          "sha256": "7835eb4e40205b3c05afb84bc1bee54e1652ce7a5e94da0ff14987154051d207"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "files": [
+        {
+          "name": "02.jpg",
+          "sha256": "7b2206c536b806f0ec7eed903591a19b18e62afa988ba9ad2b88cde9920d42a5"
+        },
+        {
+          "name": "282-3-1139_02.jxl",
+          "sha256": "02803a44f4e8b7fb113cf661af6c08ce722eaa5a9d003667e6a36c43b591f9db"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "files": [
+        {
+          "name": "03.jpg",
+          "sha256": "e986b756b6cf8e1a62ede1bfe94e2e9c8c90d228efa904cf4372fe23c4cdea61"
+        },
+        {
+          "name": "282-3-1139_03.jxl",
+          "sha256": "536bf964a5a2145ce64cc78c845a03d39f43d00127c216540c37b192f869f2cd"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "files": [
+        {
+          "name": "04.jpg",
+          "sha256": "358ee2c03c4a964fab73e7a743b6ae242fb9bfab9a839c663338bee132686a1c"
+        },
+        {
+          "name": "282-3-1139_04.jxl",
+          "sha256": "39cf6b720bcd97414e8c7d8fc7c93f69b3f8b9402b5891e0a6ec97fbff379612"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "files": [
+        {
+          "name": "05.jpg",
+          "sha256": "2cae16da97af6f5e8c8a66d6b9c2326e93790eb7e982b2a3584d5e34ea396205"
+        },
+        {
+          "name": "282-3-1139_05.jxl",
+          "sha256": "7a4309fd172e91bab9a15cd0ca2133f403ed844d2186e599f3b64896836e6901"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "files": [
+        {
+          "name": "06.jpg",
+          "sha256": "3e98cfabfc158fb03b884e94975ef9ecf257fdf59d66918ef10f453cd52168ee"
+        },
+        {
+          "name": "282-3-1139_06.jxl",
+          "sha256": "cd13e51f0fd0ee3eb2f3405e2b33402df94d4de247a10f52a6bed8dc461e6430"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "files": [
+        {
+          "name": "07.jpg",
+          "sha256": "a17ce43bc4b1d2c90ad2a065609c7d7d525ab47338cb90297e10cc3f48dbd172"
+        },
+        {
+          "name": "282-3-1139_07.jxl",
+          "sha256": "28f68df33f66736f3ca880683e258cfe191ed6ee054b16555bb299a810c58d2e"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "files": [
+        {
+          "name": "08.jpg",
+          "sha256": "689e8f510bd722cb2953a919ce78c876d705b64d107251fce5adf017bfe181b2"
+        },
+        {
+          "name": "282-3-1139_08.jxl",
+          "sha256": "d9272caf58fa4b98886bd0335ff844841e28ab7d4faf85baa2023dc6e478ce11"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "files": [
+        {
+          "name": "09.jpg",
+          "sha256": "b150e725b6c85faafd5729ffba37ad6f02aca9bfb7946c8b491ab1727166d424"
+        },
+        {
+          "name": "282-3-1139_09.jxl",
+          "sha256": "da882c1ca418cc6ac097c97ea7c94c18f88b3d46c8381b6bebd9d9bcc833e873"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "files": [
+        {
+          "name": "10.jpg",
+          "sha256": "a446e9fe55c04ca3b7a072a2c3c1525318bfdd3f72acaf6ad3047de983b452cb"
+        },
+        {
+          "name": "282-3-1139_10.jxl",
+          "sha256": "1a1c847588a9dda0538ad1e595bc7758a8da5eedea62b698d0231d85f6bf0786"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "files": [
+        {
+          "name": "11.jpg",
+          "sha256": "87f91779e47a3018c76fd5709c86bbdfd97ee794fe8307dcf46a86ac2240d8ea"
+        },
+        {
+          "name": "282-3-1139_11.jxl",
+          "sha256": "0734252d46f58ce347dfc8c5725d6fc81d11f298f06387c79e0d08976a08d4c8"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "files": [
+        {
+          "name": "12.jpg",
+          "sha256": "eb6c5e4a6df87df73cfd43e545bcd76779f754b64aabb9959a1f550a0c3d1a90"
+        },
+        {
+          "name": "282-3-1139_12.jxl",
+          "sha256": "c3ad6e1aed890ed0bcae7dc4f9490cd63d7fdfa4fe563b722255b677a59fd403"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "files": [
+        {
+          "name": "13.jpg",
+          "sha256": "91dbc1aa0ad2308985ccfbb17138bd189f45a2f7e8d5b21fd9489547b4a1163b"
+        },
+        {
+          "name": "282-3-1139_13.jxl",
+          "sha256": "b09020a288b8889839443b7680aedc1c1f740cb2ed7965fee92989aaceedb38a"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "files": [
+        {
+          "name": "14.jpg",
+          "sha256": "b81711ff2b6210dc415f5eea7c43d3d276b676a2ceb384a21b39d59cc3eaa016"
+        },
+        {
+          "name": "282-3-1139_14.jxl",
+          "sha256": "51d8f5e6ec3987df45ba737dfca62b474ef8a8bf2a992d9e578fe5c926666cb8"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "files": [
+        {
+          "name": "15.jpg",
+          "sha256": "8e2c4bde9a48cbf2e083d2645bd3393a46e9991f0b08ef1352f418ffa4a786d8"
+        },
+        {
+          "name": "282-3-1139_15.jxl",
+          "sha256": "a601b3ea537f4f837004c85782828c95c5ee83ab8fa7b05a73821565f879da2e"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "files": [
+        {
+          "name": "16.jpg",
+          "sha256": "e93dd2e430da1b11fd59ac56cab577d7a16686b94aed6a7ada373859d7952203"
+        },
+        {
+          "name": "282-3-1139_16.jxl",
+          "sha256": "866f9d9000232612f696abe8bef6f8c1044a94be91ca1695ace6bb3ac994b60d"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "files": [
+        {
+          "name": "17.jpg",
+          "sha256": "2e55d9d4cc6f1eb3a4d4f679df4ce915fd0a0d9e6fbf63e55d8db0bb4cf373b9"
+        },
+        {
+          "name": "282-3-1139_17.jxl",
+          "sha256": "0759d0b03bf390a9a5deb90aeec3e17a686ab6019b0593a517325b803fb70549"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "files": [
+        {
+          "name": "18.jpg",
+          "sha256": "5204e33c301c17b51a9746258b30e6d179514f43051ccadff52f7d2e009eb425"
+        },
+        {
+          "name": "282-3-1139_18.jxl",
+          "sha256": "c5f2871a46870016f7604f8664b89185b76fe20ab23164191ad2bbd292dee777"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "files": [
+        {
+          "name": "19.jpg",
+          "sha256": "e4333e269e0c16a2e18da4dba9725663f4a36e06656a429f26bfe95ae7fc1fe8"
+        },
+        {
+          "name": "282-3-1139_19.jxl",
+          "sha256": "2249269d8aed02f8c5942907154c340cefad2fe3eea4fb600896f7e9a5b9f743"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "files": [
+        {
+          "name": "20.jpg",
+          "sha256": "a5d8ef2c9a4a45e9dff7278f4bbce021299ccc8d64338a1b37d39207ac006cd1"
+        },
+        {
+          "name": "282-3-1139_20.jxl",
+          "sha256": "d364203b01274ca06ff47775dc1b11bea37ac1d5531cff0f651b7e7c027f5476"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "files": [
+        {
+          "name": "21.jpg",
+          "sha256": "516f4bbf85bc7edeef9c81b41068c89afe45ba3731f890ff202fdf551a60dabe"
+        },
+        {
+          "name": "282-3-1139_21.jxl",
+          "sha256": "4c7b7b0800bf36063b5a46e5261f9aabddaa43e9d95b6f15f17aa09e2965b889"
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "files": [
+        {
+          "name": "22.jpg",
+          "sha256": "99056a4c529c299c642174cebc6f2fd2981e1a61969e2cc257fa5c99a2bab80c"
+        },
+        {
+          "name": "282-3-1139_22.jxl",
+          "sha256": "13659175a7e3a7d91949e692e7b16934ec676f697522ec7ae58fe292124d2e46"
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "files": [
+        {
+          "name": "23.jpg",
+          "sha256": "ae18d0ac16ce2f96ddf0c66104c5b065783c9bbe19b9529f0d010bf6c0487a16"
+        },
+        {
+          "name": "282-3-1139_23.jxl",
+          "sha256": "5702bf067433c6f47f4333703c8610b84de4e864ee1ead6bd877fac0e2d83d14"
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "files": [
+        {
+          "name": "24.jpg",
+          "sha256": "e9c52a54d27e6ae8de2c97fc1cb6fe6281e78d459adaac201918dbf49aa2e48e"
+        },
+        {
+          "name": "282-3-1139_24.jxl",
+          "sha256": "07e69265f1b557855375114d4f808e59735c9bcc8983d98c5d34187101f37c13"
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "files": [
+        {
+          "name": "25.jpg",
+          "sha256": "8f92ddfbbfb69d33759a522710dc0952a91b2a3f07d1c701fbb53dfef70c90b2"
+        },
+        {
+          "name": "282-3-1139_25.jxl",
+          "sha256": "5c34cde62fa51b00daf38920c57107d56360fa8f8f311c927722c7a40a6bddce"
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "files": [
+        {
+          "name": "26.jpg",
+          "sha256": "35041ba78dfe1ee479f6144026389683dc9e68a967fe1cef793f7925b4d4c1ec"
+        },
+        {
+          "name": "282-3-1139_26.jxl",
+          "sha256": "e9b5a80043322e0462bef5e8e36e2a3a7c1ffc9e558ee8977acdfeb01f28326c"
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "files": [
+        {
+          "name": "27.jpg",
+          "sha256": "bc63a6d195aae0e4d6e6f04dad79f5138209f05eddace5d8e54420ac6fb5beb9"
+        },
+        {
+          "name": "282-3-1139_27.jxl",
+          "sha256": "4a37fc8079c68cdc4952c1680113c80071e31e4eab9a6c92a017fa738c996894"
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "files": [
+        {
+          "name": "28.jpg",
+          "sha256": "3c6e7f60eb07ed123758a026d65b13b91e1c2fb7010358b7c369259d8fad970f"
+        },
+        {
+          "name": "282-3-1139_28.jxl",
+          "sha256": "a32be47e1c70fcca2e5c96de029580ecbdcd89ea8f38bb3e199ba194f72f5114"
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "files": [
+        {
+          "name": "29.jpg",
+          "sha256": "dcd544d555fd2c5af914c9979284df28f8d98158f7d4665024abb3ed3fc8333c"
+        },
+        {
+          "name": "282-3-1139_29.jxl",
+          "sha256": "8ffa2c1a4f3aca8a558356cbbf77bcbaff097ca7a0dd94ea009ba68a255a71b0"
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "files": [
+        {
+          "name": "30.jpg",
+          "sha256": "b7f22822b0a4efdada7c3d664619d0e8df08b03fa6d2a3cbdba977129ed136fb"
+        },
+        {
+          "name": "282-3-1139_30.jxl",
+          "sha256": "234dc4fa76c430fce32adaeb0b7b831a3a30ca72911d0995ba5f8ee2827a7795"
+        }
+      ]
+    },
+    {
+      "id": "31",
+      "files": [
+        {
+          "name": "31.jpg",
+          "sha256": "e5b75876ab9beb395c4dcf32237403822c1351704a5924baeaf4b03f7d60ed20"
+        },
+        {
+          "name": "282-3-1139_31.jxl",
+          "sha256": "71163794244baf2de473854596ad243eaca0ecb1ef153917f0c2ae244f71f901"
+        }
+      ]
+    },
+    {
+      "id": "32",
+      "files": [
+        {
+          "name": "32.jpg",
+          "sha256": "874764f84c40a332e6e7281d9e6f38809046ccdea0d9228291c1af7223403dd8"
+        },
+        {
+          "name": "282-3-1139_32.jxl",
+          "sha256": "e51d461452497f3a7adbf8583b8c6375b2cf4958520cfe260dd22ec5fbfbe5aa"
+        }
+      ]
+    },
+    {
+      "id": "33",
+      "files": [
+        {
+          "name": "33.jpg",
+          "sha256": "1223bb3dd5bc455ef0f892f84b15f99bd9e01c0ba82559be049e71008d3f412a"
+        },
+        {
+          "name": "282-3-1139_33.jxl",
+          "sha256": "10700f36b7745bdf8b9a04fcd1667309c66b5288fb5b47f5515d6e87d07c8d74"
+        }
+      ]
+    },
+    {
+      "id": "34",
+      "files": [
+        {
+          "name": "34.jpg",
+          "sha256": "bf9ff8c099e124083b0b93df15310eec243fc85c9e6d627cdd0050c5744a145e"
+        },
+        {
+          "name": "282-3-1139_34.jxl",
+          "sha256": "1b35e99e2aa8aca710b48f7551c0ca4384aca148b80184c80f520ebb3385f3e7"
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "files": [
+        {
+          "name": "35.jpg",
+          "sha256": "3b8332e36493991b3dc5a945cd92c3dd96e2d8edcf7af3d5a8c735ea1b3989b3"
+        },
+        {
+          "name": "282-3-1139_35.jxl",
+          "sha256": "2bfe2483f97a1daa3c04ab8ceae1297780b7debdcb7b1b67843d8dd828b93c77"
+        }
+      ]
+    },
+    {
+      "id": "36",
+      "files": [
+        {
+          "name": "36.jpg",
+          "sha256": "43572e455c0c291cc08e7d1bcc74444c35cb95fd367b290ae092ac7eddaa6eff"
+        },
+        {
+          "name": "282-3-1139_36.jxl",
+          "sha256": "4cf65d37c0cdd0f882c81bfc4a205842d1d775b350f36664ca102886ae83f7a2"
+        }
+      ]
+    },
+    {
+      "id": "37",
+      "files": [
+        {
+          "name": "37.jpg",
+          "sha256": "a9c760867db38edabd42c6d1508fb2acc6cee2871e79b0886be1093c6f721496"
+        },
+        {
+          "name": "282-3-1139_37.jxl",
+          "sha256": "8e710d613b23a3019e312116822dd2ee933ffa946d0e7c1edf5db3c1d596dde6"
+        }
+      ]
+    },
+    {
+      "id": "38",
+      "files": [
+        {
+          "name": "38.jpg",
+          "sha256": "bca853edc3aef0b13b8864a6127951395412a22ead28ef6e6f162dc05cf2b074"
+        },
+        {
+          "name": "282-3-1139_38.jxl",
+          "sha256": "ccd768b3825a0082ecceb998947a0e14b5a766e43cc8dd767ad8f865331b9069"
+        }
+      ]
+    },
+    {
+      "id": "39",
+      "files": [
+        {
+          "name": "39.jpg",
+          "sha256": "d0752c42eb099b40554027173f54418516f8013a2f1c574b50d41aedd9913582"
+        },
+        {
+          "name": "282-3-1139_39.jxl",
+          "sha256": "34ee703dfdca118648ad560ffed761de3b1a4f778280d706d3aad7e9f00d216e"
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "files": [
+        {
+          "name": "40.jpg",
+          "sha256": "26cbe75ef8b5f5440f2b3a6aad0ebf74acbd1b86655ecaf1e208b48cd17a8deb"
+        },
+        {
+          "name": "282-3-1139_40.jxl",
+          "sha256": "f0cb111806663806ff33548955b14fc92b37e56b62cea0e93f1a0edd2cd73abd"
+        }
+      ]
+    },
+    {
+      "id": "41",
+      "files": [
+        {
+          "name": "41.jpg",
+          "sha256": "e3067f41afacad472afd24481c184518dd528d8de7e414d9b69f7e4b42e36abb"
+        },
+        {
+          "name": "282-3-1139_41.jxl",
+          "sha256": "7495c2ae20ebfb8bf3ec04e16151c4911956493d6b697d94ba8096b861acc660"
+        }
+      ]
+    },
+    {
+      "id": "42",
+      "files": [
+        {
+          "name": "42.jpg",
+          "sha256": "901b7c0e18f56e888251b4072b807d825bb868d1902985f51ad7d4ffb125f28b"
+        },
+        {
+          "name": "282-3-1139_42.jxl",
+          "sha256": "06a945090a2dd4053152d46d268cbd77b8d6af66a4f45f275e77bc411001d886"
+        }
+      ]
+    },
+    {
+      "id": "43-ч2",
+      "files": [
+        {
+          "name": "43-ч2.jpg",
+          "sha256": "bbe70bb48f64820649819c208d49f71cbfd00b7154caac317c71b3f38b246f60"
+        },
+        {
+          "name": "282-3-1139_43-ч2.jxl",
+          "sha256": "7666e206f6b802cf28f188439c030ee819674663dc0328c2f65380f949376a45"
+        }
+      ]
+    },
+    {
+      "id": "44",
+      "files": [
+        {
+          "name": "44.jpg",
+          "sha256": "31faef2cedebddde6ad0dd46cd8d73720149ba6b16ba4f9e83cf35309ed3825b"
+        },
+        {
+          "name": "282-3-1139_44.jxl",
+          "sha256": "bb8d66065f94b78fad5d4022374dccd779e36838d775505f34f0e62933f7d966"
+        }
+      ]
+    },
+    {
+      "id": "45",
+      "files": [
+        {
+          "name": "45.jpg",
+          "sha256": "e10827505ad508c80feb5af921688640f526fcb5e3affe998e4391019d3dc7b7"
+        },
+        {
+          "name": "282-3-1139_45.jxl",
+          "sha256": "d43d2d53bbda5ee953cd7e086ba4a1dabfdc960cf951affc0660a55d3b2cc688"
+        }
+      ]
+    },
+    {
+      "id": "46",
+      "files": [
+        {
+          "name": "46.jpg",
+          "sha256": "fa726b49ed712e1c7a9311f504233d0f50177cc371a3534656fef1bce1dd0bae"
+        },
+        {
+          "name": "282-3-1139_46.jxl",
+          "sha256": "863f0b5e23a7c5ae406fbf302ba64194605aa8a40e0ff9b36ad949c54476decf"
+        }
+      ]
+    },
+    {
+      "id": "47",
+      "files": [
+        {
+          "name": "47.jpg",
+          "sha256": "34e11f67cfe70524535192a595ca6ca8cd71cdf3eeca2ed8ea7fcec4bdf51181"
+        },
+        {
+          "name": "282-3-1139_47.jxl",
+          "sha256": "e67fcb6a880b8298b23abdda3864e208d04f2de88ddad3db4509c22a63cf1af5"
+        }
+      ]
+    },
+    {
+      "id": "48",
+      "files": [
+        {
+          "name": "48.jpg",
+          "sha256": "a05d3e51fc1030ca87278c605ccc4eb7d61d8e877560a9e3d7ad6e0b9bc23358"
+        },
+        {
+          "name": "282-3-1139_48.jxl",
+          "sha256": "41430b4b183055fdd7e8acc8de699af2cbc6b8bfcf525319fbdf28aed1813172"
+        }
+      ]
+    },
+    {
+      "id": "49",
+      "files": [
+        {
+          "name": "49.jpg",
+          "sha256": "81ddb72602f49e4e0df5b3ca712a4f46a37f3bdb7e2211da676124844c1f938f"
+        },
+        {
+          "name": "282-3-1139_49.jxl",
+          "sha256": "5413c2f3ee2a00e54ea031684cc5124169dfd550a21367b5601045f96d42c82a"
+        }
+      ]
+    },
+    {
+      "id": "50",
+      "files": [
+        {
+          "name": "50.jpg",
+          "sha256": "d798e855754fcfaa7f1f51c0adfdf5a2841a8c5c3603f347fe4cbe987340d2bc"
+        },
+        {
+          "name": "282-3-1139_50.jxl",
+          "sha256": "0afd50806d792abfb5d7f7a0b7f9b63a3191a95c1dac4246f349bf7fdbc509b5"
+        }
+      ]
+    },
+    {
+      "id": "51",
+      "files": [
+        {
+          "name": "51.jpg",
+          "sha256": "ccc477aa0d06bf36d69a3d4036babedea4751529299f477381a9a308d3d59e6d"
+        },
+        {
+          "name": "282-3-1139_51.jxl",
+          "sha256": "6d50a3a4bb719bfff4b386e802e0317f30479dc958d7c6404836c601fa3d1107"
+        }
+      ]
+    },
+    {
+      "id": "52",
+      "files": [
+        {
+          "name": "52.jpg",
+          "sha256": "ba5d527b14e762dae8c314fcc441b4f8806893c99746f2fc11a1f1d145e5bb80"
+        },
+        {
+          "name": "282-3-1139_52.jxl",
+          "sha256": "ff686ee9f81ce097f502819a96a4faf5932e019c07e1d593fc3b266d46020129"
+        }
+      ]
+    },
+    {
+      "id": "53",
+      "files": [
+        {
+          "name": "53.jpg",
+          "sha256": "c3f248a9117af039ea56d1de814d1c45bb616dd72f3fda9c0e9b274bf4c98d5e"
+        },
+        {
+          "name": "282-3-1139_53.jxl",
+          "sha256": "517be01d26ed4b6b9c9edf9cc89e79c55a0114a6d9fdb6cbfad078c9e9b34150"
+        }
+      ]
+    },
+    {
+      "id": "54-ч3",
+      "files": [
+        {
+          "name": "54-ч3.jpg",
+          "sha256": "623754e7340753615d40871d2b9436aabdb2ba0e61d04ec3e32b765f04860f6c"
+        },
+        {
+          "name": "282-3-1139_54-ч3.jxl",
+          "sha256": "228d798b631cdab9ef2c2ba1b383c8ccd7c1fba1d898c3f7ed68b19644cd5967"
+        }
+      ]
+    },
+    {
+      "id": "55",
+      "files": [
+        {
+          "name": "55.jpg",
+          "sha256": "0745153c04801bec4972dc05359f5e3ba7537bea29b5fe2cae54eeadb715a79b"
+        },
+        {
+          "name": "282-3-1139_55.jxl",
+          "sha256": "4b6909ab4087be65155d3b86c617234abdb2ebf35d209cc11581b3f94ee2d4ad"
+        }
+      ]
+    },
+    {
+      "id": "56",
+      "files": [
+        {
+          "name": "56.jpg",
+          "sha256": "bfc70ba9c51a2edde764ddd706007aa6f93116f73d9516b3859a7b5b7cd4283a"
+        },
+        {
+          "name": "282-3-1139_56.jxl",
+          "sha256": "af1b6f299c9d52c50a77321fd6abbfcb55e7f342e291678f050752a79ed4c89f"
+        }
+      ]
+    },
+    {
+      "id": "57",
+      "files": [
+        {
+          "name": "57.jpg",
+          "sha256": "bedf8e6ed24ca4889984eb2bbbd7561c126eacc372b5db6b535f07a63f671f41"
+        },
+        {
+          "name": "282-3-1139_57.jxl",
+          "sha256": "91851203a3cf7cbbb56260b27cd27cc39a8d43dd8d9fa8cfb0f138170b7612f8"
+        }
+      ]
+    },
+    {
+      "id": "58",
+      "files": [
+        {
+          "name": "58.jpg",
+          "sha256": "ab1a4e93518e71aa1619b441978de2ebb33c8745d18bf3cbdd0bc35651baf09d"
+        },
+        {
+          "name": "282-3-1139_58.jxl",
+          "sha256": "171391afd0241ee2c2148d5eb74314c247a59d3a928efc17c0cf2766d80c8df0"
+        }
+      ]
+    },
+    {
+      "id": "59",
+      "files": [
+        {
+          "name": "59.jpg",
+          "sha256": "193834f533ccc72f85745fad40b19b98c4ceb673ff62239ce475b8a55b7b2d0c"
+        },
+        {
+          "name": "282-3-1139_59.jxl",
+          "sha256": "4d623339092ede918c3b71bf472d7ed084c2158d170017721405da71869a15c7"
+        }
+      ]
+    },
+    {
+      "id": "60",
+      "files": [
+        {
+          "name": "60.jpg",
+          "sha256": "770eb4102e2c566078e38a12e972991383f5b74c6a22c8a760d896129dce22bc"
+        },
+        {
+          "name": "282-3-1139_60.jxl",
+          "sha256": "d908ebd3a0249c8c10178f4df0e097e2e7ab72192997337e93e8c08f8cfd669c"
+        }
+      ]
+    },
+    {
+      "id": "61",
+      "files": [
+        {
+          "name": "61.jpg",
+          "sha256": "ac8dcb52c29638b06d70b67b675e144d85c14798f0e909720d4432523b004510"
+        },
+        {
+          "name": "282-3-1139_61.jxl",
+          "sha256": "31a0c4b0373ba7ce61691d95c982020113bd10c75853ede3a1d13bfec2db805c"
+        }
+      ]
+    },
+    {
+      "id": "62",
+      "files": [
+        {
+          "name": "62.jpg",
+          "sha256": "8e22d4530bd2a1c6c303bb4680d446c52b6e271dd4529c752c41a4f7f8be5ec4"
+        },
+        {
+          "name": "282-3-1139_62.jxl",
+          "sha256": "67972a1ccb68d52b088b6ca28fe32bee91323db59d3ec9d765382c7d7dfb4c7d"
+        }
+      ]
+    },
+    {
+      "id": "62об",
+      "files": [
+        {
+          "name": "62об.jpg",
+          "sha256": "76cff4f781585bd22ca8d3af571ef8f47e144c6c018a0b7b69a9db321cea392e"
+        },
+        {
+          "name": "282-3-1139_62об.jxl",
+          "sha256": "8d658dca2a4a9ea30c7ae1e447456d454ab82e4d8ff04bf10a3e8e8f94912e22"
+        }
+      ]
+    },
+    {
+      "id": "63",
+      "files": [
+        {
+          "name": "63.jpg",
+          "sha256": "eff961a725df8eeaf1bc55a4894b8e6b322a21d1c99c7e213736225fb8b1e9a8"
+        },
+        {
+          "name": "282-3-1139_63.jxl",
+          "sha256": "9924e5fe0a896561789531bc0b80b4251c1b95ceba4f5da9c83f22e188dfde20"
+        }
+      ]
+    },
+    {
+      "id": "63об",
+      "files": [
+        {
+          "name": "63об.jpg",
+          "sha256": "baebffb339e78c8bc6dde06fcf81ae47b4b3a80ce0463a0d8613ee525217f2d8"
+        },
+        {
+          "name": "282-3-1139_63об.jxl",
+          "sha256": "ea73bd3c35c47c0b7c98f5626a892cd37c7720d91042681e058b27473be4e498"
+        }
+      ]
+    },
+    {
+      "id": "64",
+      "files": [
+        {
+          "name": "64.jpg",
+          "sha256": "8b1d0dbf699957dcfcbff22aec996e36ae1dd3a188cc9eed124883fc050cdf24"
+        },
+        {
+          "name": "282-3-1139_64.jxl",
+          "sha256": "d2ddfea4d36030877ceea21e060804ff8f2cb26c42c174495e77c348c4d490bd"
+        }
+      ]
+    },
+    {
+      "id": "65",
+      "files": [
+        {
+          "name": "65.jpg",
+          "sha256": "f0b7ce37f9e101e351eafe88de8fe6536dbf16da977cf78eea9fb3717aa3f04f"
+        },
+        {
+          "name": "282-3-1139_65.jxl",
+          "sha256": "350c29355e9238521e2e0cfa0764ceab3b7daf3db4cc15a4cf74aec8a927f7c9"
+        }
+      ]
+    },
+    {
+      "id": "66",
+      "files": [
+        {
+          "name": "66.jpg",
+          "sha256": "516628c9b22a4980fecfe099e404f53087d5d8670f0f188ae5d2cd55fa8a0678"
+        },
+        {
+          "name": "282-3-1139_66.jxl",
+          "sha256": "b9bdf3054baa2ae393685c515fe233d1542fbc9e40dfd2ec163105f70f8d7015"
+        }
+      ]
+    },
+    {
+      "id": "67",
+      "files": [
+        {
+          "name": "67.jpg",
+          "sha256": "cbcb7b77c55012a1a8c10d1e1fac53f405a189a5d7bdffeef51721e706239f66"
+        },
+        {
+          "name": "282-3-1139_67.jxl",
+          "sha256": "dadbd21967219e11fc1ff061d8b03edcbeda688cbc0e043bb8a5e83f1aca8e3f"
+        }
+      ]
+    },
+    {
+      "id": "68",
+      "files": [
+        {
+          "name": "68.jpg",
+          "sha256": "15cb5e78065a7b731feedf8811c1e70d7f33134d7ee45ee292605da0b4ece8df"
+        },
+        {
+          "name": "282-3-1139_68.jxl",
+          "sha256": "1fb7260c250d977e0cc1f603df943648f20b1b2d011b3576c9c169436460a4f1"
+        }
+      ]
+    },
+    {
+      "id": "69",
+      "files": [
+        {
+          "name": "69.jpg",
+          "sha256": "fac2804e9a968ca4ef34904c85617535ca8ec28cf1f09690d3f18c4e9f57e297"
+        },
+        {
+          "name": "282-3-1139_69.jxl",
+          "sha256": "3b695179425ebe4033d527a7b5f1412abda2ad2ca8c5dda63f0e3aab893924bf"
+        }
+      ]
+    },
+    {
+      "id": "70",
+      "files": [
+        {
+          "name": "70.jpg",
+          "sha256": "b630a4d0f3f9c58c08f28e1d11861a04d77394ea56515514dec5d385aae67a89"
+        },
+        {
+          "name": "282-3-1139_70.jxl",
+          "sha256": "01975e0dc68a7ff7fc6008bf563bdf31345a267a153eb0581fad5107a8832de7"
+        }
+      ]
+    },
+    {
+      "id": "71",
+      "files": [
+        {
+          "name": "71.jpg",
+          "sha256": "058905470bd7a886ff0eb606c3fdc3064d366fee5d69531e7cd8fae415ddf16c"
+        },
+        {
+          "name": "282-3-1139_71.jxl",
+          "sha256": "5959b71f64c9f9d2a1f153b8457cd0476b10db71d983f690a90fe7e2ed5a79d6"
+        }
+      ]
+    },
+    {
+      "id": "72",
+      "files": [
+        {
+          "name": "72.jpg",
+          "sha256": "276e6ec80ef6eb7c321c5eed3347ed052a021b36c1bc1ee10e7374de73967bb9"
+        },
+        {
+          "name": "282-3-1139_72.jxl",
+          "sha256": "9b1616d27f34e857127da574c5f185e71bf15f510dcdd5be1cce52426e0270e7"
+        }
+      ]
+    },
+    {
+      "id": "73",
+      "files": [
+        {
+          "name": "73.jpg",
+          "sha256": "1690d9e578ac678f5f83d8b5bc08ce35381e9892ac1e484c93aee09838d4b7b1"
+        },
+        {
+          "name": "282-3-1139_73.jxl",
+          "sha256": "0ef3cd23ae08d2306e3b7eeb34ba86bd6082acf09b65bdb74ac6d72f17ce9c6d"
+        }
+      ]
+    },
+    {
+      "id": "74",
+      "files": [
+        {
+          "name": "74.jpg",
+          "sha256": "dc00101cefeee70b345528a0f01ab9c9f45a7d06d88e32173c8f7b10a3370f4c"
+        },
+        {
+          "name": "282-3-1139_74.jxl",
+          "sha256": "1e80e0ec5cd0040dea87f971a8993711efff5e1cf8146086ec2ba83accfca406"
+        }
+      ]
+    },
+    {
+      "id": "75",
+      "files": [
+        {
+          "name": "75.jpg",
+          "sha256": "61f5ca87efb1a516dc2faa3560372755ddfc6fe6561a16728bdf0f956f5b56c4"
+        },
+        {
+          "name": "282-3-1139_75.jxl",
+          "sha256": "12ffee2b61a6c3650c3e10f795530cb7f2c3f28fc67e8acc388b362d26bb4ded"
+        }
+      ]
+    },
+    {
+      "id": "76",
+      "files": [
+        {
+          "name": "76.jpg",
+          "sha256": "15260664b3af5e76b1820c4548429e7a2e55968918705f4e676d67d622ffbd0a"
+        },
+        {
+          "name": "282-3-1139_76.jxl",
+          "sha256": "be22a2edb5c91285d4e081bf0126ccff01dbffb65c803a004e75513ed62736f5"
+        }
+      ]
+    },
+    {
+      "id": "77",
+      "files": [
+        {
+          "name": "77.jpg",
+          "sha256": "05d5ebaf0a563dd96a6db4fa13701b454b75a73df305094e98a0767c86b750ba"
+        },
+        {
+          "name": "282-3-1139_77.jxl",
+          "sha256": "06c7f0dc0f4ad8bd4d4e348667f86f8de99caf11abd16d46f5cc0b6e96f6d22f"
+        }
+      ]
+    },
+    {
+      "id": "78",
+      "files": [
+        {
+          "name": "78.jpg",
+          "sha256": "0e1a16325430c4ec9813c2713580fd45dabcb5c1765ab8f8cd55083099aa890a"
+        },
+        {
+          "name": "282-3-1139_78.jxl",
+          "sha256": "621f010167b48b1b10379d8959590a61f57d6f0170b4ae726983a7be7ff461aa"
+        }
+      ]
+    },
+    {
+      "id": "78об",
+      "files": [
+        {
+          "name": "78об.jpg",
+          "sha256": "90b2e328aa55210003245b0db2a6c8c804c42804c260aa71b56e0a15d020615a"
+        },
+        {
+          "name": "282-3-1139_78об.jxl",
+          "sha256": "be6e83c20900c91044311614d3f5b7db31d353d6c488b8f2d02d8ecc227f1cbc"
+        }
+      ]
+    }
+  ]
+}

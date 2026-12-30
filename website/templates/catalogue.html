@@ -1,0 +1,150 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Церковные записи · Горбица и Куларки</title>
+<meta name="description" content="Куларская и Горбиченская церкви. Поиск по метрическим книгам и исповедным ведомостям за @YEARS@ годы.">
+<style>
+@COLOURS@
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+a{text-underline-offset:4px}
+h2,h3{font:normal 27px/1.15 Georgia,serif;letter-spacing:-.025em;margin:26px 0 12px}
+p{margin:7px 0}p,footer{color:var(--muted)}form{display:flex;align-items:center;gap:12px;border:1px solid var(--control);background:white;padding:10px 15px;border-radius:6px;margin:25px 0 15px}
+input{flex:1;min-width:0;border:0;font:17px/2 system-ui;background:transparent;color:var(--ink)}
+select{color:var(--ink);background:white;font:15px system-ui;border:0;border-left:1px solid var(--control);padding:6px 10px;max-width:100%}
+form input,form select{border-radius:2px}
+form input:focus,form select:focus{outline:3px solid var(--focus);outline-offset:2px}
+svg{flex:none;color:var(--muted)}table{border-collapse:collapse;width:100%;margin:12px 0 24px;font-variant-numeric:tabular-nums}
+td,th{text-align:right;padding:11px 14px;border-bottom:1px solid var(--line)}
+th:first-child,td:nth-child(2),th:nth-child(2){text-align:left}thead th{font-size:14px;font-weight:550;color:var(--ink);background:var(--header)}
+tbody tr:hover,tbody tr:focus-within{background:var(--hover)}tbody th{font:normal 26px Georgia,serif}tbody td:nth-child(2){font:19px/1.25 Georgia,serif}
+td a,th a{display:block}small{display:block;margin-top:4px;color:var(--muted);font:13px system-ui}
+td:last-child{font-weight:bold}td:last-child span{padding-left:8px}td>span{color:var(--muted)}
+@media(min-width:761px){th:first-child{width:10%}th:nth-child(2){width:38%}th:last-child{width:16%}}
+details{padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}summary{cursor:pointer;font-weight:600;color:var(--link)}details p{margin:10px 0}
+details b{color:var(--ink);margin-right:7px}footer{margin-top:24px;font-size:14px}
+#matches a{display:block;text-decoration:none;padding:16px 0;border-top:1px solid var(--line)}
+#matches .match-title{font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#matches a:hover .match-title,#matches a:focus-visible .match-title{text-decoration-thickness:2px}
+#matches span{display:block;color:var(--ink);font:18px/1.45 Georgia,serif;margin-top:5px;overflow-wrap:anywhere}
+#matches small{color:var(--muted);font-size:15px;overflow-wrap:anywhere;padding-left:10px;border-left:3px solid var(--control)}
+mark{background:var(--match);color:var(--ink);font-weight:700;border-bottom:2px solid var(--accent)}
+@media(forced-colors:active){
+ mark{color:MarkText;background:Mark;border-color:currentColor}
+ #results button{border:2px solid ButtonText}
+}
+button{padding:9px 16px;background:var(--link);color:white;border:0;border-radius:5px;cursor:pointer;font:inherit}
+button:hover{background:var(--focus)}#results{padding-bottom:20px}
+@media(max-width:850px){td,th{padding:10px 7px}thead th{font-size:13px}}
+@media(max-width:760px){
+form{padding:6px 10px;gap:6px;margin-top:18px}input,select{font-size:16px}
+table,tbody{display:block}thead{display:none}tbody tr{position:relative;padding:12px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:auto auto auto;gap:5px}
+td,th{display:block;border:none;text-align:left;padding:2px 0}tbody td:nth-child(2){grid-column:1/-1;font-size:18px}
+td[data-label]{font-size:14px;display:flex;flex-wrap:wrap;gap:0 5px}td[data-label]:before{content:attr(data-label);color:var(--muted);font-weight:400}td:last-child{position:absolute;top:15px;right:0}
+#IV tr{grid-template-columns:auto auto}}
+@media(max-width:560px){form{flex-wrap:wrap}select{flex:0 0 100%;padding:9px 0 5px;border-left:0;border-top:1px solid var(--control)}}
+@media(max-width:400px){#catalogue td[data-label]:not(:last-child){flex-direction:column;font-size:13px}#catalogue td[data-label] a{font-size:16px}h2{font-size:24px}}
+@media(max-width:375px){
+h1+p{font-size:14px;line-height:1.4}}
+@QUALITY_CSS@
+</style>
+<body class="site">
+@SITE_HEADER@
+<main>
+<h1>Церковные записи</h1>
+<p>Горбиченская и Куларская церкви. Поиск по имени, месту или двору.</p>
+@QUALITY@
+<form role="search" hidden id="search"><svg width="23" height="23" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.8"><circle cx="9.5" cy="9.5" r="7.5"/><path d="M15 15L22 22"/></svg>
+<input type="search" aria-label="Поиск по записям и документам" placeholder="Фамилия, год, «двор 11»" autocomplete="off">
+<select aria-label="Вид источника" id="kind"><option value="">Все источники</option><option value="ИВ">Исповедные ведомости</option><option value="МК">Метрические книги</option></select></form>
+<noscript>Для поиска включите JavaScript. Все книги доступны по ссылкам.</noscript>
+<section id="results" hidden><h2 aria-live="polite"></h2><div id="matches"></div><button hidden type="button">Ещё 20</button></section>
+<div id="catalogue">
+<section id="IV" data-kind="ИВ"><h2 id="ivTitle">Исповедные ведомости</h2>
+<table aria-labelledby="ivTitle"><thead><tr><th>Год</th><th>Церковь и дело</th><th>Дворов по итогу</th><th>Душ по итогу</th><th>Именных строк</th></tr></thead>
+<tbody>@IV_ROWS@</tbody></table></section>
+<section id="MK" data-kind="МК"><h2 id="mkTitle">Метрические книги</h2>
+<table aria-labelledby="mkTitle"><thead><tr><th>Год</th><th>Церковь и дело</th><th>Рождения</th><th>Браки</th><th>Умершие</th><th>Всего</th></tr></thead>
+<tbody>@MK_ROWS@</tbody></table></section>
+</div>
+<details><summary>Каких записей не хватает</summary>
+<p>В ведомостях число дворов и душ взято из итогов писца. Число именных строк подсчитано по расшифровке. В метрических книгах подсчитаны записи на доступных снимках. Прочерк означает отсутствие данных.</p>@LIMITS@</details>
+<details><summary>Как читать и проверять записи</summary>
+<p>Это машинная расшифровка. В ней возможны ошибки. Сохранены старые написания, фамилии выделены жирным. Вопросительный знак показывает сомнение, косая черта разделяет варианты. Обозначения [вне] и [утр] указывают на закрытый или утраченный текст.</p>
+<p>Поиск учитывает дореформенные буквы. Введите несколько слов через пробел, чтобы найти их в одной записи или документе. Запрос «двор 11» покажет весь двор в исповедной ведомости. Добавьте имя или год, чтобы сузить поиск.</p>
+<p>В ведомости рядом с именами можно раскрыть примечания с чтениями из других лет. Совпадения в них отмечены отдельно. В самой записи сохранено написание на листе. Нажмите номер снимка, чтобы увидеть имя файла и лист.</p>
+<p>Для ссылки укажите год, церковь, архивный шифр, лист, раздел и номер записи. Номера для мальчиков и девочек в книге могут совпадать. Снимки не включены в издание.</p></details>
+<footer>@PROJECT_TITLE@ · @RIGHTS@</footer>
+</main>
+<script type="application/json" id="index">@INDEX@</script>
+<script>
+const get=id=>document.getElementById(id),form=get('search'),q=form.querySelector('input'),kind=get('kind')
+const results=get('results'),button=results.querySelector('button')
+const norm=s=>s.toLowerCase().replace(/[іїѵ]/g,'и').replace(/[ёѣ]/g,'е').replace(/ѳ/g,'ф').replace(/[ъ\u0300-\u036f]/g,'').replace(/[^а-яa-z0-9]+/g,' ').trim()
+@SEARCH_HELPER@
+const books=JSON.parse(get('index').textContent),years=new Set(books.map(b=>b.year))
+const data=books.flatMap(b=>b.items.map(([link,title,body,house='',note=''])=>({
+ link,title,body,house,note,kind:b.kind,year:b.year,
+ search:searchable([title,body,b.church].join(' ')),extra:searchable(note)
+})))
+let found=[],words=[],count=0
+function excerpt(el,text,terms){
+ const parts=text.split(/(\s+)/)
+ const match=w=>terms.some(t=>searchable(w).includes(t))
+ const pos=terms.length?parts.findIndex(match):-1
+ let start=Math.max(pos-12,0),used=0
+ if(start)el.append('… ')
+ for(let i=start;i<parts.length;i++){
+  const w=parts[i]
+  if(used>220){el.append('…');break}
+  if(match(w)){const m=document.createElement('mark');m.textContent=w;el.append(m)}
+  else el.append(w)
+  used+=w.length
+ }
+}
+function more(){
+ for(const r of found.slice(count,count+20)){
+  const a=document.createElement('a'),s=document.createElement('span')
+  const title=document.createElement('strong')
+  title.className='match-title';title.textContent=r.title
+  a.href=r.link;a.append(title)
+  excerpt(s,r.body,words);a.append(s)
+  const fromNote=words.filter(t=>!r.search.includes(t))
+  if(fromNote.length){
+   const note=document.createElement('small')
+   note.append('В примечании · ');excerpt(note,r.note,fromNote);a.append(note)
+  }
+  get('matches').append(a);count++
+ }
+ button.hidden=count>=found.length
+}
+function find(){
+ const houses=[]
+ const text=norm(q.value).replace(/(^| )двор (\d+)(?= |$)/g,(_,space,n)=>{houses.push(n);return space})
+ const terms=text.split(' ').filter(Boolean)
+ const types=terms.filter(t=>t==='ив'||t==='мк'),dates=terms.filter(t=>years.has(t))
+ words=terms.filter(t=>!types.includes(t)&&!dates.includes(t))
+ if(/(?:^|\s)\?(?:\s|$)/.test(q.value))words.push('?')
+ const searching=!!(terms.length||houses.length||words.length)
+ results.hidden=!searching;get('catalogue').hidden=searching
+ for(const section of get('catalogue').querySelectorAll('[data-kind]')){
+  section.hidden=!!kind.value&&section.dataset.kind!==kind.value
+ }
+ get('matches').replaceChildren();count=0;found=[]
+ if(!searching)return
+ found=data.filter(r=>(!kind.value||r.kind===kind.value)&&types.every(t=>r.kind.toLowerCase()===t)
+   &&dates.every(y=>r.year===y)&&houses.every(n=>r.house===n)
+   &&words.every(t=>r.search.includes(t)||(t!=='?'&&r.extra.includes(t))))
+ results.querySelector('h2').textContent=found.length?'Записей и документов — '+found.length:'Совпадений нет. Попробуйте изменить запрос или вид источника.'
+ more()
+}
+form.onsubmit=e=>{e.preventDefault();find()};button.onclick=more;q.oninput=kind.onchange=find
+form.hidden=false
+get('matches').addEventListener('click',()=>{
+ try{history.replaceState({query:q.value,kind:kind.value,count},'')}catch{}
+})
+window.addEventListener('pageshow',event=>{
+ if(event.persisted)return
+ const last=history.state
+ if(last?.query){q.value=last.query;kind.value=last.kind||''}
+ find()
+ if(last?.count&&q.value)while(count<Math.min(found.length,last.count))more()
+})
+</script></body></html>

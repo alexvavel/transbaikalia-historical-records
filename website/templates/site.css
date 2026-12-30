@@ -1,0 +1,26 @@
+/* Shared by the inventory, catalogue, annual readers, quality report and licence. */
+html{overflow-y:scroll}
+body.site{box-sizing:border-box;width:min(1240px,100% - clamp(24px,8%,76px));max-width:none;margin:0 auto;padding:30px 0 45px}
+.site-header{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;
+ padding:0 0 18px;border-bottom:1px solid var(--line);font:600 14px/1.5 system-ui,sans-serif;color:var(--ink)}
+.site-header>span{font-weight:650;letter-spacing:.025em;text-wrap:balance}
+.site-header [role=navigation]{display:flex;align-items:baseline;gap:6px 24px;flex-wrap:wrap}
+.site-header a{text-underline-offset:4px}
+.site h1{font:normal clamp(36px,4vw,53px)/1.15 Georgia,serif;letter-spacing:-.025em;margin:30px 0 12px}
+@media(max-width:900px){
+ body.site{padding:16px 0 32px}
+ .site-header{padding-bottom:12px;font-size:13px}
+ .site-header>span{letter-spacing:0}
+ .site-header [role=navigation]{gap:6px 16px}
+ .site h1{margin-top:20px}
+}
+@media(max-width:400px){
+ body.site{padding-top:11px}
+ .site-header{row-gap:5px;padding-bottom:9px;line-height:1.4}
+ .site h1{font-size:32px;margin:16px 0 8px}
+}
+@media(max-width:375px){
+ .site-header>span{font-size:12.5px}
+ .site h1{font-size:30px;margin:14px 0 7px}
+}
+@media print{.site-header{display:none}body.site{width:100%;padding:0}}

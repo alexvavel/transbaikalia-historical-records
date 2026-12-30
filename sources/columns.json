@@ -1,0 +1,156 @@
+{
+  "I": {
+    "columns": [
+      ["house", "Двор"],
+      ["no_f", "№ ж"],
+      ["no_m", "№ м"],
+      ["entry", "Имена и родство"],
+      ["age_m", "Лет м"],
+      ["age_f", "Лет ж"],
+      ["communion", "Исповедь и причастие"],
+      ["confession_only", "Исповедь без причастия"],
+      ["absent", "Не были у исповеди"],
+      ["source", "Снимок"]
+    ],
+    "widths": [5, 5, 5, 35, 5, 5, 11, 11, 11, 7]
+  },
+  "B": {
+    "start": "<section id=\"B\"><h2>Рождения и крещения <small>@COUNT@</small></h2><table><colgroup><col style=\"width:3.3984%\"><col style=\"width:3.3984%\"><col style=\"width:6.608%\"><col style=\"width:6.608%\"><col style=\"width:8.496%\"><col style=\"width:19.824%\"><col style=\"width:19.824%\"><col style=\"width:13.9712%\"><col style=\"width:12.272%\"><col style=\"width:5.6%\"></colgroup><thead><tr><th>№ м</th><th>№ ж</th><th>Рождение</th><th>Крещение</th><th>Ребёнок</th><th>Родители</th><th>Восприемники</th><th>Совершители</th><th>Рукоприкладство и отметки</th><th>Снимок</th></tr></thead>",
+    "columns": [
+      [
+        "no_m",
+        "№ м"
+      ],
+      [
+        "no_f",
+        "№ ж"
+      ],
+      [
+        "birth",
+        "Рождение"
+      ],
+      [
+        "baptism",
+        "Крещение"
+      ],
+      [
+        "child",
+        "Ребёнок"
+      ],
+      [
+        "parents",
+        "Родители"
+      ],
+      [
+        "sponsors",
+        "Восприемники"
+      ],
+      [
+        "clergy",
+        "Совершители"
+      ],
+      [
+        "signatures",
+        "Рукоприкладство и отметки"
+      ],
+      [
+        "source",
+        "Снимок"
+      ]
+    ]
+  },
+  "M": {
+    "start": "<section id=\"M\"><h2>Браки <small>@COUNT@</small></h2><table><colgroup><col style=\"width:3.304%\"><col style=\"width:7.08%\"><col style=\"width:15.576%\"><col style=\"width:5.664%\"><col style=\"width:15.576%\"><col style=\"width:5.664%\"><col style=\"width:11.328%\"><col style=\"width:19.824%\"><col style=\"width:10.384%\"><col style=\"width:5.6%\"></colgroup><thead><tr><th>№</th><th>Венчание</th><th>Жених</th><th>Лет жениху</th><th>Невеста</th><th>Лет невесте</th><th>Венчавшие</th><th>Поручители</th><th>Подписи и отметки</th><th>Снимок</th></tr></thead>",
+    "columns": [
+      [
+        "marriage_no",
+        "№"
+      ],
+      [
+        "wedding",
+        "Венчание"
+      ],
+      [
+        "groom",
+        "Жених"
+      ],
+      [
+        "groom_age",
+        "Лет жениху"
+      ],
+      [
+        "bride",
+        "Невеста"
+      ],
+      [
+        "bride_age",
+        "Лет невесте"
+      ],
+      [
+        "clergy",
+        "Венчавшие"
+      ],
+      [
+        "sureties",
+        "Поручители"
+      ],
+      [
+        "signatures",
+        "Подписи и отметки"
+      ],
+      [
+        "source",
+        "Снимок"
+      ]
+    ]
+  },
+  "D": {
+    "start": "<section id=\"D\"><h2>Умершие <small>@COUNT@</small></h2><table><colgroup><col style=\"width:3.304%\"><col style=\"width:3.304%\"><col style=\"width:6.136%\"><col style=\"width:7.552%\"><col style=\"width:20.768%\"><col style=\"width:5.664%\"><col style=\"width:10.384%\"><col style=\"width:11.328%\"><col style=\"width:15.104%\"><col style=\"width:10.856%\"><col style=\"width:5.6%\"></colgroup><thead><tr><th>№ м</th><th>№ ж</th><th>Смерть</th><th>Погребение</th><th>Умерший и родные</th><th>Возраст</th><th>Причина смерти</th><th>Исповедь и причастие</th><th>Кто и где похоронил</th><th>Подписи и отметки</th><th>Снимок</th></tr></thead>",
+    "columns": [
+      [
+        "no_m",
+        "№ м"
+      ],
+      [
+        "no_f",
+        "№ ж"
+      ],
+      [
+        "death",
+        "Смерть"
+      ],
+      [
+        "burial",
+        "Погребение"
+      ],
+      [
+        "deceased",
+        "Умерший и родные"
+      ],
+      [
+        "age",
+        "Возраст"
+      ],
+      [
+        "cause",
+        "Причина смерти"
+      ],
+      [
+        "confession_and_communion",
+        "Исповедь и причастие"
+      ],
+      [
+        "burial_and_place",
+        "Кто и где похоронил"
+      ],
+      [
+        "remarks",
+        "Подписи и отметки"
+      ],
+      [
+        "source",
+        "Снимок"
+      ]
+    ]
+  }
+}

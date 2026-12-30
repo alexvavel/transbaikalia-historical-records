@@ -1,0 +1,45 @@
+.quality{margin:21px 0 17px;padding:14px 19px 12px;background:var(--note);border:1px solid var(--line);border-radius:6px;font:14px/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.quality+form{margin-top:0}
+.quality p{margin:0;color:var(--muted)}
+.quality .scope,.quality .foot{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;gap:3px 14px}
+.quality .scope strong{font-weight:640;color:var(--ink)}
+.measures{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin:13px 0}
+.measure+.measure{border-left:1px solid var(--line);padding-left:22px}
+.measure .value{display:flex;align-items:baseline;gap:0 10px;flex-wrap:wrap;color:var(--ink);font-size:17px;font-weight:550;margin-bottom:4px}
+.measure .value strong{font:normal 31px/1.1 Georgia,serif;color:var(--accent)}
+.measure .question{color:var(--ink);font-size:15px;text-wrap:pretty}
+.measure .example{display:block;margin-top:3px;color:var(--muted);font-size:14px}
+.quality .foot{padding-top:9px;border-top:1px solid var(--line);font-size:13px}
+.quality a{font-size:14px;font-weight:600}
+.quality time{white-space:nowrap}
+@media(max-width:760px){
+ .quality{margin:15px 0 13px;padding:11px 12px;font-size:13px}
+ .measures{gap:12px;margin:10px 0}
+ .measure+.measure{padding-left:12px}
+ .measure .value{font-size:15px;gap:3px 8px}
+ .measure .value strong{font-size:26px}
+ .measure .question{font-size:14px}
+ .measure .example{font-size:13px}
+ .quality .foot{padding-top:7px;gap:5px 12px}
+}
+@media(max-width:570px){
+ .quality{line-height:1.35}
+ .quality .scope{display:block}
+ .quality .scope strong{display:block;margin-bottom:3px}
+ .measures{grid-template-columns:1fr;gap:8px;margin:9px 0}
+ .measure{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:9px}
+ .measure+.measure{border-left:none;padding:8px 0 0;border-top:1px solid var(--line)}
+ .measure .value{display:block;font-size:14px;margin:0}
+ .measure .value strong{display:block;margin-top:3px;font-size:25px}
+ .quality .foot{gap:4px 10px}
+}
+@media(max-width:375px){
+ .quality{padding:8px;margin:10px 0}
+ .quality .scope strong{font-size:12.5px}
+ .measures{gap:6px;margin:7px 0}
+ .measure{grid-template-columns:5.6em minmax(0,1fr);gap:7px}
+ .measure+.measure{padding-top:6px}
+ .measure .value,.measure .question{font-size:13px}
+ .measure .value strong{font-size:22px}
+ .quality .foot>a{font-size:13px}
+}

@@ -1,0 +1,255 @@
+{
+  "year": "1860",
+  "format": "confession",
+  "church": "Горбиченская Богоявленская церковь",
+  "ref": "ГАЗК, ф. 282, оп. 1, д. 1783",
+  "frames": [
+    {
+      "id": "001",
+      "files": [
+        {
+          "name": "001.jpg",
+          "sha256": "6a534f15504cf69bd3a10f4b8a283c4e58e407124e5d8737d9160d71771405e1"
+        },
+        {
+          "name": "282-1-1783 001.jxl",
+          "sha256": "f54852e2927167000d624413d1106c6ddaf1066a0950d305bffe4905ba2586a9"
+        }
+      ]
+    },
+    {
+      "id": "001об",
+      "files": [
+        {
+          "name": "001об.jpg",
+          "sha256": "9f47427c7ee3efd68c2fb1d7efa26be118c6f2a000b516f09a42d4e8a52be911"
+        },
+        {
+          "name": "282-1-1783 001об.jxl",
+          "sha256": "811bd272674c13e1730d236fb225893b51f5c9934a85ce3874ca5aa810072a30"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "files": [
+        {
+          "name": "002.jpg",
+          "sha256": "0badcc6a509ce50f9ad6d5c0b0e2c1502b5ba6a5bd60a4bf48b05074306a8d8d"
+        },
+        {
+          "name": "282-1-1783 002.jxl",
+          "sha256": "6860a6ed3d98fb84f840a545fd0a485f499ba1bbfd3ad373c4fb5b5106367035"
+        }
+      ]
+    },
+    {
+      "id": "002об",
+      "files": [
+        {
+          "name": "002об.jpg",
+          "sha256": "a73222a155ad5be466a714dc222ec21a0611064a66c28fa2bbf8fccd67a48e5c"
+        },
+        {
+          "name": "282-1-1783 002об.jxl",
+          "sha256": "22a3b33c1446df6ec303c98fa9f2da7b5752e46bef48551d552cfce832748d66"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "files": [
+        {
+          "name": "003.jpg",
+          "sha256": "c75aa55f7f043dcdb40ac65770e2fa075cae33ec139a6f44ebbf487ea27712e4"
+        },
+        {
+          "name": "282-1-1783 003.jxl",
+          "sha256": "9c7a8c735d2d3aff50de3316b8770b59108c2102504819d7543999f0095bb83c"
+        }
+      ]
+    },
+    {
+      "id": "003об",
+      "files": [
+        {
+          "name": "003об.jpg",
+          "sha256": "954b523c50e7424dde620e7a45a63d2b9a2cc3d4c4d2612a07f08384fef923f8"
+        },
+        {
+          "name": "282-1-1783 003об.jxl",
+          "sha256": "550d6b82928baeb64e68f7732f39d764b7c7217b33fdcc3ebbb4da9f18e64e55"
+        }
+      ]
+    },
+    {
+      "id": "004",
+      "files": [
+        {
+          "name": "004.jpg",
+          "sha256": "a93b11cf553beaaf943d99ae277059dbe42815c2104ab693f071e9ecc7381f3f"
+        },
+        {
+          "name": "282-1-1783 004.jxl",
+          "sha256": "92af034c6a989565972403d929b00ea7137f856fee69916c0b965f75895d0690"
+        }
+      ]
+    },
+    {
+      "id": "004об",
+      "files": [
+        {
+          "name": "004об.jpg",
+          "sha256": "3f50009307cb0961a2605ce4c125ce967872a757c0bff909798e44ff19799aa6"
+        },
+        {
+          "name": "282-1-1783 004об.jxl",
+          "sha256": "26cd09d36a17a2b97ebaaa6c36242e7a62be72be1c503921828b93920bee9bb8"
+        }
+      ]
+    },
+    {
+      "id": "005",
+      "files": [
+        {
+          "name": "005.jpg",
+          "sha256": "8b099e02e199d2424e9e9f61cac3a1f0dff8b8756e4550542c732764a701701a"
+        },
+        {
+          "name": "282-1-1783 005.jxl",
+          "sha256": "6c6fe8d0c54ded120e8c4b166c30053fbc45d189b366ec17a783a89ba371f072"
+        }
+      ]
+    },
+    {
+      "id": "005об",
+      "files": [
+        {
+          "name": "005об.jpg",
+          "sha256": "3b9fe39c0f9e66c9978e41d862bde0319a77bde8afd20fac01b4fb9ada14dc75"
+        },
+        {
+          "name": "282-1-1783 005об.jxl",
+          "sha256": "f572fb46812c4e615feaf4c68c578ddc5f0c253c614f66234788af2abbc298bf"
+        }
+      ]
+    },
+    {
+      "id": "006",
+      "files": [
+        {
+          "name": "006.jpg",
+          "sha256": "15b74a6fb8c3c99efd955d33a08c750857285cfaeff4a4f2747e3376a2acdd55"
+        },
+        {
+          "name": "282-1-1783 006.jxl",
+          "sha256": "502a9c4d322df9028f70f44398777589a4037386ca47c7de0bc5bccdad19ac56"
+        }
+      ]
+    },
+    {
+      "id": "006об",
+      "files": [
+        {
+          "name": "006об.jpg",
+          "sha256": "34edd4d95252a431809c3f467306a2c4a472f0d956b0bd53419f80b49a628aac"
+        },
+        {
+          "name": "282-1-1783 006об.jxl",
+          "sha256": "b17aeaa10d44ec632ef8f31db100e7a6cde7f5e63f3c79f0fc97796ee434fb96"
+        }
+      ]
+    },
+    {
+      "id": "007",
+      "files": [
+        {
+          "name": "007.jpg",
+          "sha256": "a7b6b6aaea7a698906692ca2671863fafd9c4994e7b1eaf884e5301cf9b1c0cc"
+        },
+        {
+          "name": "282-1-1783 007.jxl",
+          "sha256": "144504c7701cf4be78d86e0eb37e0be6953e10837bfec88c2d4f3d46954bf42b"
+        }
+      ]
+    },
+    {
+      "id": "007об",
+      "files": [
+        {
+          "name": "007об.jpg",
+          "sha256": "cf384110873bac6819446f36c8ae8da8fbeb5a02c25c8dca18f9dd09600062c5"
+        },
+        {
+          "name": "282-1-1783 007об.jxl",
+          "sha256": "454e953c831b1e3101c957daacb78405f545377268d884d1e7200cd0d2ffc311"
+        }
+      ]
+    },
+    {
+      "id": "008",
+      "files": [
+        {
+          "name": "008.jpg",
+          "sha256": "4943891836a72b01b685cc473fcf620ec9e1c5465a169ee5612b80f06bd47bde"
+        },
+        {
+          "name": "282-1-1783 008.jxl",
+          "sha256": "ce19459312485849f9851aa244fa5ceb8fedf2bf00d0611bd6a10747a4719d1c"
+        }
+      ]
+    },
+    {
+      "id": "008об",
+      "files": [
+        {
+          "name": "008об.jpg",
+          "sha256": "5b7b9ec2a2dc977fef0823abb58dcfebd04a90d538aa33ba8805ad015af7f09a"
+        },
+        {
+          "name": "282-1-1783 008об.jxl",
+          "sha256": "8d69af6ff4ea98818b7453621e939bc33c101261a10d84d205ed8e998dca72e5"
+        }
+      ]
+    },
+    {
+      "id": "009",
+      "files": [
+        {
+          "name": "009.jpg",
+          "sha256": "9b6be35dd72016ccf013c87af4e78f1febab3e65d7ab113dd24347db6ae6b8e4"
+        },
+        {
+          "name": "282-1-1783 009.jxl",
+          "sha256": "e0df4c3ca06f6e154a7f1cb9471f3cdb45c0272daa0519874ca3df8486ace0c8"
+        }
+      ]
+    },
+    {
+      "id": "009об",
+      "files": [
+        {
+          "name": "009об.jpg",
+          "sha256": "906cb93adea16a4935206cb4463da15fcd1eef3f231b4092ee097e918534ade0"
+        },
+        {
+          "name": "282-1-1783 009об.jxl",
+          "sha256": "3520eccea7f00f0448a5852837633adbce1343c210c9547b351642f0d7e0972f"
+        }
+      ]
+    },
+    {
+      "id": "010",
+      "files": [
+        {
+          "name": "010.jpg",
+          "sha256": "3a656432f4ea9cf93d16e8d7218f09ab073f9607ed7edeb7127b3f32ee430183"
+        },
+        {
+          "name": "282-1-1783 010.jxl",
+          "sha256": "8e391f63ba30b00640bd96f0461326d85732516d60468cd2a2f4b5658bd36e90"
+        }
+      ]
+    }
+  ]
+}

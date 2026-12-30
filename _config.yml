@@ -1,0 +1,20 @@
+# Only routes and the two licence texts belong on Pages.
+# The same HTML opens offline from website/pages/index.html.
+theme: null
+includes_dir: website
+exclude:
+  - website
+  - sources
+  - metrics
+  - validation
+  - ai
+  - project.py
+  - README.md
+  - AGENTS.md
+  - LICENSE.md
+  - __pycache__
+  - dist
+  - vendor
+  - node_modules
+  - Gemfile
+  - Gemfile.lock

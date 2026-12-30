@@ -1,0 +1,5 @@
+---
+layout: null
+permalink: /books.html
+---
+{% capture body %}{% include pages/books.html %}{% endcapture %}{{ body | replace: '../pages/', '' | replace: '../sources/', '' | replace: '../../LICENSE-', 'LICENSE-' }}
