@@ -1,0 +1,239 @@
+{
+  "year": "1864",
+  "format": "confession",
+  "number_order": "mf",
+  "church": "Горбиченская Богоявленская церковь",
+  "ref": "ГАЗК, ф. 282, оп. 1, д. 2050",
+  "frames": [
+    {
+      "id": "001",
+      "files": [
+        {
+          "name": "001.jpg",
+          "sha256": "d25ad06e69abd2c6cfb7c6c9309128336a58e3aa8e68894c9c53900dd767f9c5"
+        },
+        {
+          "name": "282-1-2050_001.jxl",
+          "sha256": "84eae970a37b68813763f2e2d962577abcff17cefb147a197e49afeb9732f505"
+        }
+      ]
+    },
+    {
+      "id": "002",
+      "files": [
+        {
+          "name": "002.jpg",
+          "sha256": "c9b14408b5fbac3ddad97bbcff44343e12101d7731a9a3abcb5c9811574da488"
+        },
+        {
+          "name": "282-1-2050_002.jxl",
+          "sha256": "5be6021e223c44b4e757d8666bd65ff971b534a1d6a74554f302b890971038cd"
+        }
+      ]
+    },
+    {
+      "id": "003",
+      "files": [
+        {
+          "name": "003.jpg",
+          "sha256": "1316a84ff4fef081535b1e4b609a85a9bd1452e1e532548d127fb7c816b2f6cd"
+        },
+        {
+          "name": "282-1-2050_003.jxl",
+          "sha256": "d358bde78db04da674bd52fb5aedb000b4ba77306550eab501d33cb625300797"
+        }
+      ]
+    },
+    {
+      "id": "129",
+      "files": [
+        {
+          "name": "129.jpg",
+          "sha256": "9130a9f03d760cbe05335cbdf75fce16d786648cf4def519298205376e7e6008"
+        }
+      ]
+    },
+    {
+      "id": "469",
+      "files": [
+        {
+          "name": "384.jpg",
+          "sha256": "a59abe1ebbddba24a9f026eba34fffe0cdeb521766d15753925319e390b7bb18"
+        },
+        {
+          "name": "282-1-2050_469.jxl",
+          "sha256": "51dbe7816e98b613d87ea4dac28e32cc57c114ebaec5e6c5a361dcc632a920ca"
+        }
+      ]
+    },
+    {
+      "id": "470",
+      "files": [
+        {
+          "name": "385.jpg",
+          "sha256": "34df8ee3dfa42fe667591078bb42acda90c07b8071c5a182d52aa7b7ca588989"
+        },
+        {
+          "name": "282-1-2050_470.jxl",
+          "sha256": "240f6a19ace7d0476167a711d06725f55015c6b9049aaf088830864bad4ab12d"
+        }
+      ]
+    },
+    {
+      "id": "471",
+      "files": [
+        {
+          "name": "386.jpg",
+          "sha256": "20ef2d00659f560be75ef243d6d020a24b939d4e5d33d1c9fe225e0f5e79b80e"
+        },
+        {
+          "name": "282-1-2050_471.jxl",
+          "sha256": "0b656c0b1ec89684b67683ec86c89b045705f516cee5971b4d9844d0c76cc602"
+        }
+      ]
+    },
+    {
+      "id": "472",
+      "files": [
+        {
+          "name": "387.jpg",
+          "sha256": "97df2deded217eb57201dec9ef5fdc5f95d836a75f300a9cd992640125b4b508"
+        },
+        {
+          "name": "282-1-2050_472.jxl",
+          "sha256": "a404c4eae86275510cef8a4de1e0b0d961ad78b61e0779099ef578f8fb168855"
+        }
+      ]
+    },
+    {
+      "id": "473",
+      "files": [
+        {
+          "name": "388.jpg",
+          "sha256": "5ac871b72ca60989ef0f059ceaad6104e2a6d13198110b8c0c9998c5833f5a82"
+        },
+        {
+          "name": "282-1-2050_473.jxl",
+          "sha256": "9098f2c368c53115750e9e4aedb5f8f0510c734348be89e78b471681667c892a"
+        }
+      ]
+    },
+    {
+      "id": "474",
+      "files": [
+        {
+          "name": "389.jpg",
+          "sha256": "01621d5d08ec7cc9975e94e73363a814a17fdf2737216b59048f8f9b1fee0ffa"
+        },
+        {
+          "name": "282-1-2050_474.jxl",
+          "sha256": "10662084e3d647251c8223e601d76bb442a9c6499f93ad077e589a9c603c25a4"
+        }
+      ]
+    },
+    {
+      "id": "475",
+      "files": [
+        {
+          "name": "390.jpg",
+          "sha256": "26c58eda7a623ac0fdc8389cadd2dfe07b6535c7c2ba2770b63bc04d8373ed16"
+        },
+        {
+          "name": "282-1-2050_475.jxl",
+          "sha256": "1e0b79f166e531d3c8e805d019b827942bebbf37ef3145707f5823f63d90eb1c"
+        }
+      ]
+    },
+    {
+      "id": "476",
+      "files": [
+        {
+          "name": "391.jpg",
+          "sha256": "df95bfe133e146d83b0f24778cdabac892f82fd85a0683096d0f97f74cbfd9da"
+        },
+        {
+          "name": "282-1-2050_476.jxl",
+          "sha256": "82cbd9237f273749ca62fae6d9926675f34b896408099ddbc2564c7e8e5e4ca5"
+        }
+      ]
+    },
+    {
+      "id": "477",
+      "files": [
+        {
+          "name": "392.jpg",
+          "sha256": "416c76d1bc461afdd8ee9da70145905128f1d6095189631855070134bc9dbccc"
+        },
+        {
+          "name": "282-1-2050_477.jxl",
+          "sha256": "2b1a5ee7cf97cd45cc970005d9c363f8b22ab5cbaa536327dcf23925545461f8"
+        }
+      ]
+    },
+    {
+      "id": "478",
+      "files": [
+        {
+          "name": "393.jpg",
+          "sha256": "a5bd14abf1f3ba77780c2fa2fde41e4bb832920afe7f5798f7eea21f3b5e7bf2"
+        },
+        {
+          "name": "282-1-2050_478.jxl",
+          "sha256": "ed86c7191de64226e031b5cdbf9926c87b4547f48f117064581526c247c8cc23"
+        }
+      ]
+    },
+    {
+      "id": "479",
+      "files": [
+        {
+          "name": "394.jpg",
+          "sha256": "824e4554b3793966a17a921eea7d4bc2f3b1b7864eff1228a8228cbc2bbb8b83"
+        },
+        {
+          "name": "282-1-2050_479.jxl",
+          "sha256": "8abb92a3750f3ac3a4295fd0379cd44c864da5140b83a6a02bb276d560604fc8"
+        }
+      ]
+    },
+    {
+      "id": "480",
+      "files": [
+        {
+          "name": "395.jpg",
+          "sha256": "868cfae5dd0eb95b601d59917bfc98c2ca8a2cad7bc4877b9cd4fc7dc0ee0c75"
+        },
+        {
+          "name": "282-1-2050_480.jxl",
+          "sha256": "771f4245b97259ac667ca041f3ceeed8704a8607116cba19ba9d3a9e590e1ab3"
+        }
+      ]
+    },
+    {
+      "id": "481",
+      "files": [
+        {
+          "name": "396.jpg",
+          "sha256": "045a89572afbec5bbae0ae655c116f920fe5f97c58b874fff95f4ca5d3971d07"
+        },
+        {
+          "name": "282-1-2050_481.jxl",
+          "sha256": "addfa565d54f94339ac07f4e6aabcd4f90782d06947ba7186eda2149d191753c"
+        }
+      ]
+    },
+    {
+      "id": "482",
+      "files": [
+        {
+          "name": "397.jpg",
+          "sha256": "f69503deddfe11331723c7c741027844567872b4bfd4505972260b9f5f3a9096"
+        },
+        {
+          "name": "282-1-2050_482.jxl",
+          "sha256": "7497981ddc7040dacb1487c5af10f4a23ce1676b1a506fe8ef2e7954e1ef20c4"
+        }
+      ]
+    }
+  ]
+}

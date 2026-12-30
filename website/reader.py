@@ -72,7 +72,7 @@ def confession_rows(rows):
         if r.heading:
             heading, house = r.heading, ""
         if r.cells[0] not in ("∅", "〃"):
-            raw = r.cells[0].strip(".")
+            raw = r.cells[0].strip(".,")
             house = raw if raw.isdigit() else ""
         yield r, heading, house
 
@@ -168,12 +168,13 @@ def render(b):
         files = " ".join(b.blocks.get(key, "") for key in r.sources)
         search = " ".join([r.key, r.number, heading or r.month, files])
         attrs = f' data-house="{house}"' if house else ""
-        if house and r.cells[0].strip(".").isdigit():
+        if house and r.cells[0] not in ("∅", "〃"):
             attrs += " data-start"
         if "?" in r.heading:
             attrs += " data-uncertain-heading"
         row = f'<tr id="rec-{r.key}" class="record" data-kind="{r.kind}" data-number="{escape(r.number)}" data-search="{escape(search)}"{attrs}>'
-        for (col, title), cell in zip(cols, r.cells):
+        for i in (iv_order[:-1] if r.kind == "I" else range(len(r.cells))):
+            (col, title), cell = cols[i], r.cells[i]
             value = markup(cell)
             if r.kind == "I" and col == "entry" and "↵" in cell:
                 lead, entry = cell.rsplit("↵", 1)
@@ -226,8 +227,9 @@ def render(b):
     tables = []
     if b.confession:
         cols = HEADS["I"]["columns"]
-        widths = "".join(f'<col style="width:{w}%">' for w in HEADS["I"]["widths"])
-        labels = "".join(f'<th scope="col">{escape(title)}</th>' for _, title in cols)
+        iv_order = (0, *b.number_indices, *range(3, len(cols)))
+        widths = "".join(f'<col style="width:{HEADS["I"]["widths"][i]}%">' for i in iv_order)
+        labels = "".join(f'<th scope="col">{escape(cols[i][1])}</th>' for i in iv_order)
         totals = next((d for d in b.docs if d.key == "totals"), None)
         jump = f'<a class="jump" href="#text-totals">{escape(totals.title)}</a>' if totals else ""
         tables.append(

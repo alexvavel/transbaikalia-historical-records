@@ -42,6 +42,17 @@ def example_book(slug="example-1880"):
 
 
 class Edition(unittest.TestCase):
+    def test_manuscript_number_order_and_household_punctuation(self):
+        b = book.Book("gorbitsa-1864")
+        page = reader.render(b)
+        self.assertIn('>№ м</th><th scope="col">№ ж</th>', page)
+        self.assertIn('data-number="м25. ж20."', page)
+        self.assertIn('data-house="79" data-start', page)
+        self.assertIn("<div>79,</div>", page)
+        self.assertEqual(page.count('data-house="79"'), 8)
+        self.assertEqual(page.count('data-house="126"'), 8)
+        self.assertIn('>№ ж</th><th scope="col">№ м</th>', reader.render(book.Book("gorbitsa-1860")))
+
     def test_readme_tracks_new_book_and_inventory(self):
         b = example_book()
         pages = {"quality.html": "<h1>Проверка</h1>", "license.html": "<h1>Лицензия</h1>"}
@@ -113,6 +124,14 @@ class Edition(unittest.TestCase):
 
 
 class Safety(unittest.TestCase):
+    def test_confession_metadata_and_reviewed_folios(self):
+        slug = "gorbitsa-1864"
+        original = book.read_metadata(slug)
+        for key, value in (("number_order", "unknown"), ("format", None), ("frames", original["frames"][1:])):
+            with self.subTest(key=key), patch.object(book, "load_json", return_value={**original, key: value}):
+                with self.assertRaises(ValueError):
+                    book.read_metadata(slug)
+
     def test_unapproved_paths_are_not_printed(self):
         with self.assertRaises(ValueError) as err:
             manifest.compare_files({"index.html"}, {"index.html", "private-example.bin"})

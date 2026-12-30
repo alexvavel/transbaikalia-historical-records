@@ -19,6 +19,7 @@
 !/metrics/audit.py
 !/metrics/compare.py
 !/metrics/counts/gorbitsa-1860.json
+!/metrics/counts/gorbitsa-1864.json
 !/metrics/counts/gorbitsa-1890.json
 !/metrics/counts/gorbitsa-1891.json
 !/metrics/counts/kularki-1886.json
@@ -33,6 +34,7 @@
 !/project.py
 !/routes/books.html
 !/routes/gorbitsa-1860.html
+!/routes/gorbitsa-1864.html
 !/routes/gorbitsa-1890.html
 !/routes/gorbitsa-1891.html
 !/routes/index.html
@@ -48,6 +50,8 @@
 !/sources/edition.json
 !/sources/gorbitsa-1860/book.json
 !/sources/gorbitsa-1860/text.txt
+!/sources/gorbitsa-1864/book.json
+!/sources/gorbitsa-1864/text.txt
 !/sources/gorbitsa-1890/book.json
 !/sources/gorbitsa-1890/text.txt
 !/sources/gorbitsa-1891/book.json
@@ -81,6 +85,7 @@
 !/website/reader.py
 !/website/report.py
 !/website/sources/gorbitsa-1860.html
+!/website/sources/gorbitsa-1864.html
 !/website/sources/gorbitsa-1890.html
 !/website/sources/gorbitsa-1891.html
 !/website/sources/kularki-1886.html

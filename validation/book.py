@@ -14,6 +14,11 @@ MONTHS = [
     "Без месяца"
 ] + "Январь Февраль Март Апрель Май Июнь Июль Август Сентябрь Октябрь Ноябрь Декабрь".split()
 HEADS = load_json(ROOT / "sources/columns.json")
+IV_NUMBER_PREFIX = {1: "ж", 2: "м"}
+APPROVED_FOLIOS = {
+    "gorbitsa-1860": [f"{i:03}{side}" for i in range(1, 10) for side in ("", "об")] + ["010"],
+    "gorbitsa-1864": ["001", "002", "003", "129"] + [str(i) for i in range(469, 483)],
+}
 PROSE = [("number", "№"), ("entry", "Текст записи"), ("source", "Снимок")]
 KEY = r"[\w.-]+"
 SLUG = r"[a-z0-9][a-z0-9_-]{0,79}"
@@ -42,10 +47,16 @@ def read_metadata(slug):
     data = load_json(directory(slug) / "book.json")
     required = {"year", "church", "ref", "frames"}
     require(
-        required <= data.keys() and data.keys() <= required | {"format", "absent"}, "Invalid book fields"
+        required <= data.keys() and data.keys() <= required | {"format", "number_order", "absent"},
+        "Invalid book fields",
     )
     require(re.fullmatch(r"[0-9]{4}", str(data["year"])), "Expected a year")
     require(data.get("format") in (None, "confession"), "Unknown register type")
+    if "number_order" in data:
+        require(
+            data.get("format") == "confession" and data["number_order"] in ("fm", "mf"),
+            "Invalid confession number order",
+        )
     require(
         all(type(data[k]) is str and data[k] for k in ("church", "ref")), "Missing parish or shelfmark"
     )
@@ -71,10 +82,10 @@ def read_metadata(slug):
                 "Expected a historical file label without a path",
             )
     require(seen, "Empty register")
-    if slug == "gorbitsa-1860":
-        historical = [f"{i:03}{side}" for i in range(1, 10) for side in ("", "об")] + ["010"]
+    if slug in APPROVED_FOLIOS:
         require(
-            data.get("format") == "confession" and [f["id"] for f in data["frames"]] == historical,
+            data.get("format") == "confession"
+            and [f["id"] for f in data["frames"]] == APPROVED_FOLIOS[slug],
             "Check the approved historical folios",
         )
     return data
@@ -109,6 +120,7 @@ class Row:
 
     prose: bool = False
     heading: str = ""
+    number_indices: tuple = (1, 2)
 
     @property
     def columns(self):
@@ -123,9 +135,9 @@ class Row:
         if self.kind == "I":
             return (
                 " ".join(
-                    p + s
-                    for p, s in zip("жм", self.cells[1:3])
-                    if s not in ("—", "∅", "〃", "[нет графы]", "[вне]")
+                    IV_NUMBER_PREFIX[i] + self.cells[i]
+                    for i in self.number_indices
+                    if self.cells[i] not in ("—", "∅", "〃", "[нет графы]", "[вне]")
                 )
                 or "б/н"
             )
@@ -161,6 +173,8 @@ class Book:
         self.slug, self.path = slug, directory(slug)
         self.data = read_metadata(slug)
         self.confession = self.data.get("format") == "confession"
+        # Keep the input fields stable when the manuscript has № м before № ж.
+        self.number_indices = (2, 1) if self.data.get("number_order") == "mf" else (1, 2)
         self.frames = {f["id"]: f for f in self.data["frames"]}
         self.rows, self.docs, self.blocks, self.done = [], [], {}, {}
         self.attached = defaultdict(list)
@@ -246,7 +260,9 @@ class Book:
                     for name, val in zip(titles, cells):
                         require(val, f"Пустое поле «{name}». Укажите ∅, [вне], [утр] или [нрзб]")
                     month = "" if kind == "I" else parse_month(cells.pop(0))
-                    self.rows.append(Row(key, kind, month, cells, src, loc, prose, heading))
+                    self.rows.append(
+                        Row(key, kind, month, cells, src, loc, prose, heading, self.number_indices)
+                    )
                     heading = ""
             except ValueError as ex:
                 raise ValueError(f"{loc}  {ex}") from ex
@@ -266,7 +282,7 @@ class Book:
         for label, raw in (("Двор", house), ("Iж", woman), ("Iм", man)):
             if raw in ("∅", "—", "〃"):
                 continue
-            num = re.fullmatch(r"\.?(\d+)\.?", re.sub(r"~\{[^}]*\}", "", raw))
+            num = re.fullmatch(r"\.?(\d+)[.,]?", re.sub(r"~\{[^}]*\}", "", raw))
             if not num:
                 seen.pop(label, None)
                 continue
