@@ -12,7 +12,7 @@ from ai.review import prompts
 from metrics import audit, compare, evidence, human, sampling
 from metrics import scoring as q
 from validation import book, checks, manifest, privacy
-from website import publish, reader, report, templates
+from website import inventory, publish, reader, report, templates
 
 
 def example_book(slug="example-1880"):
@@ -42,6 +42,30 @@ def example_book(slug="example-1880"):
 
 
 class Edition(unittest.TestCase):
+    def test_coverage_distinguishes_archive_references_from_publications(self):
+        reference = "https://predistoria.ru/forums/index.php?msg=81655"
+        publication = "https://predistoria.ru/forums/index.php?msg=78335"
+        row = dict(
+            y="1880", years=[1880], kind="Метрические книги", title="Книга",
+            scope="g", ref="ГАЗК 1-1-1", pfs=False,
+            links={reference: ["forumlist", "Опись на форуме"]},
+        )
+        article = dict(row, ref="Журнал", years=[1880, 1882], links={
+            publication: ["forum", "Форум"],
+        })
+        page = inventory.render([], "", [row, article])
+        self.assertIn('aria-expanded="false" aria-controls="overview"', page)
+        self.assertIn('<div id="overview" hidden>', page)
+        self.assertIn('data-access="reference" data-archive>', page)
+        self.assertIn('data-years="1880 1882"', page)
+        self.assertIn('data-access="records text">', page)
+        # A local reader makes a source available online even with only an inventory link.
+        b = example_book()
+        b.confession = False
+        b.data["ref"] = "Ф. 1, оп. 1, д. 1"
+        page = inventory.render([b], "", [row])
+        self.assertIn('data-access="records text" data-archive>', page)
+
     def test_manuscript_number_order_and_household_punctuation(self):
         b = book.Book("gorbitsa-1864")
         page = reader.render(b)

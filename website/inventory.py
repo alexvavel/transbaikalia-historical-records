@@ -185,8 +185,9 @@ def render(books, rights, records):
 
         flags = '<abbr class="pfs" title="Плохое физическое состояние">ПФС</abbr>' if r["pfs"] else ""
         years = " ".join(map(str, r["years"]))
+        archive = " data-archive" if re.match(r"^(ГАЗК|ГАИО|РГИА) \d", r["ref"]) else ""
         rendered.append(
-            f'<tr data-years="{years}" data-kind="{escape(r["kind"])}" data-place="{r["scope"]}" data-access="{access}">'
+            f'<tr data-years="{years}" data-kind="{escape(r["kind"])}" data-place="{r["scope"]}" data-access="{access}"{archive}>'
             f'<th scope="row">{escape(r["y"])}</th>'
             f"<td>{escape(r['title'])}{lines('place', 'church')}</td>"
             f"<td>{escape(r['ref'])}{flags}{lines('folios', 'note')}</td>"

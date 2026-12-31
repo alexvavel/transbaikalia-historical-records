@@ -18,11 +18,71 @@ label{font-weight:550;min-width:0}
 .filters input,select{display:block;margin-top:6px;width:100%;font:16px system-ui,sans-serif;border:1px solid var(--control);border-radius:5px;padding:0 10px;height:44px;color:var(--ink);background:var(--field)}
 button{background:none;border:0;font:inherit;cursor:pointer;padding:5px 0;text-decoration:underline}
 button:hover,a:hover{color:var(--focus)}
+#jump{margin-left:10px;padding:0;font-size:14px;font-weight:600}
 .bar{margin:16px 0 8px}
 .bar label{display:flex;align-items:center;gap:8px;cursor:pointer;min-height:32px}
 #hidePfs{margin:0;width:18px;height:18px;cursor:pointer}
 #count{font-weight:600;margin-right:auto}
 #message{color:var(--ink);padding:6px 12px;border-left:3px solid var(--control);font-weight:600}
+.coverage{margin:20px 0 16px;padding:18px 20px;border:1px solid var(--line);border-radius:14px;font-size:14px}
+.coverage:has(#overview[hidden]){padding:0;border:0}
+.coverage:has(#overview[hidden]) .modes,.coverage:has(#overview[hidden]) #csv{display:none}
+.coverage-head,.legend,.scale{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px}
+.coverage h2{font:normal 30px/1.15 Georgia,serif;letter-spacing:-.025em;margin:0 auto 0 0}
+.coverage button{color:var(--ink);text-decoration:none}
+#expand{display:flex;align-items:center;gap:12px;text-align:left;padding:0}
+#expand[aria-expanded=false]{color:var(--link);font:600 16px/1.5 system-ui,sans-serif;padding:6px 0}
+#expand:after{content:"";width:8px;height:8px;border:solid var(--link);border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
+#expand[aria-expanded=false]:after{transform:rotate(-45deg)}
+.modes{display:flex;gap:3px;background:var(--header);border-radius:8px;padding:3px}
+.modes button,#csv{padding:6px 14px;font-weight:600;border-radius:6px}
+.modes button[aria-pressed=true]{background:var(--link);color:var(--paper)}
+#csv{border:1px solid var(--line);color:var(--link)}
+.coverage button:hover:not(:disabled){box-shadow:inset 0 0 0 1px var(--link)}
+#expand:hover{box-shadow:none;color:var(--link)}
+#overview p{margin:10px 0 16px;font-size:inherit}
+#decades{display:grid;gap:4px;font-variant-numeric:tabular-nums}
+.decade{display:grid;grid-template-columns:66px repeat(10,minmax(0,1fr));align-items:center;gap:4px}
+.decade strong{color:var(--muted);font-weight:600}
+.year{display:flex;align-items:center;justify-content:space-between;border-radius:5px;height:32px;padding:0 8px;font-size:13px}
+.year b{font-size:12px}
+.year:disabled{cursor:default;color:var(--muted);border:1px solid var(--line);opacity:1}
+.year:not(:disabled){background:var(--fill,var(--selection));background:color-mix(in srgb,var(--paper),var(--link) var(--level))}
+.year.dense{--fill:var(--link);color:var(--paper)}
+.year[aria-pressed=true]{outline:2px solid var(--focus);outline-offset:0;text-decoration:underline}
+.year:not(:disabled):hover,.year:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+.legend{margin-top:16px;color:var(--muted);gap:6px 20px}
+.scale{gap:7px}
+.scale i{width:76px;height:10px;background:linear-gradient(to right,var(--selection),var(--link));border-radius:6px}
+#undated{color:var(--link);text-decoration:underline;padding:0}
+#undated[aria-pressed=true]{font-weight:bold}
+#selected{background:var(--selection);border-radius:5px;font-weight:600;padding:4px 10px;text-decoration:none}
+.bar{scroll-margin-top:16px}
+@media(max-width:900px){
+ .coverage{padding:14px}.coverage h2{font-size:26px}
+ .coverage-head{gap:10px}.modes button,#csv{padding:6px 10px}
+ .decade{grid-template-columns:56px repeat(10,minmax(0,1fr))}.year{padding:0 5px}
+}
+@media(max-width:740px){
+ .coverage h2{width:100%}.coverage-head{justify-content:space-between}
+ .decade{grid-template-columns:repeat(10,minmax(0,1fr));gap:3px}
+ .decade strong{grid-column:1/-1;font-size:13px}
+ .year{flex-direction:column;height:44px;justify-content:center;padding:0;font-size:12px}
+ #decades{gap:7px}
+}
+@media(max-width:540px){
+ .coverage{padding:11px 9px;font-size:13px}.coverage h2{font-size:23px}
+ .modes button,#csv{padding:7px 8px}
+ .bar #selected{grid-column:1/-1}
+}
+@media(max-width:360px){
+ .decade{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .year{flex-direction:row;justify-content:space-between;height:34px;padding:0 4px}
+}
+@media(prefers-contrast:more),(forced-colors:active){
+ .year:not(:disabled){border:1px solid currentColor}
+ .year:disabled{border-style:dashed}
+}
 table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;table-layout:fixed}
 td,th{text-align:left;padding:14px 12px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
 thead th{font-size:14px;font-weight:600;color:var(--ink);background:var(--header);position:sticky;top:0;padding-block:10px}
@@ -65,16 +125,18 @@ tr[data-access="reference"] .references:before{content:"Только описи 
 @SITE_HEADER@
 <main>
 <h1>Опись источников <span>Горбица и Куларки</span></h1>
-<p>Материалы за @MIN@–@MAX@ годы и без даты. Для одного года укажите его в обоих полях.</p>
-<form hidden role="search" autocomplete="off">
+<p>Материалы за @MIN@–@MAX@ годы и без даты. <button type="submit" form="filters" id="jump" hidden>К списку ↓</button></p>
+<form hidden role="search" autocomplete="off" id="filters">
 <div class="filters">
 <label>Поиск<input type="search" id="q" placeholder="Название, место или шифр"></label>
 <label>С года<input type="number" inputmode="numeric" id="from" placeholder="@MIN@" min="1" max="9999"></label>
 <label>По год<input type="number" inputmode="numeric" id="to" placeholder="@MAX@" min="1" max="9999"></label>
 <label>Вид источника<select id="kind"><option value="">Все виды</option>@KINDS@</select></label>
 <label>Место<select id="place"><option value="">Все места</option><option value="g">Горбица</option><option value="k">Куларки</option></select></label>
-<label>Доступ онлайн<select id="access">
+<label>Доступ<select id="access">
 <option value="">Все источники</option>
+<option value="archive">В архивах</option>
+<option value="online">Онлайн</option>
 <option value="records">Текст или указатель</option>
 <option value="text">Тексты и выписки</option>
 <option value="index">Именные указатели</option>
@@ -82,7 +144,28 @@ tr[data-access="reference"] .references:before{content:"Только описи 
 <option value="map">Карта церквей</option>
 </select></label>
 </div>
-<div class="bar">
+<section class="coverage" aria-labelledby="expand">
+<div class="coverage-head">
+<h2><button type="button" id="expand" aria-expanded="false" aria-controls="overview">Что сохранилось по годам</button></h2>
+<div class="modes" role="group" aria-label="Доступ к источникам">
+<button type="button" data-mode="">Все</button>
+<button type="button" data-mode="archive">В архивах</button>
+<button type="button" data-mode="online">Онлайн</button>
+</div>
+<button type="button" id="csv" aria-label="Скачать число источников по годам в CSV">↓ CSV</button>
+</div>
+<div id="overview" hidden>
+<p><span id="scope"></span> В ячейке — последние две цифры года и <b>число источников</b>. Выберите год, чтобы увидеть шифры и ссылки.</p>
+<div id="decades"></div>
+<div class="legend">
+<span class="scale">Источников за год <span>1</span><i></i><span id="peak"></span></span>
+<span id="gaps">· Нет данных</span>
+<button type="button" id="undated" data-year="undated"></button>
+</div>
+</div>
+</section>
+<div class="bar" tabindex="-1" id="results">
+<button type="button" id="selected" title="Снять фильтр по году" hidden></button>
 <output id="count"></output>
 <label title="Скрыть источники в плохом физическом состоянии"><input type="checkbox" id="hidePfs">Скрыть ПФС</label>
 <button type="button" id="order">Сначала новые ↓</button>
@@ -102,13 +185,68 @@ const form=document.querySelector('form'), body=document.querySelector('tbody')
 const normalize=s=>s.toLowerCase().replaceAll('ё','е').replace(/[^а-яa-z0-9]+/g,' ').trim()
 const tags={'Метрические книги':'мк','Исповедные ведомости':'ив','Клировые ведомости':'кв','Ревизские сказки':'рс'}
 const rows=Array.from(body.rows,tr=>{
- const d=tr.dataset,years=d.years?d.years.split(' ').map(Number):[]
+ const d=tr.dataset,years=d.years?[...new Set(d.years.split(' ').map(Number))]:[]
  const words=[tr.innerText,d.kind,tags[d.kind],d.years,d.place.includes('g')?'Горбица':'',d.place.includes('k')?'Куларки':'']
- return {tr,years,pfs:!!tr.querySelector('.pfs'),access:d.access.split(' '),search:normalize(words.join(' '))}
+ const access=d.access.split(' ')
+ if(tr.hasAttribute('data-archive'))access.push('archive')
+ if(access.includes('records')||access.includes('map'))access.push('online')
+ return {tr,years,pfs:!!tr.querySelector('.pfs'),access,search:normalize(words.join(' '))}
 })
 const fields=form.querySelectorAll('.filters input,.filters select'),hidePfs=byId('hidePfs')
 const start=byId('from'),end=byId('to'),order=byId('order')
-let newest=false
+const accessField=byId('access'),modes=document.querySelectorAll('[data-mode]')
+const cells=new Map(),decades=byId('decades'),undated=byId('undated')
+let newest=false,selected='',totals=new Map()
+// Keep the decade columns fixed when switching between archive and online coverage.
+for(let first=Math.floor(@MIN@/10)*10;first<=@MAX@;first+=10){
+ const row=document.createElement('div'),label=document.createElement('strong')
+ row.className='decade'
+ label.textContent=first+'-е'
+ row.append(label)
+ for(let year=first;year<first+10;year++){
+  if(year<@MIN@||year>@MAX@){row.append(document.createElement('span'));continue}
+  const cell=document.createElement('button')
+  cell.type='button'
+  cell.className='year'
+  cell.dataset.year=year
+  cell.append(String(year).slice(-2),document.createElement('b'))
+  cells.set(year,cell)
+  row.append(cell)
+ }
+ decades.append(row)
+}
+function coverage(){
+ const access=accessField.value
+ for(const mode of modes)mode.setAttribute('aria-pressed',mode.dataset.mode===access)
+ byId('scope').textContent=access==='archive'?'Источники с архивным шифром. Выдачу уточняйте в архиве.':
+  access==='online'?'Тексты, выписки, именные указатели и карты.':''
+ const peak=Math.max(0,...Array.from(cells.keys(),y=>totals.get(y)||0))
+ decades.hidden=!peak
+ byId('gaps').hidden=!peak
+ document.querySelector('.legend').hidden=!totals.size
+ byId('overview').querySelector('p').hidden=!peak
+ byId('peak').textContent=peak
+ byId('peak').parentElement.hidden=peak<=1
+ for(const [year,cell] of cells){
+  const n=totals.get(year)||0
+  cell.disabled=!n
+  cell.lastElementChild.textContent=n||'·'
+  cell.title=year+' · '+(n?'Источников — '+n:'Нет данных')
+  cell.setAttribute('aria-label',cell.title)
+  cell.setAttribute('aria-pressed',selected===String(year))
+  // Keep the background away from mid-tones so both themes have readable text.
+  const weight=n?Math.sqrt(n/peak):0
+  cell.classList.toggle('dense',weight>=.7)
+  cell.style.setProperty('--level',(weight>=.7?30+70*weight:5+60*weight)+'%')
+ }
+ const unknown=totals.get('undated')||0
+ undated.hidden=!unknown
+ undated.textContent='Без даты · '+unknown
+ undated.setAttribute('aria-pressed',selected==='undated')
+ byId('selected').hidden=!selected
+ byId('selected').textContent=(selected==='undated'?'Без даты':selected+' год')+' ×'
+ byId('csv').disabled=!totals.size
+}
 function sort(){
  const sign=newest?-1:1
  const year=r=>r.years.length?r.years[0]*sign:Infinity
@@ -119,17 +257,23 @@ function filter(){
  const a=Number(start.value||0),b=Number(end.value||Infinity)
  const error=!start.validity.valid||!end.validity.valid?'Введите год от 1 до 9999.':a>b?'Начальный год должен быть не позже конечного.':''
  const terms=normalize(byId('q').value).split(' '),kind=byId('kind').value,place=byId('place').value
- const access=byId('access').value
- byId('clear').hidden=!(newest||error||start.value||end.value||kind||place||access||hidePfs.checked||byId('q').value)
+ const access=accessField.value
+ byId('clear').hidden=!(selected||newest||error||start.value||end.value||kind||place||access||hidePfs.checked||byId('q').value)
+ totals=new Map()
  let count=0
  for(const r of rows){
   const d=r.tr.dataset
-  const date=(!start.value&&!end.value)||r.years.some(y=>a<=y&&y<=b)
-  const show=!error&&date&&(!hidePfs.checked||!r.pfs)&&(!kind||kind===d.kind)&&d.place.includes(place)
+  const match=!error&&(!hidePfs.checked||!r.pfs)&&(!kind||kind===d.kind)&&d.place.includes(place)
     &&(!access||r.access.includes(access))&&terms.every(term=>r.search.includes(term))
+  const years=r.years.filter(y=>a<=y&&y<=b)
+  if(!r.years.length&&!start.value&&!end.value)years.push('undated')
+  // One contribution per inventory row and listed year, regardless of link count.
+  if(match)for(const y of years)totals.set(y,(totals.get(y)||0)+1)
+  const show=match&&years.length&&(!selected||years.some(y=>String(y)===selected))
   r.tr.hidden=!show
   if(show)count++
  }
+ coverage()
  byId('count').textContent='Найдено '+count+' из '+rows.length
  byId('message').hidden=!!count
  byId('message').textContent=error||'Ничего не найдено. Измените годы или сбросьте фильтры.'
@@ -139,6 +283,7 @@ function filter(){
 function save(){
  const params=new URLSearchParams()
  for(const field of fields)if(field.value)params.set(field.id,field.value)
+ if(selected)params.set('year',selected)
  if(hidePfs.checked)params.set('hidePfs','1')
  if(newest)params.set('newest','1')
  history.replaceState(null,'',location.href.split('#')[0]+(params.size?'#'+params:''))
@@ -146,16 +291,63 @@ function save(){
 function restore(){
  const params=new URLSearchParams(location.hash.slice(1))
  for(const field of fields)field.value=params.get(field.id)||''
+ const year=params.get('year')
+ selected=year==='undated'||(/^\d{4}$/.test(year)&&cells.has(Number(year)))?year:''
  hidePfs.checked=params.get('hidePfs')==='1'
  newest=params.get('newest')==='1'
  sort();filter()
 }
-form.onsubmit=e=>e.preventDefault()
-form.oninput=()=>{filter();save()}
+function showResults(){
+ const target=byId('results')
+ target.focus({preventScroll:true})
+ target.scrollIntoView({block:'start'})
+}
+byId('jump').hidden=false
+form.onsubmit=e=>{e.preventDefault();showResults()}
+form.oninput=e=>{
+ if(e.target===start||e.target===end)selected=''
+ filter();save()
+}
+for(const mode of modes)mode.onclick=()=>{
+ accessField.value=mode.dataset.mode
+ filter();save()
+}
+byId('expand').onclick=()=>{
+ const overview=byId('overview')
+ overview.hidden=!overview.hidden
+ byId('expand').setAttribute('aria-expanded',!overview.hidden)
+}
+byId('overview').onclick=event=>{
+ const cell=event.target.closest('[data-year]')
+ if(!cell||cell.disabled)return
+ selected=cell.dataset.year===selected?'':cell.dataset.year
+ filter();save();showResults()
+}
+byId('selected').onclick=()=>{
+ const year=selected
+ selected=''
+ filter();save()
+ const cell=year==='undated'?undated:cells.get(Number(year))
+ const target=byId('overview').hidden||cell.disabled||cell.hidden?byId('expand'):cell
+ target.focus()
+}
+byId('csv').onclick=()=>{
+ const lines=['Год,Источников']
+ for(const year of cells.keys()){
+  if(year>=Number(start.value||0)&&year<=Number(end.value||Infinity))
+   lines.push(year+','+(totals.get(year)||0))
+ }
+ if(totals.has('undated'))lines.push('Без даты,'+totals.get('undated'))
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob(['\uFEFF'+lines.join('\r\n')],{type:'text/csv;charset=utf-8'}))
+ link.download='sources-'+(accessField.value||'all')+'.csv'
+ link.click()
+ setTimeout(()=>URL.revokeObjectURL(link.href),1000)
+}
 order.onclick=()=>{newest=!newest;sort();filter();save()}
 byId('clear').onclick=()=>{
  form.reset()
- newest=false;sort();filter();save()
+ selected='';newest=false;sort();filter();save()
 }
 form.hidden=false
 window.onhashchange=restore
